@@ -1,5 +1,57 @@
 [
  {
+  "pmid": "43104431",
+  "journal": "BMC Endocr Disord",
+  "year": "2026",
+  "author": "Lin CM et al.",
+  "pubdate": "07.09.2026",
+  "added": "28.11.2026",
+  "transfer": "USA-Daten; Generalisierbarkeit begrenzt durch GLP-1-Verfügbarkeit und Erstattung",
+  "title": "GLP-1-Agonisten perioperativ sicher, aber hypokälzämie-Signal bei Vergleich mit SGLT2i",
+  "sum": "Target-Trial-Emulation mit TriNetX-Daten zu 2.127 Patienten mit T2D unter GLP-1-RA vor Schilddrüsenresektion, verglichen mit DPP-4i, SGLT2i oder Standardbetreuung; Outcomes: Aspiration, Sterblichkeit, DKA, Hypokälzämie, Larynxparese.",
+  "result": "Aspiration-Ereignisse unterhalb der Meldegrenzen; keine überschüssigen Larynxparesen. Hypokälzämie-Trend mit GLP-1 vs. SGLT2i (HR 1,43; 95 %-KI 0,96–2,12, nicht signifikant im Hauptanalysis, nominal signifikant in Subgruppen). Niedrigere DKA mit GLP-1 vs. DPP-4i (HR 0,56; 95 %-KI 0,34–0,91) und niedrigere Sterblichkeit, aber nur nominal signifikant, nicht nach Korrektur für multiples Testen.",
+  "aufgenommen": "2026-11-29"
+ },
+ {
+  "pmid": "43104362",
+  "journal": "BMC Pediatr",
+  "year": "2026",
+  "author": "Lv F et al.",
+  "pubdate": "05.09.2026",
+  "added": "27.11.2026",
+  "transfer": "China, aber strukturiertes Programm mit messbaren Folgeerkrankungsergebnissen übertragbar",
+  "title": "Familienbasierte Lebensstiländerung verbesserte Stoffwechsel und Lebensqualität bei adipösen Kindern",
+  "sum": "Retrospektive Kohortenstudie zu 289 adipösen Schulkindern (6–12 Jahre) in China, von denen 162 ein 12-monatiges multidisziplinäres Programm erhielten, verglichen mit 127 Kindern in Routineberatung.",
+  "result": "Nach 12 Monaten zeigte die Interventionsgruppe größere Verbesserungen bei BMI (−1,23 kg/m²; 95 %-KI −1,80 bis −0,66), Bauchumfang (−4,13 cm), Körperfettanteil (−2,61 Prozentpunkte), systolischem Blutdruck (−4,23 mmHg), HOMA-IR (−0,46), hochsensitivem CRP (−0,57 mg/L) und Lebensqualität (PedsQL +4,73 Punkte) sowie günstigere Lipidprofile und reduzierte Intima-Media-Dicke (alle p < 0,05). Die Ergebnisse deuten auf klinisch relevante cardiometabolische Verbesserungen hin.",
+  "aufgenommen": "2026-11-29"
+ },
+ {
+  "pmid": "43104279",
+  "journal": "Nurs Open",
+  "year": "2026",
+  "author": "Wang L et al.",
+  "pubdate": "Dez. 2026",
+  "added": "27.11.2026",
+  "transfer": "China, qualitative Methodik zur Versorgungsorganisation grundsätzlich übertragbar",
+  "title": "Kompetenzrahmen für Adipositas-Pflegefachkräfte: Fünf Kernbereiche identifiziert",
+  "sum": "Qualitative Grounded-Theory-Studie mit 20 Teilnehmern (14 Pflegefachkräfte, 6 multidisziplinäre Teamkollegen) aus China zur Entwicklung eines Kompetenzrahmens für Pflegefachkräfte in der Gewichtsmanagement-Versorgung.",
+  "result": "Fünf interdependente Kompetenzdimensionen wurden identifiziert: Wissensintegration, Interventionsdurchführung, multidisziplinäre Koordination, berufliche Entwicklung und Karrieremotivation mit 14 Kategorien. Der Rahmen wurde durch Member Checking validiert und bildet eine empirisch fundierte Grundlage für Ausbildungs- und Zertifizierungsstandards ab.",
+  "aufgenommen": "2026-11-29"
+ },
+ {
+  "pmid": "43100047",
+  "journal": "Psychol Med",
+  "year": "2026",
+  "author": "Souama C et al.",
+  "pubdate": "27.11.2026",
+  "added": "27.11.2026",
+  "transfer": "Europäische Länder (Niederlande, Deutschland), vergleichbare Sozialversicherungssysteme",
+  "title": "Kindheitstraumatisierung und Depression assoziiert mit metabolischer Verschlechterung",
+  "sum": "Individual-Participant-Data-Metaanalyse von 11 Kohortenstudien (N=167.332) zur Assoziation von Kindheitsmalträtierung, Depression und deren Kombination mit BMI, Taillenquotienten und Dyslipidämie.",
+  "result": "Teilnehmer mit Depression zeigten höhere Adipositas (BMI-Differenz +0,06; p=0,030) und Dyslipidämie (Triglyzeride +0,08; p<0,001; LDL-C/HDL-C +0,13; p<0,001). Die Kombination von Malträtierung und Depression zeigte die stärksten Effekte (BMI +0,17; Triglyzeride +0,14; LDL-C/HDL-C +0,18, alle p<0,001). Psychische Belastung war unabhängig mit metabolischer Verschlechterung assoziiert.",
+  "aufgenommen": "2026-11-29"
+ },
+ {
   "pmid": "43099444",
   "journal": "BMC Public Health",
   "year": "2026",
@@ -10,6 +62,19 @@
   "title": "Familienintervention zur Adipositasprävention im Vorschulalter zeigt Machbarkeit",
   "sum": "Clusterrandomisierte Studie zur Prüfung einer 10-monatigen Familienintervention bei 1200 Kindern (0–5 Jahre) in Spanien, die elterliche Kompetenzen und Resilienz zur Reduktion von Adipositasrisiko fördert.",
   "result": "Studienprotokoll legt Interventionsphasen fest (10 Monate Workshops plus längerfristige Nachsorge bis Alter 12); Messungen gelten zBMI, Kardiometabolika und Lebensqualität. Erste Ergebnisse noch ausstehend; Stärken sind holistischer Ansatz, lange Verfolgung und Fokus auf Chancengerechtigkeit.",
+  "aufgenommen": "2026-11-29"
+ },
+ {
+  "pmid": "42962978",
+  "journal": "Respir Med",
+  "year": "2026",
+  "author": "Vagt-Detering NK et al.",
+  "pubdate": "30.10.2026",
+  "added": "30.10.2026",
+  "transfer": "Deutschland hat vergleichbare Systeme; spezifische Versorgungsfrage zu Adipositas-Folgen",
+  "title": "CFTR-Modulatoren erhöhen Schwangerschaften, aber zeigen atypische Gewichtszunahmen",
+  "sum": "Retrospektive Beobachtungsstudie von 18 Frauen mit Mukoviszidose unter CFTR-Modulatortherapie während Schwangerschaft und frühem Wochenbett zur Erfassung von Gewichtszunahme, Lungenfunktion und Lebensqualität.",
+  "result": "Lungenfunktion blieb stabil; pulmonale Exazerbationen traten in 50 % auf. 94 % (16/17) der Frauen wiesen Gewichtszunahmen außerhalb von IOM-Empfehlungen auf: 47 % unzureichend (alle mit BMI 18,5–24,9), 47 % exzessiv (über alle BMI-Kategorien), nur 6 % adäquat. CFQ-R zeigte größte Reduktionen in physischen, respiratorischen und sozialen Domänen postpartal.",
   "aufgenommen": "2026-11-29"
  },
  {
