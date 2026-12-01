@@ -2523,7 +2523,23 @@ const CHIPS = ["Abnehmpille", "Adipositas", "Gewichtsmanagement", "GLP-1", "Adip
 // === CHIPS-BLOCK-ENDE ===
 
 // === SPONSOR-BLOCK-START (themenspezifisch) ===
+// Unterstuetzer dieses Portals. Leer heisst: Das Feld erscheint nicht.
+// Je Eintrag: n = Name, logo = Pfad im Ordner logo/, u = Ziel des Verweises.
+// Dazu freiwillig:
+//   art:"koop"     Medienpartner - traegt Betrieb und Hosting mit.
+//   art:"ideell"   Ideeller Foerderer - zahlt NICHTS. Eigener Wortlaut, und
+//                  der Verweis traegt rel="nofollow" statt rel="sponsored".
+//   (ohne art)     Sponsor - traegt Betrieb und Hosting mit.
+//   seit:"JJJJ-MM-TT"  Der Eintrag erscheint erst ab diesem Tag.
+// Ein Hub kann einen ideellen Foerderer UND einen zahlenden Partner haben;
+// jede Art bekommt dann ihre eigene Zeile. Die Wortlaute stehen in
+// hub-scripts/sponsoren.py und im Markup der Seite, nicht hier.
 const SPONSOREN = [
+  // Lilly, Medienkooperation ab dem 01.12.2026 (Peter, 24.11.2026). Peters
+  // Wortlaut dazu: "In einer Medienkooperation praesentiert von". Die Adresse
+  // ist die deutsche Lilly-Startseite - lilly.de gehoert einem
+  // Brautmodenhersteller und waere der falsche Verweis.
+  {n:"Lilly", logo:"logo/lilly.png", u:"https://www.lilly.com/de", art:"koop", seit:"2026-12-01"}
 ];
 // === SPONSOR-BLOCK-ENDE ===
 
