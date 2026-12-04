@@ -1,5 +1,44 @@
 [
  {
+  "pmid": "43127618",
+  "journal": "Trials",
+  "year": "2026",
+  "author": "Vanbrabant E et al.",
+  "pubdate": "12.09.2026",
+  "added": "02.12.2026",
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, Versorgungsforschungsansatz",
+  "title": "Personalisierte Lebensstiländerungen: Vorhersage individueller Behandlungserfolge",
+  "sum": "Niederländisches Laufendes Studienprotokoll (n=600) zur Identifizierung von Prädiktoren für Lebensstil-Interventionserfolg durch umfassende individuelle Baseline-Profile (biologisch, psychologisch, Verhalten, Umwelt) mit ökologischer Momentanalyse.",
+  "result": "Studiendesign: Clustering-Methode soll Subgruppen mit ähnlichen Charakteristika identifizieren; Hypothese, dass Behandlungsantwort (Gewicht, tägliches Verhalten) auf Cluster-Eigenschaften vorhersehbar ist. Ziel ist Transition von One-Size-Fits-All zu personalisierten Interventionen.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
+  "pmid": "43127379",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Kwon RJ et al.",
+  "pubdate": "21.08.2026",
+  "added": "02.12.2026",
+  "transfer": "UK-Daten, aber psychische Belastung als Outcomemaß systemunabhängig relevant",
+  "title": "Übergang zu klinischer Adipositas erhöhte Angststörungsrisiko um 87 Prozent",
+  "sum": "Kohortenstudie mit 51.700 UK-Biobank-Teilnehmern zur Assoziation von Adipositastransitionen mit neu diagnostizierten Angststörungen über median 4,83 Jahre Follow-up.",
+  "result": "Transition von Nicht-Adipositas zu klinischer Adipositas: adjustierte Hazard Ratio 1,87 (95%-KI 1,35–2,60); Transition von Präadipositas zu klinischer Adipositas: HR 1,29 (1,03–1,63); persistierende klinische Adipositas: HR 1,46 (1,16–1,84). Psychische Folgeerkrankungen sind ein bislang unterbeachtetes Adipositasfolgenmaß.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
+  "pmid": "42945022",
+  "journal": "Obes Surg",
+  "year": "2026",
+  "author": "Lauerer J et al.",
+  "pubdate": "27.10.2026",
+  "added": "27.10.2026",
+  "transfer": "Deutsche Klinikdaten, Erstattungsmodell für Adipositaschirurgie gelten lokal",
+  "title": "Adipositaschirurgie: cardiometabolischer Phänotyp zeigte schlechtere Gewichtsverlust und Diabetesremission",
+  "sum": "Deutsche Einzelzenter-Kohortenstudie mit 588 bariatrischen Patienten, die nach Roux-en-Y oder Sleeve klassifiziert wurden; Vergleich der Adipositas-assoziierten Lebererkrankungen (MASLD) und postoperativer Outcomes.",
+  "result": "Cardiometabolischer Cluster (n=49): Gesamtkörpergewichtsverlust 22,1 % nach 12 Monaten vs. 29,5 % im Leber-Cluster (p<0,001); sekundäre T2DM-Verschlechterung in 36 % bei 24 Monaten und 37,5 % bei 60 Monaten gegenüber 0 % im Leber-Cluster (p<0,001). Phänotypisierung ermöglicht Risikorisikostratifizierung und Erwartungsmanagement.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
   "pmid": "43125538",
   "journal": "South Med J",
   "year": "2026",

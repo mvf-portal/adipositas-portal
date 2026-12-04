@@ -2418,62 +2418,35 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "3. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Obes", year:"2027", pmid:"43121074",
-    author:"de Quadros LG et al.", pubdate:"Feb. 2027",
+    journal:"Obes Surg", year:"2026", pmid:"42945022",
+    author:"Lauerer J et al.", pubdate:"27.10.2026",
+    added:"27.10.2026",
+    title:"Adipositaschirurgie: cardiometabolischer Phänotyp zeigte schlechtere Gewichtsverlust und Diabetesremission",
+    sum:"Deutsche Einzelzenter-Kohortenstudie mit 588 bariatrischen Patienten, die nach Roux-en-Y oder Sleeve klassifiziert wurden; Vergleich der Adipositas-assoziierten Lebererkrankungen (MASLD) und postoperativer Outcomes.",
+    result:"Cardiometabolischer Cluster (n=49): Gesamtkörpergewichtsverlust 22,1 % nach 12 Monaten vs. 29,5 % im Leber-Cluster (p&lt;0,001); sekundäre T2DM-Verschlechterung in 36 % bei 24 Monaten und 37,5 % bei 60 Monaten gegenüber 0 % im Leber-Cluster (p&lt;0,001). Phänotypisierung ermöglicht Risikorisikostratifizierung und Erwartungsmanagement.",
+    transfer:"Deutsche Klinikdaten, Erstattungsmodell für Adipositaschirurgie gelten lokal"
+  },
+  {
+    journal:"Trials", year:"2026", pmid:"43127618",
+    author:"Vanbrabant E et al.", pubdate:"12.09.2026",
     added:"02.12.2026",
-    title:"Endoskopische Sleeve-Gastroplastie verbesserte Typ-2-Diabetes, Hypertonie und Schlafapnoe konsistent über 40 Studien",
-    sum:"Systematische Evidenzmapping von 40 Studien zur Endoskopischen Sleeve-Gastroplastie (ESG), um Wirkungen auf Adipositas-assoziierte Komorbiditäten und Langzeitergebnisse zu bewerten.",
-    result:"ESG war konsistent assoziiert mit Verbesserungen bei Typ-2-Diabetes, Hypertonie, Dyslipidämie, Insulinresistenz, obstruktiver Schlafapnoe, metabolischem Syndrom und hepatischen Outcomes. Progressiver Gewichtsverlust im ersten Jahr, Erhalt klinisch bedeutsamer Gewichtsabnahme längerfristig. Nebenwirkungen selten und überwiegend mild. ESG funktioniert als multisystem-Intervention jenseits der Waage.",
-    transfer:"Internationale Daten, aber ESG-Zugang in Deutschland durch Einzelfallgenehmigung reguliert – Kostenübernahme prüfpflichtig"
+    title:"Personalisierte Lebensstiländerungen: Vorhersage individueller Behandlungserfolge",
+    sum:"Niederländisches Laufendes Studienprotokoll (n=600) zur Identifizierung von Prädiktoren für Lebensstil-Interventionserfolg durch umfassende individuelle Baseline-Profile (biologisch, psychologisch, Verhalten, Umwelt) mit ökologischer Momentanalyse.",
+    result:"Studiendesign: Clustering-Methode soll Subgruppen mit ähnlichen Charakteristika identifizieren; Hypothese, dass Behandlungsantwort (Gewicht, tägliches Verhalten) auf Cluster-Eigenschaften vorhersehbar ist. Ziel ist Transition von One-Size-Fits-All zu personalisierten Interventionen.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem, Versorgungsforschungsansatz"
   },
   {
-    journal:"Clin Obes", year:"2027", pmid:"43120859",
-    author:"Sockalingam S et al.", pubdate:"Feb. 2027",
+    journal:"BMC Public Health", year:"2026", pmid:"43127379",
+    author:"Kwon RJ et al.", pubdate:"21.08.2026",
     added:"02.12.2026",
-    title:"Best-Health-Rahmen definiert individualisierte Adipositas-Ziele jenseits Gewicht: Versorgungsmodell für internationale Praxis",
-    sum:"Partizipative internationale Konsenskonferenz (15 Teilnehmende aus 10 Ländern) zur Entwicklung eines Treat-to-Target-Rahmens für individualisierte Adipositas-Versorgung mit sechs iterativen Komponenten.",
-    result:"Best Health umfasst: (1) Adipositas-Assessment und Patientenbewusstsein, (2) Identifikation von Werten/Präferenzen, (3) Co-Entwicklung von Zielen, (4) Vereinbarung von Messgrößen, (5) Behandlungsinitiierung, (6) Monitoring. Weight Bias und Stigma-Reduktion als Fundament. Trauma-informierte und digitale Versorgung als Enabler. Framework ist flexibel für verschiedene Settings adaptierbar, ohne universelle Ziele zu verschreiben. Ziel ist person-zentrierte Versorgung statt standardisierter Gewichtsverlust.",
-    transfer:"Internationale Best-Practice-Entwicklung mit Beteiligung deutscher und europäischer Vertreter, Versorgungsmodell unabhängig von Erstattung"
-  },
-  {
-    journal:"South Med J", year:"2026", pmid:"43125538",
-    author:"Oczypok E et al.", pubdate:"02.12.2026",
-    added:"02.12.2026",
-    title:"Strukturierte Ausbildung verdoppelte Adipositas-Verordnungen bei Veteranen-Patienten, nicht im Regelversorgungssystem",
-    sum:"Evaluationsstudie eines Weight-Management-Curriculum für 159 Assistenzärzte in Innerer Medizin an der University of Pittsburgh, gemessen anhand von Wissenstests und Verordnungsquoten.",
-    result:"Wissensscore verbesserte sich von 55,5 % auf 74,6 % (p&lt;0,001), Sicherheit mit Weight-Management-Patienten von 3,2 auf 4,0/5 (p&lt;0,001). Gesamtverordnungsquoten für Gewichtsinterventionen oder Medikamente waren ähnlich wie in Kontrollen (8 % vs. 7 %, p=0,30). Im VA-Kohort jedoch signifikant höher nach Curriculum (13 % vs. 9 %, p&lt;0,05). Effekt der Ausbildung wurde durch Versorgungsstruktur moderiert.",
-    transfer:"USA, zeigt aber, dass Wissenstransfer von Systemstrukturen abhängt – relevant für deutsche Implementierung"
-  },
-  {
-    journal:"JAMA Netw Open", year:"2026", pmid:"43123587",
-    author:"Montgomery BW et al.", pubdate:"01.12.2026",
-    added:"02.12.2026",
-    title:"Soziale Determinanten trennen hispanische Erwachsene in vier Risikoprofile: Adipositas 60–67 %, Diabetes 9–19 %",
-    sum:"Querschnittanalyse von 25.299 hispanischen und lateinamerikanischen Erwachsenen in einem US-Forschungsprogramm zur Identifikation von Subgruppen nach sozialen Determinanten und deren Assoziation mit Adipositas, Typ-2-Diabetes und Depression.",
-    result:"Latente Klassenanalyse identifizierte vier Gruppen nach US-Geburtsort und materiellen/sozialen Ressourcen. Adipositasprävalenz variierte von 60,7 % (nicht-US-geboren, mehr Ressourcen) bis 66,9 % (nicht-US-geboren, weniger Ressourcen). Diabetes-Prävalenz: 8,8–19,1 % mit höchsten Raten bei nicht-US-Geborenen mit weniger Ressourcen. Depression war höher bei US-Geborenen mit weniger Ressourcen (37,7 %). Behandlung als homogene Gruppe verdeckte erhebliche Unterschiede.",
-    transfer:"USA-Studie; Stratifizierung nach sozialen Determinanten übertragbar auf deutsche Risikogruppen-Identifikation"
-  },
-  {
-    journal:"Int J Obes (Lond)", year:"2026", pmid:"43026260",
-    author:"Kontochristopoulou AM et al.", pubdate:"13.11.2026",
-    added:"13.11.2026",
-    title:"Mütterliches Übergewicht und schnelle Säuglingszunahme mediieren Adipositas bei europäischen Kindern",
-    sum:"Europäische Kohortenstudie mit 2663 Kindern (4–12 Jahre) aus sechs Ländern, um zu untersuchen, welche perinatalen Faktoren die Assoziation zwischen mütterlicher Bildung und Kinderadipositas erklären.",
-    result:"Mütterliches Übergewicht (OR 1,54), Adipositas (OR 2,51), Schwangerschaftsdiabetes (OR 4,92), Rauchen in der Schwangerschaft (OR 1,59) und exzessive Gewichtszunahme in der Schwangerschaft (OR 2,00) waren mit Kinderadipositas assoziiert. Mütterliches Übergewicht, Säuglingszunahme und Schwangerschaftsgewichtszunahme medierten 16,6 %, 8,4 % und 7,8 % der Bildungs-Adipositas-Assoziation. Die Ergebnisse deuten darauf hin, dass Interventionen vor und während der Schwangerschaft wichtig sind.",
-    transfer:"Mehrländer-europäische Daten mit vergleichbaren Sozialversicherungssystemen"
-  },
-  {
-    journal:"Obes Surg", year:"2026", pmid:"42986591",
-    author:"Gormsen J et al.", pubdate:"04.11.2026",
-    added:"05.11.2026",
-    title:"Bariatrische Chirurgie bei Fibromyalgie: Vergleichbare Komplikationen, kleinere Lebensqualitätsgewinne",
-    sum:"Dänische Registeranalyse mit 54 Fibromyalgie-Patienten und 292 gematchten Kontrollen, um Outcomes nach metabolisch-bariatrischer Chirurgie zu vergleichen.",
-    result:"Nach mittlerem Follow-up von neun Jahren: Keine signifikanten Unterschiede in frühen (RR 1,31) oder späten Major-Komplikationen (HR 1,00), keine Unterschiede beim Gewichtsverlust. Lebensqualität verbesserte sich in beiden Gruppen, Verbesserungen waren aber nach einem Jahr bei Fibromyalgie-Patienten kleiner. Opioidgebrauch unterschied sich nicht. Fibromyalgie war nicht mit schlechteren perioperativen Outcomes assoziiert.",
-    transfer:"Dänisches Nationalregister mit Einzelfallgenehmigung wie in Deutschland"
+    title:"Übergang zu klinischer Adipositas erhöhte Angststörungsrisiko um 87 Prozent",
+    sum:"Kohortenstudie mit 51.700 UK-Biobank-Teilnehmern zur Assoziation von Adipositastransitionen mit neu diagnostizierten Angststörungen über median 4,83 Jahre Follow-up.",
+    result:"Transition von Nicht-Adipositas zu klinischer Adipositas: adjustierte Hazard Ratio 1,87 (95%-KI 1,35–2,60); Transition von Präadipositas zu klinischer Adipositas: HR 1,29 (1,03–1,63); persistierende klinische Adipositas: HR 1,46 (1,16–1,84). Psychische Folgeerkrankungen sind ein bislang unterbeachtetes Adipositasfolgenmaß.",
+    transfer:"UK-Daten, aber psychische Belastung als Outcomemaß systemunabhängig relevant"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2484,7 +2457,7 @@ const RADAR_STAND = "03.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#adipositas";
 const RADAR_EIGENES = 9;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31", "2027-01-08"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], [], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07"], ["2027-01-07", "2027-05-25", "2027-01-25", "2027-01-11", "2027-01-25", "2027-01-07", "2027-01-07", "2027-01-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [], [], [], ["2027-01-08"], [], [], ["2027-01-07", "2027-01-26", "2027-01-26", "2027-05-07", "2027-01-27"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-25", "2027-05-25", "2027-01-25", "2027-01-11", "2027-02-11"], ["2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2026-12-14"], [], ["2027-01-11", "2027-01-08"]];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2498,7 +2471,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "03.12.2026";
+const NEWS_STAND = "04.12.2026";
 const NEWS = [
   {titel:"App-Programme bei Adipositas: Meta-Analyse zeigt 2,6 kg Unterschied", datum:"2026-10-27", url:"https://www.monitor-versorgungsforschung.de/news/app-programme-bei-adipositas-meta-analyse-zeigt-26-kg-unterschied/"},
   {titel:"Orale Adipositastherapie für Selbstzahler: GreenMedical erweitert Angebot", datum:"2026-09-01", url:"https://www.monitor-versorgungsforschung.de/news/orale-adipositastherapie-fuer-selbstzahler-greenmedical-erweitert-angebot/"},
@@ -2508,7 +2481,7 @@ const NEWS = [
 // Fremde Pressemeldungen zum Thema — taeglich von scripts/newsfeed.py
 // === PRESSE-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
 const PRESSE = [
-  {titel:"Neue EPI-O-Daten zeigen gesundheitliche Folgen schon bei Übergewicht / Von wegen, \"nur ein paar Pfunde zuviel\"", datum:"2026-12-02", url:"https://www.presseportal.de/pm/19840/6402221", quelle:"presseportal.de"},
+  {titel:"Von Mikroplastik bis Übergewicht: Deutsche Hochdruckliga zeichnet innovative Hypertonieforschung aus", datum:"2026-12-02", url:"http://idw-online.de/de/news881899", quelle:"idw"},
 ];
 // === PRESSE-BLOCK-ENDE ===
 
