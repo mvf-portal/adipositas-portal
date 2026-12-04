@@ -2418,18 +2418,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "4. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "4. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Obes Surg", year:"2026", pmid:"42945022",
-    author:"Lauerer J et al.", pubdate:"27.10.2026",
-    added:"27.10.2026",
-    title:"Adipositaschirurgie: cardiometabolischer Phänotyp zeigte schlechtere Gewichtsverlust und Diabetesremission",
-    sum:"Deutsche Einzelzenter-Kohortenstudie mit 588 bariatrischen Patienten, die nach Roux-en-Y oder Sleeve klassifiziert wurden; Vergleich der Adipositas-assoziierten Lebererkrankungen (MASLD) und postoperativer Outcomes.",
-    result:"Cardiometabolischer Cluster (n=49): Gesamtkörpergewichtsverlust 22,1 % nach 12 Monaten vs. 29,5 % im Leber-Cluster (p&lt;0,001); sekundäre T2DM-Verschlechterung in 36 % bei 24 Monaten und 37,5 % bei 60 Monaten gegenüber 0 % im Leber-Cluster (p&lt;0,001). Phänotypisierung ermöglicht Risikorisikostratifizierung und Erwartungsmanagement.",
-    transfer:"Deutsche Klinikdaten, Erstattungsmodell für Adipositaschirurgie gelten lokal"
-  },
   {
     journal:"Trials", year:"2026", pmid:"43127618",
     author:"Vanbrabant E et al.", pubdate:"12.09.2026",
@@ -2448,6 +2439,42 @@ const STUDIES = [
     result:"Transition von Nicht-Adipositas zu klinischer Adipositas: adjustierte Hazard Ratio 1,87 (95%-KI 1,35–2,60); Transition von Präadipositas zu klinischer Adipositas: HR 1,29 (1,03–1,63); persistierende klinische Adipositas: HR 1,46 (1,16–1,84). Psychische Folgeerkrankungen sind ein bislang unterbeachtetes Adipositasfolgenmaß.",
     transfer:"UK-Daten, aber psychische Belastung als Outcomemaß systemunabhängig relevant"
   },
+  {
+    journal:"Obes Surg", year:"2026", pmid:"42945022",
+    author:"Lauerer J et al.", pubdate:"27.10.2026",
+    added:"27.10.2026",
+    title:"Adipositaschirurgie: cardiometabolischer Phänotyp zeigte schlechtere Gewichtsverlust und Diabetesremission",
+    sum:"Deutsche Einzelzenter-Kohortenstudie mit 588 bariatrischen Patienten, die nach Roux-en-Y oder Sleeve klassifiziert wurden; Vergleich der Adipositas-assoziierten Lebererkrankungen (MASLD) und postoperativer Outcomes.",
+    result:"Cardiometabolischer Cluster (n=49): Gesamtkörpergewichtsverlust 22,1 % nach 12 Monaten vs. 29,5 % im Leber-Cluster (p&lt;0,001); sekundäre T2DM-Verschlechterung in 36 % bei 24 Monaten und 37,5 % bei 60 Monaten gegenüber 0 % im Leber-Cluster (p&lt;0,001). Phänotypisierung ermöglicht Risikorisikostratifizierung und Erwartungsmanagement.",
+    transfer:"Deutsche Klinikdaten, Erstattungsmodell für Adipositaschirurgie gelten lokal"
+  },
+  {
+    journal:"J Sch Health", year:"2026", pmid:"43127944",
+    author:"Housley L et al.", pubdate:"Dez. 2026",
+    added:"03.12.2026",
+    title:"Schulverpflegungsprogramm mit Obst und Gemüse senkte Adipositasquote bei Grundschülern",
+    sum:"Retrospektive Querschnittsanalyse von 64.422 Schülern der Klassen K-6 in vier New-Jersey-Städten (2013/14–2023/24), um Assoziationen zwischen Teilnahme am Fresh Fruit and Vegetable Program und Adipositas zu untersuchen.",
+    result:"Zwei aufeinanderfolgende Jahre FFVP-Teilnahme waren mit niedrigeren Adipositasquoten in Klasse 1 (OR 0,86, p=0,001), Klasse 2 (OR 0,87, p=0,008) und Klasse 5 (OR 0,94, p=0,047) assoziiert. Die Assoziation lag somit in der Prävention bei Kindern, nicht nur bei Gewichtsabnahme.",
+    transfer:"USA, aber strukturelle Schulverpflegung analog zu deutschen Schulverpflegungsrichtlinien."
+  },
+  {
+    journal:"J Hum Nutr Diet", year:"2026", pmid:"43127849",
+    author:"van de Riet A et al.", pubdate:"Dez. 2026",
+    added:"03.12.2026",
+    title:"Co-Design-Toolbox für Adipositasbehandlung in Hausarztpraxen entwickelt",
+    sum:"Partizipatives Design-Verfahren mit 54 Diätassistenten und 44 Patienten in den Niederlanden zur Entwicklung einer digitalen Plattform für personalisierte Adipositasversorgung in der Primärversorgung.",
+    result:"Entwicklung einer digitalen Toolbox mit 243 personalisierten Werkzeugen (Arbeitsblätter, Checklisten, Entscheidungshilfen), gekennzeichnet nach Gesundheitskompetenz, kulturellen Speisemustern und Motivation. Kern: Integration in bestehende Dokumentationssysteme und Unterstützung von Verhaltensänderung über reine Ernährungsberatung hinaus.",
+    transfer:"Niederlande, vergleichbares Versicherungssystem, Anforderungen an Versorgungsorganisation übertragbar."
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43127483",
+    author:"Wee WCN et al.", pubdate:"12.09.2026",
+    added:"02.12.2026",
+    title:"Verhaltensinterventionen zur Gewichtskontrolle in Asien: Effekte bescheiden, kulturelle Anpassung nötig",
+    sum:"Systematische Übersicht und Metaanalyse von 55 randomisierten kontrollierten Studien (11.092 Teilnehmer) in Asien zu Effektivität von Verhaltensinterventionen zur Gewichtsreduktion bei Erwachsenen mit Übergewicht oder Adipositas (Suchzeitraum 2008–2023).",
+    result:"Verhaltensinterventionen führten zu statistisch signifikanten, aber klinisch kleinen Reduktionen: Körpergewicht -2,12 kg (95%-KI -2,39 bis -1,85), BMI -0,81 kg/m² (95%-KI -0,94 bis -0,68), Taillenumfang -2,64 cm (95%-KI -3,10 bis -2,17), entsprechend etwa 2,8 % der Ausgangsmaße. Interventionen mit den drei häufigsten Verhaltensänderungstechniken (Wissensaufbau, Feedback/Monitoring, Ziele/Planung) zeigten marginal größere Effekte.",
+    transfer:"Asien, aber Heterogenität methodisch und kulturell; begrenzte Übertragbarkeit auf deutsches Versicherungssystem ohne Anpassung."
+  },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
@@ -2461,7 +2488,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07"], [], [], [
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "03.12.2026";
+const ZUL_STAND = "04.12.2026";
 const ZUL_EIGENE = 2;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 1;

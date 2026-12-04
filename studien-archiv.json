@@ -1,5 +1,31 @@
 [
  {
+  "pmid": "43127944",
+  "journal": "J Sch Health",
+  "year": "2026",
+  "author": "Housley L et al.",
+  "pubdate": "Dez. 2026",
+  "added": "03.12.2026",
+  "transfer": "USA, aber strukturelle Schulverpflegung analog zu deutschen Schulverpflegungsrichtlinien.",
+  "title": "Schulverpflegungsprogramm mit Obst und Gemüse senkte Adipositasquote bei Grundschülern",
+  "sum": "Retrospektive Querschnittsanalyse von 64.422 Schülern der Klassen K-6 in vier New-Jersey-Städten (2013/14–2023/24), um Assoziationen zwischen Teilnahme am Fresh Fruit and Vegetable Program und Adipositas zu untersuchen.",
+  "result": "Zwei aufeinanderfolgende Jahre FFVP-Teilnahme waren mit niedrigeren Adipositasquoten in Klasse 1 (OR 0,86, p=0,001), Klasse 2 (OR 0,87, p=0,008) und Klasse 5 (OR 0,94, p=0,047) assoziiert. Die Assoziation lag somit in der Prävention bei Kindern, nicht nur bei Gewichtsabnahme.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
+  "pmid": "43127849",
+  "journal": "J Hum Nutr Diet",
+  "year": "2026",
+  "author": "van de Riet A et al.",
+  "pubdate": "Dez. 2026",
+  "added": "03.12.2026",
+  "transfer": "Niederlande, vergleichbares Versicherungssystem, Anforderungen an Versorgungsorganisation übertragbar.",
+  "title": "Co-Design-Toolbox für Adipositasbehandlung in Hausarztpraxen entwickelt",
+  "sum": "Partizipatives Design-Verfahren mit 54 Diätassistenten und 44 Patienten in den Niederlanden zur Entwicklung einer digitalen Plattform für personalisierte Adipositasversorgung in der Primärversorgung.",
+  "result": "Entwicklung einer digitalen Toolbox mit 243 personalisierten Werkzeugen (Arbeitsblätter, Checklisten, Entscheidungshilfen), gekennzeichnet nach Gesundheitskompetenz, kulturellen Speisemustern und Motivation. Kern: Integration in bestehende Dokumentationssysteme und Unterstützung von Verhaltensänderung über reine Ernährungsberatung hinaus.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
   "pmid": "43127618",
   "journal": "Trials",
   "year": "2026",
@@ -10,6 +36,19 @@
   "title": "Personalisierte Lebensstiländerungen: Vorhersage individueller Behandlungserfolge",
   "sum": "Niederländisches Laufendes Studienprotokoll (n=600) zur Identifizierung von Prädiktoren für Lebensstil-Interventionserfolg durch umfassende individuelle Baseline-Profile (biologisch, psychologisch, Verhalten, Umwelt) mit ökologischer Momentanalyse.",
   "result": "Studiendesign: Clustering-Methode soll Subgruppen mit ähnlichen Charakteristika identifizieren; Hypothese, dass Behandlungsantwort (Gewicht, tägliches Verhalten) auf Cluster-Eigenschaften vorhersehbar ist. Ziel ist Transition von One-Size-Fits-All zu personalisierten Interventionen.",
+  "aufgenommen": "2026-12-04"
+ },
+ {
+  "pmid": "43127483",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Wee WCN et al.",
+  "pubdate": "12.09.2026",
+  "added": "02.12.2026",
+  "transfer": "Asien, aber Heterogenität methodisch und kulturell; begrenzte Übertragbarkeit auf deutsches Versicherungssystem ohne Anpassung.",
+  "title": "Verhaltensinterventionen zur Gewichtskontrolle in Asien: Effekte bescheiden, kulturelle Anpassung nötig",
+  "sum": "Systematische Übersicht und Metaanalyse von 55 randomisierten kontrollierten Studien (11.092 Teilnehmer) in Asien zu Effektivität von Verhaltensinterventionen zur Gewichtsreduktion bei Erwachsenen mit Übergewicht oder Adipositas (Suchzeitraum 2008–2023).",
+  "result": "Verhaltensinterventionen führten zu statistisch signifikanten, aber klinisch kleinen Reduktionen: Körpergewicht -2,12 kg (95%-KI -2,39 bis -1,85), BMI -0,81 kg/m² (95%-KI -0,94 bis -0,68), Taillenumfang -2,64 cm (95%-KI -3,10 bis -2,17), entsprechend etwa 2,8 % der Ausgangsmaße. Interventionen mit den drei häufigsten Verhaltensänderungstechniken (Wissensaufbau, Feedback/Monitoring, Ziele/Planung) zeigten marginal größere Effekte.",
   "aufgenommen": "2026-12-04"
  },
  {
