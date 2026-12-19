@@ -1,5 +1,117 @@
 [
  {
+  "pmid": "43206929",
+  "journal": "BMC Med",
+  "year": "2026",
+  "author": "Markkanen JO et al.",
+  "pubdate": "14.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12916-026-05488-2",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Finnisches System mit ähnlicher Versicherungsstruktur; App-basierte Minimal-Ressourcen-Ansätze in Routine möglich, Grenzen bei längerfristiger Therapietreue evident.",
+  "title": "Mobiles Verhaltensprogramm hielt Gewichtsverlust 18 Monate partiell, aber nur bei Minderheit stabil",
+  "sum": "Finnische RCT mit 200 Adipositas-Patienten (BMI 30–40 kg/m²) zur langfristigen Wirksamkeit einer Mobile-Health-Verhaltensänderungs-App über 18 Monate (6 Monate aktive Phase, danach Zugang zur App).",
+  "result": "Nach 18 Monaten Retentionsrate 79 % (n=158). Gewichtsverlust in der Interventionsgruppe: −2,5 % bei 6 Monaten, partiell erhalten bei −1,5 % bei 18 Monaten (p=0,009 vs. Baseline). Nur 19 % erreichten ≥5 % Gewichtsverlust; ein Drittel nahm wieder zu. Ohne Face-to-Face-Beratung begrenzte Effektivität für nachhaltige Ergebnisse jenseits der Waage.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43193739",
+  "journal": "Eat Weight Disord",
+  "year": "2026",
+  "author": "Calugi S et al.",
+  "pubdate": "26.09.2026",
+  "added": "15.12.2026",
+  "doi": "10.1007/s40519-026-01910-z",
+  "pubtype": [
+   "Journal Article",
+   "Multicenter Study"
+  ],
+  "errata": [],
+  "transfer": "Italien, europäisches Gesundheitssystem, vergleichbare Versorgungsstrukturen für psychologische Aspekte bei Adipositas.",
+  "title": "Internalisierte Gewichtsstigmatisierung betrifft 48 % der Adipositas-Patienten und verstärkt psychische Belastung",
+  "sum": "Italienische Multicenterstudie mit 438 Patienten mit Adipositas zur Häufigkeit und klinischen Korrelaten internalisierter Gewichtsstigmatisierung (WBIS ≥4).",
+  "result": "Hohe internalisierte Gewichtsstigmatisierung trat bei 48,2 % (211/438) auf. WBIS-Werte waren bei Frauen höher, nicht assoziiert mit BMI oder kardiometabolischen Parametern. Stark assoziiert mit Essstörungen (p<0,001), generalisierter Psychopathologie (p<0,001) und beeinträchtigter Lebensqualität (negativ mit SF-36 mental score, p<0,001). In der Multivariablanalyse blieben Alter, Essstörungen und mentale Lebensqualität unabhängig assoziiert mit WBIS.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43119537",
+  "journal": "Am J Clin Nutr",
+  "year": "2026",
+  "author": "Alufer L et al.",
+  "pubdate": "29.10.2026",
+  "added": "01.12.2026",
+  "doi": "10.1016/j.ajcnut.2026.101513",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Israel, vergleichbares Mittelmeerland-System; Effekt auf Organfett jenseits Gewicht relevant für Prognose kardiovaskulärer und metabolischer Erkrankungen.",
+  "title": "Grüne Mittelmeerdiät führte zu 2,41 % Pankreasfettverlust, metabolisch günstiger als Standard",
+  "sum": "Sekundäranalyse der DIRECT-PLUS-RCT (n=290, 18 Monate) mit MRI-gestützter Messung des Pankreasfetts bei Patienten mit abdominaler Adipositas und Dyslipidämie; Vergleich von Grüne-Mittelmeerdiät, Mittelmeerdiät und Standardempfehlungen.",
+  "result": "Pankreasfett (baseline 17,8±7,6 %) sank am meisten in Grüner-MED-Gruppe [−2,41±5,85 %, −14 % relativ], gefolgt von MED [−1,17±5,89 %, −6,7 %] und HDG [−0,14±6,56 %, −0,8 %] (p<0,05). Pankreasfett-Verlust korrelierte mit Reduktion von Taillenumfang (ρ=0,25), Insulin-Resistenz-Score (ρ=0,21) und BMI (ρ=0,19). Pankreasvolumen zeigte keine signifikanten Veränderungen. Effekt unabhängig von visceralem Adipositätsverlust.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43109992",
+  "journal": "Int J Cardiol",
+  "year": "2027",
+  "author": "Kaufmann CC et al.",
+  "pubdate": "15.02.2027",
+  "added": "30.11.2026",
+  "doi": "10.1016/j.ijcard.2026.135105",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Österreich, deutschsprachig, europäisches Versicherungssystem; NT-proBNP-Interpretation in älteren Adipositas-Kohorten Routine, BMI-stratifizierte Schwellwerte klinisch umsetzbar.",
+  "title": "Adipositas erfordert BMI-spezifische NT-proBNP-Schwellwerte für Prognose bei akutem Herzversagen",
+  "sum": "Österreichische retrospektive Kohortenstudie mit 1.624 älteren Patienten (≥65 Jahre) mit akutem Herzversagen zur Abhängigkeit von NT-proBNP-Werten von BMI und eGFR und deren prognostischer Bedeutung.",
+  "result": "NT-proBNP-Werte waren signifikant niedriger bei Adipositas und erhöht bei Niereninsuffizienz (jeweils β=−0,334 und β=−0,336, p<0,001). BMI und eGFR waren die stärksten unabhängigen Prädiktoren. Optimal-Schwellwerte für 1-Jahres-Mortalität differierten stark: Adipositas Klasse II/III 3.277 ng/L vs. Normal 8.894 ng/L (2,7-fach Unterschied); CKD G4/G5 9.604 vs. G1/2 5.225 ng/L (1,9-fach). NT-proBNP blieb in Cox-Modellen unabhängig assoziiert (aHR 2,25; 95%-KI 1,83–2,77; p<0,001) über alle BMI-Subgruppen.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43015459",
+  "journal": "Nature",
+  "year": "2026",
+  "author": "Pan A et al.",
+  "pubdate": "11.11.2026",
+  "added": "11.11.2026",
+  "doi": "10.1038/s41586-026-11237-5",
+  "pubtype": [
+   "Journal Article",
+   "Validation Study"
+  ],
+  "errata": [],
+  "transfer": "Global vergleichbare Kohorten, Ergebnisse unabhängig von Versicherungssystem; Reclassification hat Implikationen für Screening und Prognose in allen Systemen.",
+  "title": "Klinische vs. präklinische Adipositas: BMI allein unterschätzt Risiko um bis 8,6 %",
+  "sum": "Internationale Kohortenstudie in vier Ländern (China, UK, USA, Spanien) mit 844.108 Teilnehmern zur Validierung einer neuen Klassifikation, die Adipositas anhand von Taillenumfang und Taille-Größe-Verhältnis zusätzlich zu BMI definiert.",
+  "result": "BMI-Einzelmessung unterschätzte klinische Adipositas in 5,2–8,6 %, überschätzte sie in 1,2–3,1 %. Die kombinierte anthropometrische Definition erhöhte die Adipositas-Prävalenz um 3,3–7,4 %. Klinische Adipositas (22,7–31,3 % aller Adipositasfälle) war mit deutlich erhöhter 10-Jahres-Sterblichkeit assoziiert (Hazard Ratio 1,69; 95%-KI 1,64–1,73), während präklinische Adipositas nur modestes Risiko aufwies (1,19; 1,14–1,24). 77–91 % der präklinischen Adipositas schritt in 10 Jahren nicht zu klinischer Adipositas fort.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
+  "pmid": "43000961",
+  "journal": "Med Pr",
+  "year": "2026",
+  "author": "Winciunas PA et al.",
+  "pubdate": "17.12.2026",
+  "added": "09.11.2026",
+  "doi": "10.13075/mp.5893.01759",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Polen, vergleichbare EU-Sozialversicherung; arbeitsmedizinische Datengrundlage und Kostentransparenz direkt anwendbar.",
+  "title": "Adipositas-bedingte Arbeitsunfähigkeit in Polen stieg 2020–2025 um 151 %, Kosten um 235 %",
+  "sum": "Polnische Register-Studie mit Daten der Sozialversicherung (ZUS) zu Arbeitsunfähigkeitstagen und -kosten direkt der Adipositas zugeordnet (ICD-10 E66) von 2020–2025.",
+  "result": "Arbeitsunfähigkeitstage stiegen von 134.977 (2020) auf 338.391 (2025), +150,7 %. Arbeitsunfähigkeitszertifikate stiegen von 7.395 auf 21.807 (+194,9 %). Raten pro 100.000: von 352,7 auf 902,6 Tage, von 19,3 auf 58,2 Zertifikate. Jährliche prozentuale Veränderung +20,9 % (Tage) und +25,1 % (Zertifikate). Höhere Steigerungen bei Frauen (+22,7 % vs. +16,6 %). Sozialausgaben stiegen von 9,5 auf 31,8 Mio. PLN (+235,4 %). Größte Last bei Alter 35–49 Jahren.",
+  "aufgenommen": "2026-12-19"
+ },
+ {
   "pmid": "43182126",
   "journal": "Br J Surg",
   "year": "2026",
