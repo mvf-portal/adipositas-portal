@@ -1,11 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- erzeugt von hub-scripts/studienseiten.py -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://adipositas.m-vf.de/</loc><lastmod>2026-12-19</lastmod></url>
-<url><loc>https://adipositas.m-vf.de/studie/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://adipositas.m-vf.de/neue-studien.html</loc></url>
 <url><loc>https://adipositas.m-vf.de/newsletter.html</loc></url>
+<url><loc>https://adipositas.m-vf.de/studienfinder.html</loc></url>
 <url><loc>https://adipositas.m-vf.de/themen-quellen.html</loc></url>
+<url><loc>https://adipositas.m-vf.de/studie/43206975/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/43206925/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/43206887/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/43206827/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/43202990/</loc><lastmod>2026-12-20</lastmod></url>
+<url><loc>https://adipositas.m-vf.de/studie/43202981/</loc><lastmod>2026-12-20</lastmod></url>
 <url><loc>https://adipositas.m-vf.de/studie/43206929/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://adipositas.m-vf.de/studie/43193739/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://adipositas.m-vf.de/studie/43119537/</loc><lastmod>2026-12-19</lastmod></url>

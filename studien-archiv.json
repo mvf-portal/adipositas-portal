@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43206975",
+  "journal": "J Transl Med",
+  "year": "2026",
+  "author": "Pivonello C et al.",
+  "pubdate": "29.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12967-026-09013-0",
+  "pubtype": [
+   "Journal Article",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Italien, akademisches Zentrum mit standardisierter Ernährungsintervention",
+  "title": "Mediterrane Ernährung modulierte Zirkadianrhythmus und Immunfunktion bei Adipositas",
+  "sum": "Prospektive Interventionsstudie zur Wirkung einer 12-wöchigen Mittelmeerdiät auf Stoffwechsel und Expression von Uhrgenen und angeborenen Immunrezeptoren (TLR4, TLR8) in weißen Blutzellen bei 38 Patienten mit Adipositas.",
+  "result": "Nach 12 Wochen Mittelmeerdiät: Reduktion von Körpergewicht, BMI, Taillenumfang und Fettmasse; Anstieg der HDL-Cholesterin und Morningness-Eveningness-Questionnaire-Score. BMAL1-Expression stieg morgens signifikant an, PER1-, TLR4- und TLR8-Expression sanken nachmittags. Dies deutet auf eine Wiederherstellung der zirkadianen Immunhomöostase hin.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206925",
+  "journal": "BMC Med",
+  "year": "2026",
+  "author": "Yang J et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12916-026-05270-4",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Niederländische Kohorten, vergleichbare europäische Ernährungsmuster und Dokumentation",
+  "title": "Ultraverarbeitete Lebensmittel erhöhten BMI-Anstieg im frühen Kindesalter deutlich",
+  "sum": "Prospektive Kohortenstudie zu Auswirkungen von ultraverarbeiteten Lebensmitteln auf BMI-Entwicklung bei niederländischen Kindern vom Kleinkindalter bis Jugendalter.",
+  "result": "Kinder in der höchsten Quartile der UPF-Zufuhr im Alter von 3 Jahren zeigten einen stärkeren BMI-z-Score-Anstieg bis Alter 10/11 Jahre als Kinder in der niedrigsten Quartile (b=0,22; 95%-KI 0,07–0,37). Der Effekt war in der Altersgruppe 8–12 Jahre überraschenderweise invers. Dies deutet darauf hin, dass frühes Kindesalter eine sensible Phase für den Zusammenhang zwischen UPF und Gewichtszunahme darstellt.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206887",
+  "journal": "BMC Med",
+  "year": "2026",
+  "author": "Guo T et al.",
+  "pubdate": "13.08.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12916-026-05147-6",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, 2.446 Teilnehmer mit Messungen über 36 Jahre – etablierte Kohortenstudie",
+  "title": "Kumulativer BMI-Verlauf von Kindheit bis Mittelalter vorhersagend für kardiovaskuläre Schäden",
+  "sum": "Längsschnittstudie mit 36-jähriger Nachverfolgung zur Assoziation zwischen kumulativer BMI-Last über Lebensphasen und subklinischen kardiovaskulären Outcomes (Steifheit der Arterien, linksventrikuläre Hypertrophie, Intima-Media-Dicke).",
+  "result": "Höhere kumulative BMI-Last während Kindheit, Erwachsenenalter und über den gesamten Lebensverlauf waren signifikant mit erhöhtem Risiko für Arteriosklerose assoziiert (Odds Ratios im Kindesalter: 1,18–2,54, im Erwachsenenalter: 1,25–1,59). Der Effekt war in der Kindheit am stärksten. Blutdruck war der prominenteste Mediator der Assoziationen.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43206827",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Fu Z et al.",
+  "pubdate": "05.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12889-026-30699-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, prospektive nationale Kohortenstudie mit klinisch bedeutsamen Outcomes",
+  "title": "Gemeinsame Trajektorien von Schlaf, Depression und Kognition sagen kardiovaskuläre Erkrankung voraus",
+  "sum": "Latente Klassenanalyse von 3.682 chinesischen Erwachsenen mit Cardiovascular-Kidney-Metabolic-Syndrom (Stadium 0–3), um zu untersuchen, wie gemeinsame Längsverläufe von Schlafdauer, depressiven Symptomen und kognitiver Funktion das Risiko für Herzerkrankung oder Schlaganfall 2015–2020 vorhersagen.",
+  "result": "Drei Trajektorien identifiziert: erhöhte Depression–Kurzschlaf–niedrige Kognition (17,7%, 5-Jahres-Inzidenz 32,5%), kognitiver Abbau (20,8%, 16,5%) und niedriger Stresskomfort (61,5%, 17,9%). Klasse 1 zeigte erhöhtes CVD-Risiko (HR=1,77; 95%-KI 1,49–2,09). Multi-domain-Anomalien identifizierten Hochrisikopatienten.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43202990",
+  "journal": "Cad Saude Publica",
+  "year": "2026",
+  "author": "Santos MDS et al.",
+  "pubdate": "14.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1590/0102-311XPT045326",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, SUS-Versorgungssystem – Erkenntnisse zu Versorgungskontinuität universell anwendbar",
+  "title": "Fragmentierte Adipositas-Versorgung im brasilianischen SUS trotz formaler Netzwerkstruktur",
+  "sum": "Qualitative Evaluationsstudie mit 6 semistrukturierten Interviews mit SUS-Patienten mit Adipositas zur Analyse der Continuity of Care entlang des Adipositas-Versorgungspfads in einer brasilianischen Kommune.",
+  "result": "Erhebliche Lücke zwischen formal strukturiertem Netzwerk und gelebter Versorgungserfahrung: Adipositas wurde nicht als Priorität für Langzeitbetreuung etabliert, Versorgung war fragmentiert und auf Komorbiditäten fokussiert. Schwächen in klinischer, administrativer und informationeller Koordination; Zugangshindernisse; Stigma und Gewichtsstigma als quer liegende Versorgungsbarrieren.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
+  "pmid": "43202981",
+  "journal": "Rev Paul Pediatr",
+  "year": "2026",
+  "author": "Garcia MC et al.",
+  "pubdate": "14.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1590/1984-0462/2026/44/2026157",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, beschleunigungsmesser-validierte Aktivitätsmessung – methodisch robust",
+  "title": "Wöchentlicher Konsum von Softdrinks und Gemüse assoziiert mit höherer körperlicher Aktivität",
+  "sum": "Querschnittsstudie bei 51 Kindern mit Übergewicht (7–12 Jahre) zur Assoziation zwischen Häufigkeit des Konsums von Softdrinks, ultraverarbeiteten Lebensmitteln, Früchten und Gemüse sowie Mustern der körperlichen Aktivität (gemessen per Beschleunigungsmesser).",
+  "result": "Kinder, die Softdrinks oder Gemüse einmal pro Woche konsumierten, zeigten höhere durchschnittliche Beschleunigung und mehr Zeit bei leichter, moderater und intensiver körperlicher Aktivität als Nicht- oder Tageskonsumenten. Jungen zeigten weniger negatives Intensitäts-Gradient als Mädchen. Effekte deuten auf Assoziation zwischen diesen Konsummustern und höheren Aktivitätsleveln hin.",
+  "aufgenommen": "2026-12-20"
+ },
+ {
   "pmid": "43206929",
   "journal": "BMC Med",
   "year": "2026",
