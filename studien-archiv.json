@@ -1,5 +1,113 @@
 [
  {
+  "pmid": "43210394",
+  "journal": "Eat Weight Disord",
+  "year": "2026",
+  "author": "Al Ajmi T et al.",
+  "pubdate": "30.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1007/s40519-026-01914-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Großbritannien, vergleichbar strukturiertes Programm; psychische Faktoren beeinflussen Behandlungserfolg",
+  "title": "Psychische Belastung und Essverhalten sagen Behandlungserfolg voraus",
+  "sum": "Latente-Profil-Analyse von 263 Erwachsenen in einem Gewichtsmanagement-Programm zur Identifikation von Gruppen mit unterschiedlichen psychischen Herausforderungen und Essverhalten.",
+  "result": "Drei Profile: Profile 1 (moderate psychische Belastung + emotionales Essen) und Profile 2 (schwere psychische Belastung + dysreguliertes Essen) zeigten höhere Ausgangsgewichte (+6,3 kg bzw. +8,6 kg vs. Profile 3), doch Profilzugehörigkeit vorhersagte Gewichtsveränderung nach 12 Monaten nicht (p > 0,05). Befund unterstreicht Rolle von psychischer Gesundheit bei Adipositas-Versorgung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43210349",
+  "journal": "Eat Weight Disord",
+  "year": "2026",
+  "author": "de Azevedo DC et al.",
+  "pubdate": "30.09.2026",
+  "added": "18.12.2026",
+  "doi": "10.1007/s40519-026-01911-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien, aber Ergebnis zu universellen Schlaf-Metabolismus-Effekten übertragbar",
+  "title": "Zu kurzer Schlaf verschärft Fettstoffwechsel bei Adipositas im Kindesalter",
+  "sum": "Querschnittstudie von 101 Kindern mit Adipositas (7–12 Jahre) zur Assoziation zwischen Schlafdauer und Blutfettwerten, stratifiziert nach Adipositas-Schweregrad.",
+  "result": "Mittlere Schlafdauer 8,61 ± 1,58 h/Tag; 48,5 % schliefen <9 h/Tag. Kurzer Schlaf assoziiert mit schwerer Adipositas (57,1 %; p = 0,05). Inverse Assoziation zwischen Schlafdauer und LDL-C nur in nicht-schwerer Adipositas-Gruppe (β = -4,11; p = 0,04). Schaffung gesunder Schlafgewohnheiten empfohlen als Teil der Adipositas-Versorgung.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43208646",
+  "journal": "Saudi Med J",
+  "year": "2026",
+  "author": "Amer OE et al.",
+  "pubdate": "24.11.2026",
+  "added": "18.12.2026",
+  "doi": "10.15537/1658-3175.8886",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Mittlerer Osten, Schulsetting; Familienrisiko und Verhalten sind Versorgungsanker",
+  "title": "Adipositas bei Jugendlichen: Familiengeschichte stärker als Wissen",
+  "sum": "Querschnittstudie von 2.518 saudi-arabischen Schülern (12–18 Jahre) zu Prävalenz und Determinanten von Übergewicht/Adipositas sowie kardiometabolischen Profilen.",
+  "result": "Übergewicht-Prävalenz 18,9 %, Adipositas 16,4 %; Jungen stärker betroffen (23,0 % vs. 10,4 %). Positive Familiengeschichte stark assoziiert mit Übergewicht (OR 1,55) und Adipositas (OR 2,02). Moderate vs. niedrige körperliche Aktivität mit Übergewicht assoziiert (OR 1,29), nicht aber mit Adipositas. Ernährungs- und Diabetes-Wissen nicht signifikant assoziiert. Ergebnis zeigt begrenzte Wirkung von Health Literacy ohne familiäre/biologische Faktoren.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43206763",
+  "journal": "BMC Gastroenterol",
+  "year": "2026",
+  "author": "Chen S et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12876-026-05370-8",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber Körperkompositions-Epidemiologie ethnienunabhängig",
+  "title": "Bauchfett stärker mit Fettleber assoziiert als Muskelmangel",
+  "sum": "Querschnittsstudie von 2.070 Erwachsenen (1.563 Tibeter, 507 Han) zur Rolle von Körperkomposition (Muskelmasse, Fettmasse) für Hepatic Steatosis und MASLD, gemessen per Bioimpedanzanalyse und Ultraschall.",
+  "result": "Adipositas-Prävalenz ~52 %, MASLD ~50 %. Hohe Adipositas (HA) allein war stärkster Prädiktor für Steatosis (Tibeter OR 6,89; Han OR 5,65) und MASLD (OR 8,41 bzw. 6,26). Niedriger ASMI-basierter kombinierter Phänotyp (niedrige Muskelmasse + Adipositas) nicht signifikant assoziiert. Ergebnis zeigt Adipositas, nicht Sarcopenie, als kardinales Folgeerkrankungs-Risiko bei Screening.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43203476",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Megaly MG et al.",
+  "pubdate": "01.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.49759",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, National Inpatient Sample; aber Trend zu Ersetzung stationärer durch ambulante Versorgung in Deutschland unterschiedlich reguliert",
+  "title": "Adipositaschirurgie-Versorgung in den USA verlagert sich in ambulante Settings",
+  "sum": "Querschnittstudie mit Daten des US-National Inpatient Sample 2013–2023: Charakterisierung von Trends bei stationären Magen-Bypass- und Sleeve-Gastrektomie-Patienten.",
+  "result": "372.381 Fälle, 1,86 Millionen gewichtet. Sleeve-Anteil am höchsten 2017 (72,9 %), sank 2023 auf 64,0 %. Medicaid-Anteil stieg deutlich (RYGB: 12,0 % auf 24,6 %; SG: 8,5 % auf 27,5 %). Prävalenz Diabetes sank (RYGB 38,9 % → 29,6 %; SG 26,1 % → 22,9 %), ebenso Hypertonie. Komplikationen nahmen ab. Kosten RYGB > SG (19.320 vs. 14.757 USD 2023). Befund zeigt Verschiebung zu weniger invasiven Verfahren und zu Medicaid-Versicherten.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
+  "pmid": "43167283",
+  "journal": "Transl Psychiatry",
+  "year": "2026",
+  "author": "Yang J et al.",
+  "pubdate": "10.12.2026",
+  "added": "10.12.2026",
+  "doi": "10.1038/s41398-026-04616-z",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, aber metabolische Phänotypen international vergleichbar",
+  "title": "Metabolische Syndrome erhöht Risiko für kombinierte Herz-Depression-Erkrankung",
+  "sum": "Prospektive Kohortenstudie von 5.006 chinesischen Erwachsenen aus China Health and Retirement Longitudinal Study zur Assoziation zwischen Triglyzerid-Glukose-BMI und inzidenter Herz-Kreislauf-Depression-Komorbidität über 7,92 Jahre.",
+  "result": "795 Fälle kardiovaskulär-depressiver Komorbidität während Nachverfolgung. TyG-BMI zeigte stärkste Assoziation: je SD-Erhöhung +20 % erhöhtes Risiko (HR 1,20; KI 1,12–1,29). Positive Dosis-Wirkungs-Beziehung beobachtet. Sensitivitätsanalysen insgesamt konsistent. Befund unterstreicht kardio-metabolische Folgeerkrankungen als Versorgungsergebnis, nicht nur Gewicht.",
+  "aufgenommen": "2026-12-21"
+ },
+ {
   "pmid": "43206975",
   "journal": "J Transl Med",
   "year": "2026",
