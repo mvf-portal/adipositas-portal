@@ -2423,9 +2423,29 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
+  {
+    journal:"PeerJ", year:"2026", pmid:"43225688",
+    author:"Wang P et al.", pubdate:"18.12.2026",
+    added:"22.12.2026", doi:"10.7717/peerj.22049",
+    pubtype:["Journal Article", "Network Meta-Analysis", "Systematic Review", "Comparative Study"], errata:[],
+    title:"Ballspiele verbessern Exekutivfunktion bei Kindern mit Übergewicht am stärksten",
+    sum:"Netzwerk-Metaanalyse von 16 Studien mit 1.204 Kindern und Jugendlichen (Alter 8–14 Jahre), die 6 Trainingsmodalitäten verglich: Ballspiele, aerob, Multikomponent, Tanz, HIIT, Kampfsport, gemessen mit Flanker/Stroop/Go-No-Go.",
+    result:"Insgesamt zeigte Bewegung signifikant bessere Inhibitorische Kontrolle als Kontrolle (SMD=0,55, 95%-KI [0,32–0,78]). Ballspiele rangierten erste (P-Score 0,91) mit SMD=1,03 (95%-KI [0,58–1,48]), gefolgt HIIT (SMD=0,69, 95%-KI [0,15–1,23]) und Aerobic (SMD=0,44, 95%-KI [0,05–0,82]). Ballspiele unterschieden sich signifikant von Multikomponent (SMD=0,73, 95%-KI [0,15–1,32]). CINeMA-Bewertung: Vertrauen sehr gering; größere RCTs erforderlich.",
+    transfer:"Internationale Evidenz, motorische Effekte universal, Übertragung auf deutsche Schulen grundsätzlich möglich"
+  },
+  {
+    journal:"BMC Public Health", year:"2026", pmid:"43224309",
+    author:"Nie Y et al.", pubdate:"01.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12889-026-29723-w",
+    pubtype:["Journal Article"], errata:[],
+    title:"Schulisches Multiprogramm (ProudMe) verbesserte Schulkafeterien-Scores, aber nicht Schülergewicht",
+    sum:"Zweiphasige Implementierungsstudie in 12 Schulen mit 266 Schülern, ProudMe umfasste Kantinen-, PE-, KI-Counseling- und Personalschulung; gemessen wurden Kantinen-Scores, Gesundheitsverhalten und BMI-z-Werte.",
+    result:"Phase 2 (n=165 Schüler) zeigte bessere Implementierung als Phase 1 (n=33). Kantinen-Scores stiegen stärker in Phase 2 (Mdiff=+8,3, p=0,10, d=1,53) versus Phase 1 (Mdiff=+4,67, p=0,06, d=1,14) und sanken in Kontrollen (Mdiff=-2,36). Keine signifikanten Unterschiede in Schülergesundheitsverhalten oder BMI-z-Scores. Phase-2-Nachhaltigkeitsscore 8,4/10; Barrieren: Zeitdruck, Tests, Technikausfälle, geringe Zustimmungsrate.",
+    transfer:"USA (Louisiana), strukturelle Ressourcenunterschiede, Adaptierbarkeit auf deutsche Schulen offen"
+  },
   {
     journal:"Hepatol Commun", year:"2027", pmid:"43221520",
     author:"Åberg F et al.", pubdate:"01.01.2027",
@@ -2447,16 +2467,6 @@ const STUDIES = [
     transfer:"Schweden, vergleichbarer Versorgungskontext, lange Nachverfolgung mit Registerdaten"
   },
   {
-    journal:"PeerJ", year:"2026", pmid:"43225688",
-    author:"Wang P et al.", pubdate:"18.12.2026",
-    added:"22.12.2026", doi:"10.7717/peerj.22049",
-    pubtype:["Journal Article", "Network Meta-Analysis", "Systematic Review", "Comparative Study"], errata:[],
-    title:"Ballspiele verbessern Exekutivfunktion bei Kindern mit Übergewicht am stärksten",
-    sum:"Netzwerk-Metaanalyse von 16 Studien mit 1.204 Kindern und Jugendlichen (Alter 8–14 Jahre), die 6 Trainingsmodalitäten verglich: Ballspiele, aerob, Multikomponent, Tanz, HIIT, Kampfsport, gemessen mit Flanker/Stroop/Go-No-Go.",
-    result:"Insgesamt zeigte Bewegung signifikant bessere Inhibitorische Kontrolle als Kontrolle (SMD=0,55, 95%-KI [0,32–0,78]). Ballspiele rangierten erste (P-Score 0,91) mit SMD=1,03 (95%-KI [0,58–1,48]), gefolgt HIIT (SMD=0,69, 95%-KI [0,15–1,23]) und Aerobic (SMD=0,44, 95%-KI [0,05–0,82]). Ballspiele unterschieden sich signifikant von Multikomponent (SMD=0,73, 95%-KI [0,15–1,32]). CINeMA-Bewertung: Vertrauen sehr gering; größere RCTs erforderlich.",
-    transfer:"Internationale Evidenz, motorische Effekte universal, Übertragung auf deutsche Schulen grundsätzlich möglich"
-  },
-  {
     journal:"Front Public Health", year:"2026", pmid:"43201344",
     author:"Zhu J et al.", pubdate:"02.12.2026",
     added:"17.12.2026", doi:"10.3389/fpubh.2026.1945072",
@@ -2467,14 +2477,14 @@ const STUDIES = [
     transfer:"UK, USA, generalisierbar für Routineuntersuchungen ohne Spezialgeräte"
   },
   {
-    journal:"BMC Public Health", year:"2026", pmid:"43224309",
-    author:"Nie Y et al.", pubdate:"01.10.2026",
-    added:"21.12.2026", doi:"10.1186/s12889-026-29723-w",
-    pubtype:["Journal Article"], errata:[],
-    title:"Schulisches Multiprogramm (ProudMe) verbesserte Schulkafeterien-Scores, aber nicht Schülergewicht",
-    sum:"Zweiphasige Implementierungsstudie in 12 Schulen mit 266 Schülern, ProudMe umfasste Kantinen-, PE-, KI-Counseling- und Personalschulung; gemessen wurden Kantinen-Scores, Gesundheitsverhalten und BMI-z-Werte.",
-    result:"Phase 2 (n=165 Schüler) zeigte bessere Implementierung als Phase 1 (n=33). Kantinen-Scores stiegen stärker in Phase 2 (Mdiff=+8,3, p=0,10, d=1,53) versus Phase 1 (Mdiff=+4,67, p=0,06, d=1,14) und sanken in Kontrollen (Mdiff=-2,36). Keine signifikanten Unterschiede in Schülergesundheitsverhalten oder BMI-z-Scores. Phase-2-Nachhaltigkeitsscore 8,4/10; Barrieren: Zeitdruck, Tests, Technikausfälle, geringe Zustimmungsrate.",
-    transfer:"USA (Louisiana), strukturelle Ressourcenunterschiede, Adaptierbarkeit auf deutsche Schulen offen"
+    journal:"BMC Gastroenterol", year:"2026", pmid:"43224181",
+    author:"Uriza-Pinzón JP et al.", pubdate:"01.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12876-026-05411-2",
+    pubtype:["Journal Article", "Systematic Review"], errata:[],
+    title:"Lebensstiländerungen bei metabolischer Fettlebererkrankung: Leitlinien empfehlen Kalorienbegrenzung und Mittelmeerdiät, belegen diese aber nur schwach",
+    sum:"Systematische Übersicht von 20 klinischen Leitlinien zur metabolischen Steatosis (MASLD/MASH) mit Bewertung von Ernährungs- und Bewegungsempfehlungen nach Evidenzqualität.",
+    result:"75 Ernährungs- und 30 Bewegungsempfehlungen extrahiert: 70% fokussieren auf Kalorienreduktion, 55% auf Mittelmeerdiät, 50% auf Ausdauertraining, 35% auf Krafttraining. Jedoch nur 11% der Ernährungsempfehlungen und 27% der Bewegungsempfehlungen waren durch Evidenz der höchsten Kategorie gestützt; 31% bzw. 33% durch zweite Kategorie. AGREE-II-Scores für methodische Qualität niedrig (Rigor: 24,7%, Anwendbarkeit: 17,7%).",
+    transfer:"Europäische und internationale Leitlinien, direkt auf deutsches Versorgungssystem übertragbar"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2489,7 +2499,7 @@ const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-1
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "22.12.2026";
+const ZUL_STAND = "23.12.2026";
 const ZUL_EIGENE = 2;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 1;
