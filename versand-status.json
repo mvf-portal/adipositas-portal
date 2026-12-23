@@ -1,31 +1,30 @@
 {
  "hub": "Knowledge-Hub Adipositas",
  "domain": "adipositas.m-vf.de",
- "datum": "2026-12-22",
+ "datum": "2026-12-23",
  "stand": "terminiert",
- "titel": "MVF Adipositas-Newsletter 22.12.2026",
- "betreff": "Neueste Studien - Adipositas – 22. Dezember 2026",
- "anzahl": 6,
+ "titel": "MVF Adipositas-Newsletter 23.12.2026",
+ "betreff": "Neueste Studien - Adipositas – 23. Dezember 2026",
+ "anzahl": 5,
  "pmids": [
-  "43219208",
-  "43218409",
-  "43213927",
-  "43210744",
-  "43123288",
-  "43024973"
+  "43225688",
+  "43224309",
+  "43221520",
+  "43208917",
+  "43201344"
  ],
- "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100758",
- "termin_utc": "2026-12-22T09:00:00+00:00",
- "empfaenger": 10,
- "listengroesse": 5846,
+ "kampagne": "https://us6.admin.mailchimp.com/campaigns/edit?id=9100792",
+ "termin_utc": "2026-12-23T09:00:00+00:00",
+ "empfaenger": 11,
+ "listengroesse": 5840,
  "beanstandungen": [],
  "aussortiert": [],
  "pool": {
   "geholt": 220,
-  "bekannt": 103,
-  "pool": 53,
-  "gewaehlt": 6,
-  "neu": 6
+  "bekannt": 108,
+  "pool": 51,
+  "gewaehlt": 5,
+  "neu": 5
  },
  "rubriken": {
   "radar": "1525c915e5060fa3",

@@ -1,5 +1,98 @@
 [
  {
+  "pmid": "43225688",
+  "journal": "PeerJ",
+  "year": "2026",
+  "author": "Wang P et al.",
+  "pubdate": "18.12.2026",
+  "added": "22.12.2026",
+  "doi": "10.7717/peerj.22049",
+  "pubtype": [
+   "Journal Article",
+   "Network Meta-Analysis",
+   "Systematic Review",
+   "Comparative Study"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz, motorische Effekte universal, Übertragung auf deutsche Schulen grundsätzlich möglich",
+  "title": "Ballspiele verbessern Exekutivfunktion bei Kindern mit Übergewicht am stärksten",
+  "sum": "Netzwerk-Metaanalyse von 16 Studien mit 1.204 Kindern und Jugendlichen (Alter 8–14 Jahre), die 6 Trainingsmodalitäten verglich: Ballspiele, aerob, Multikomponent, Tanz, HIIT, Kampfsport, gemessen mit Flanker/Stroop/Go-No-Go.",
+  "result": "Insgesamt zeigte Bewegung signifikant bessere Inhibitorische Kontrolle als Kontrolle (SMD=0,55, 95%-KI [0,32–0,78]). Ballspiele rangierten erste (P-Score 0,91) mit SMD=1,03 (95%-KI [0,58–1,48]), gefolgt HIIT (SMD=0,69, 95%-KI [0,15–1,23]) und Aerobic (SMD=0,44, 95%-KI [0,05–0,82]). Ballspiele unterschieden sich signifikant von Multikomponent (SMD=0,73, 95%-KI [0,15–1,32]). CINeMA-Bewertung: Vertrauen sehr gering; größere RCTs erforderlich.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43224309",
+  "journal": "BMC Public Health",
+  "year": "2026",
+  "author": "Nie Y et al.",
+  "pubdate": "01.10.2026",
+  "added": "21.12.2026",
+  "doi": "10.1186/s12889-026-29723-w",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA (Louisiana), strukturelle Ressourcenunterschiede, Adaptierbarkeit auf deutsche Schulen offen",
+  "title": "Schulisches Multiprogramm (ProudMe) verbesserte Schulkafeterien-Scores, aber nicht Schülergewicht",
+  "sum": "Zweiphasige Implementierungsstudie in 12 Schulen mit 266 Schülern, ProudMe umfasste Kantinen-, PE-, KI-Counseling- und Personalschulung; gemessen wurden Kantinen-Scores, Gesundheitsverhalten und BMI-z-Werte.",
+  "result": "Phase 2 (n=165 Schüler) zeigte bessere Implementierung als Phase 1 (n=33). Kantinen-Scores stiegen stärker in Phase 2 (Mdiff=+8,3, p=0,10, d=1,53) versus Phase 1 (Mdiff=+4,67, p=0,06, d=1,14) und sanken in Kontrollen (Mdiff=-2,36). Keine signifikanten Unterschiede in Schülergesundheitsverhalten oder BMI-z-Scores. Phase-2-Nachhaltigkeitsscore 8,4/10; Barrieren: Zeitdruck, Tests, Technikausfälle, geringe Zustimmungsrate.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43221520",
+  "journal": "Hepatol Commun",
+  "year": "2027",
+  "author": "Åberg F et al.",
+  "pubdate": "01.01.2027",
+  "added": "21.12.2026",
+  "doi": "10.1097/HC9.0000000000001106",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, europäisches Versicherungssystem, vergleichbare Präventionsaufgaben",
+  "title": "Alkoholkonsum und Bauchfett erklären Anstieg der leberassoziierten Sterblichkeit in Finnland",
+  "sum": "Die Studie analysierte Risikofaktoren für leberassoziierte Todesfälle anhand von neun finnischen Bevölkerungsuntersuchungen (1987–2023) mit 38.659 Erwachsenen und 15 Jahren Nachverfolgung.",
+  "result": "Alkoholkonsum war der stärkste Einflussfaktor für den Mortalitätsanstieg (53 % Zunahme bei Männern, 51 % bei Frauen von 1987 zu 2002). Eine gleichzeitige 20%ige Reduktion von Alkoholkonsum und Bauchfett würde künftige Lebermortalität um 14 %/23 % (Frauen/Männer) senken. Das Erkrankungsrisiko wurde durch gemessene Risikofaktoren adäquat abgebildet.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43208917",
+  "journal": "Scand J Urol",
+  "year": "2026",
+  "author": "Majbar E et al.",
+  "pubdate": "18.12.2026",
+  "added": "18.12.2026",
+  "doi": "10.2340/sju.v61.47214",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbarer Versorgungskontext, lange Nachverfolgung mit Registerdaten",
+  "title": "Metabolisches Syndrom nicht mit gutartigem Prostataadenom verbunden – 30-Jahres-Kohortenstudie",
+  "sum": "Schwedische Kohortenstudie mit 8.135 Männern (2.713 mit metabolischem Syndrom), 30 Jahre Nachverfolgung über nationale Gesundheitsregister auf klinisches Prostataadenom, TRUS-gestützte Vergrößerung und Operationen.",
+  "result": "Metabolisches Syndrom war NICHT assoziiert mit TRUS-gestütztem Adenom (HR 0,88, 95%-KI 0,75–1,04, p=0,148), Operationen (HR 0,98, 95%-KI 0,81–1,19, p=0,830) oder LUTS (HR 0,97, 95%-KI 0,88–1,06, p=0,472). Einzelkomponenten zeigten kleine und inkonsistente Assoziationen.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
+  "pmid": "43201344",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Zhu J et al.",
+  "pubdate": "02.12.2026",
+  "added": "17.12.2026",
+  "doi": "10.3389/fpubh.2026.1945072",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK, USA, generalisierbar für Routineuntersuchungen ohne Spezialgeräte",
+  "title": "DXA-Ersatzverfahren ermöglicht Risikoklassifizierung bei Sarkopenischer Adipositas",
+  "sum": "Studie entwickelte und validierte praktische Ersatzgleichungen für Körperkomposition anhand von 38.542 UK-Biobank-Teilnehmern, getestet auf 168.875 Hochrisiko-Patienten zur Diagnose sarkopenischer Adipositas nach ESPEN/EASO-Algorithmus.",
+  "result": "Neue DXA-Ersatzgleichungen korrelierten stark (R² bis 0,80 für ALM, bis 0,89 für FM). Die neue Klassifikation zeigte bessere Prognostik als konventionelle Verfahren; höchstes Risiko für Folgeerkrankungen bei Kombination niedriger Muskelkraft und ungünstiger Körperkomposition. Praktisches Risikoklassifizierungsverfahren bei fehlender DXA-Verfügbarkeit.",
+  "aufgenommen": "2026-12-23"
+ },
+ {
   "pmid": "43219208",
   "journal": "J Hum Nutr Diet",
   "year": "2026",

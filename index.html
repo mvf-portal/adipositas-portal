@@ -2423,79 +2423,69 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "22. Dez. 2026, 05:24 Uhr";
+const SNAP_DATE = "23. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"PLoS One", year:"2026", pmid:"43210744",
-    author:"Wang CY et al.", pubdate:"18.12.2026",
-    added:"18.12.2026", doi:"10.1371/journal.pone.0364268",
+    journal:"Hepatol Commun", year:"2027", pmid:"43221520",
+    author:"Åberg F et al.", pubdate:"01.01.2027",
+    added:"21.12.2026", doi:"10.1097/HC9.0000000000001106",
     pubtype:["Journal Article"], errata:[],
-    title:"Pulsdruck verdoppelt kardiovaskuläres Sterblichkeitsrisiko bei Metabolischem Syndrom",
-    sum:"Bevölkerungsbasierte Kohortenstudie mit 377.729 Erwachsenen ≥20 Jahren (Gesundheitsuntersuchungen 1997–2016, Taiwan); Nachbeobachtung 13,5±4,5 Jahre; Klassifizierung nach alters- und geschlechtsspezifischen Pulsdruck-Kategorien; Sterblichkeitsergebnisse aus Todesregister.",
-    result:"19,9% entwickelten klinische kardiovaskuläre Erkrankungen. Bei sehr hohem Pulsdruck (&gt;+2 SD): erhöhte Mortalität in Gesamtstichprobe (HR 1,24–1,28), kardiovaskuläre Mortalität (HR 2,05–1,36), Schlaganfall-Mortalität (HR 2,21–1,82). Bei Metabolischem Syndrom Sterblichkeits-HR 1,28 (sehr hoher Pulsdruck). Pulsdruck × MetS-Interaktionstests nicht signifikant (p=0,56–0,28). Pulsdruck zeigte höchste diskriminative Fähigkeit unter 6 Insulinresistenz-Indices, obgleich Diskrimination bescheiden war (AUC 60,9%, 95%-CI 58,7–63,0%).",
-    transfer:"Taiwan – ähnliche epidemiologische Strukturen wie Mitteleuropa; Pulsdruck als einfacher Mortalitäts-Marker übertragbar"
+    title:"Alkoholkonsum und Bauchfett erklären Anstieg der leberassoziierten Sterblichkeit in Finnland",
+    sum:"Die Studie analysierte Risikofaktoren für leberassoziierte Todesfälle anhand von neun finnischen Bevölkerungsuntersuchungen (1987–2023) mit 38.659 Erwachsenen und 15 Jahren Nachverfolgung.",
+    result:"Alkoholkonsum war der stärkste Einflussfaktor für den Mortalitätsanstieg (53 % Zunahme bei Männern, 51 % bei Frauen von 1987 zu 2002). Eine gleichzeitige 20%ige Reduktion von Alkoholkonsum und Bauchfett würde künftige Lebermortalität um 14 %/23 % (Frauen/Männer) senken. Das Erkrankungsrisiko wurde durch gemessene Risikofaktoren adäquat abgebildet.",
+    transfer:"Finnland, europäisches Versicherungssystem, vergleichbare Präventionsaufgaben"
   },
   {
-    journal:"Front Public Health", year:"2026", pmid:"43213927",
-    author:"Song Y et al.", pubdate:"04.12.2026",
-    added:"19.12.2026", doi:"10.3389/fpubh.2026.2004777",
+    journal:"Scand J Urol", year:"2026", pmid:"43208917",
+    author:"Majbar E et al.", pubdate:"18.12.2026",
+    added:"18.12.2026", doi:"10.2340/sju.v61.47214",
     pubtype:["Journal Article"], errata:[],
-    title:"Sarkopene Adipositas betrifft 10,5% der älteren Erwachsenen in Chinesischer Industriestadt",
-    sum:"Querschnittstudie mit 1.807 Teilnehmern ≥45 Jahren in Bengbu, China (2024); Screening auf Sarcopenia mit SARC-CalF, Adipositas nach BMI oder Taillenumfang; Untersuchung demografischer und Lebensstilfaktoren.",
-    result:"Prävalenz sarkopener Adipositas: 10,5%. Assoziiert mit höherem Alter, weiblichem Geschlecht, ländlichem Wohnort, niedrigerem Bildungsstand, prolongierter Sitzdauer, depressiven Symptomen, Hypertonie, Diabetes, zerebrovaskulären Erkrankungen, Hyperlipidämie. Stärkste Joint Association: Alter ≥65 Jahre + niedrige körperliche Aktivität vs. 45–64 Jahre + hohe Aktivität (OR 13,73, 95%-CI 5,58–33,80). Ländlich + niedrige Aktivität vs. urban + hohe Aktivität (OR 4,35, 95%-CI 1,87–10,12).",
-    transfer:"China – demografischer Wandel ähnlich Europa; Prävalenz sarkopener Adipositas in Altersgruppen relevant"
+    title:"Metabolisches Syndrom nicht mit gutartigem Prostataadenom verbunden – 30-Jahres-Kohortenstudie",
+    sum:"Schwedische Kohortenstudie mit 8.135 Männern (2.713 mit metabolischem Syndrom), 30 Jahre Nachverfolgung über nationale Gesundheitsregister auf klinisches Prostataadenom, TRUS-gestützte Vergrößerung und Operationen.",
+    result:"Metabolisches Syndrom war NICHT assoziiert mit TRUS-gestütztem Adenom (HR 0,88, 95%-KI 0,75–1,04, p=0,148), Operationen (HR 0,98, 95%-KI 0,81–1,19, p=0,830) oder LUTS (HR 0,97, 95%-KI 0,88–1,06, p=0,472). Einzelkomponenten zeigten kleine und inkonsistente Assoziationen.",
+    transfer:"Schweden, vergleichbarer Versorgungskontext, lange Nachverfolgung mit Registerdaten"
   },
   {
-    journal:"Acta Diabetol", year:"2026", pmid:"43123288",
-    author:"Acquati S et al.", pubdate:"02.12.2026",
-    added:"02.12.2026", doi:"10.1007/s00592-026-02818-x",
-    pubtype:["Journal Article"], errata:[],
-    title:"Orale Zweifachtherapie könnte therapeutische Trägheit bei Typ-2-Diabetes in Italien senken",
-    sum:"SWOT-Analyse mit 28 italienischen Diabetologen zur Umsetzbarkeit einer oral kombinierten Therapie (orales Semaglutid + SGLT2-Inhibitor) im klinischen Alltag; Konsensverfahren mit 45 Items, bewertet auf 9-Punkte-Likert-Skala.",
-    result:"Konsens zur Relevanz für alle Stärken und Chancen erreicht. Stärken: verbesserte glykämische Kontrolle, Körpergewicht, kardiometabolische Parameter, niedriges Hypoglykämierisiko. Chancen: höhere Erreichung therapeutischer Ziele, Reduktion kardiovaskulärer Ereignisse, verbesserte Lebensqualität. Schwächen: gastrointestinale Nebenwirkungen, begrenzte RCT-Evidenz für kombinierte kardiovaskuläre und renale Outcomes, höhere Arzneimittelkosten. Bedrohungen: Arzneimittelbudget und regionale Unterschiede in Erstattung.",
-    transfer:"Italien – südeuropäisches Sozialversicherungssystem, vergleichbar mit Deutschland bei Erstattungsfragen"
+    journal:"PeerJ", year:"2026", pmid:"43225688",
+    author:"Wang P et al.", pubdate:"18.12.2026",
+    added:"22.12.2026", doi:"10.7717/peerj.22049",
+    pubtype:["Journal Article", "Network Meta-Analysis", "Systematic Review", "Comparative Study"], errata:[],
+    title:"Ballspiele verbessern Exekutivfunktion bei Kindern mit Übergewicht am stärksten",
+    sum:"Netzwerk-Metaanalyse von 16 Studien mit 1.204 Kindern und Jugendlichen (Alter 8–14 Jahre), die 6 Trainingsmodalitäten verglich: Ballspiele, aerob, Multikomponent, Tanz, HIIT, Kampfsport, gemessen mit Flanker/Stroop/Go-No-Go.",
+    result:"Insgesamt zeigte Bewegung signifikant bessere Inhibitorische Kontrolle als Kontrolle (SMD=0,55, 95%-KI [0,32–0,78]). Ballspiele rangierten erste (P-Score 0,91) mit SMD=1,03 (95%-KI [0,58–1,48]), gefolgt HIIT (SMD=0,69, 95%-KI [0,15–1,23]) und Aerobic (SMD=0,44, 95%-KI [0,05–0,82]). Ballspiele unterschieden sich signifikant von Multikomponent (SMD=0,73, 95%-KI [0,15–1,32]). CINeMA-Bewertung: Vertrauen sehr gering; größere RCTs erforderlich.",
+    transfer:"Internationale Evidenz, motorische Effekte universal, Übertragung auf deutsche Schulen grundsätzlich möglich"
   },
   {
-    journal:"J Hum Nutr Diet", year:"2026", pmid:"43219208",
-    author:"Vij V et al.", pubdate:"Dez. 2026",
-    added:"21.12.2026", doi:"10.1111/jhn.70395",
+    journal:"Front Public Health", year:"2026", pmid:"43201344",
+    author:"Zhu J et al.", pubdate:"02.12.2026",
+    added:"17.12.2026", doi:"10.3389/fpubh.2026.1945072",
     pubtype:["Journal Article"], errata:[],
-    title:"Konsultationshäufigkeit verdoppelt Quote für 5%-Gewichtsverlust in Lebensstilklinik",
-    sum:"Retrospektive Auswertung von 802 Patienten in einer indischen Lebensstilklinik (Oktober 2021–2023), die eine pflanzenbasierte Ernährung mit verhaltenstherapeutischer Unterstützung erhielten; untersucht wurde die Assoziation zwischen Konsultationshäufigkeit, Nachbeobachtungsdauer und erreichtem Gewichtsverlust ≥5%.",
-    result:"Von 297 Patienten mit Follow-up erreichten 31 (10,4%) einen Gewichtsverlust ≥5%. Jede zusätzliche Konsultation erhöhte die Odds für ≥5% Gewichtsverlust um das 2,83-Fache (95%-CI 2,21–3,64). Die Fettmasse nahm bei häufiger betreutem Patientengut selektiv ab, begleitet von Reduktionen der viszeralen Fettfläche. Implementierungslücke: 88% der Patienten erhielten weniger als ≥5 Konsultationen.",
-    transfer:"Indien – ähnliche Versorgungsherausforderungen wie Deutschland bei Zugang zu strukturierter Adipositas-Versorgung"
+    title:"DXA-Ersatzverfahren ermöglicht Risikoklassifizierung bei Sarkopenischer Adipositas",
+    sum:"Studie entwickelte und validierte praktische Ersatzgleichungen für Körperkomposition anhand von 38.542 UK-Biobank-Teilnehmern, getestet auf 168.875 Hochrisiko-Patienten zur Diagnose sarkopenischer Adipositas nach ESPEN/EASO-Algorithmus.",
+    result:"Neue DXA-Ersatzgleichungen korrelierten stark (R² bis 0,80 für ALM, bis 0,89 für FM). Die neue Klassifikation zeigte bessere Prognostik als konventionelle Verfahren; höchstes Risiko für Folgeerkrankungen bei Kombination niedriger Muskelkraft und ungünstiger Körperkomposition. Praktisches Risikoklassifizierungsverfahren bei fehlender DXA-Verfügbarkeit.",
+    transfer:"UK, USA, generalisierbar für Routineuntersuchungen ohne Spezialgeräte"
   },
   {
-    journal:"Schizophr Res", year:"2026", pmid:"43024973",
-    author:"Corrales A et al.", pubdate:"13.11.2026",
-    added:"13.11.2026", doi:"10.1016/j.schres.2026.11.004",
-    pubtype:["Journal Article", "Observational Study", "Review"], errata:[],
-    title:"Metabolisches Syndrom bei erstem psychotischen Schub: Prävalenz verdreifacht sich in zwei Jahren",
-    sum:"Längsschnittstudie mit 456 Patienten mit Erstmanifestation einer Psychose (PEPsNa-Programm, Spanien, 2019–2024), Follow-up alle 6 Monate über 24 Monate; Erfassung von Metabolischem Syndrom (ATP-III) und psychosozialen Risikofaktoren.",
-    result:"Prävalenz des Metabolischen Syndroms stieg von 7,4% bei Baseline auf 11,0% nach 12 Monaten und 17,1% nach 24 Monaten. Risikofaktoren: höheres Alter, männliches Geschlecht, starker Tabakkonsum (&gt;20 Zigaretten/Tag), negative psychiatrische Symptome, Missbrauchsgeschichte. Protektive Faktoren: bessere Gesamtfunktionsfähigkeit und hoher sozioökonomischer Status.",
-    transfer:"Spanien – europäisches Gesundheitssystem mit Früherkennung psychotischer Störungen; Adipositas-Screening in psychiatrischer Versorgung unterentwickelt"
-  },
-  {
-    journal:"BMC Pediatr", year:"2026", pmid:"43218409",
-    author:"Wang H et al.", pubdate:"30.09.2026",
-    added:"20.12.2026", doi:"10.1186/s12887-026-07697-3",
+    journal:"BMC Public Health", year:"2026", pmid:"43224309",
+    author:"Nie Y et al.", pubdate:"01.10.2026",
+    added:"21.12.2026", doi:"10.1186/s12889-026-29723-w",
     pubtype:["Journal Article"], errata:[],
-    title:"Kathepsin D verbessert Früherkennung von Fettlebererkrankung bei adipösen Kindern",
-    sum:"Querschnittstudie mit 84 übergewichtigen/adipösen Kindern (6–14 Jahre) an der Tongji-Klinik China (Januar 2023–September 2024); Messung von 5 serologischen Biomarkern (Kathepsin D, Leptin, Adiponektin, IGF-1, GDF-15) zur Vorhersage einer metabolisch-assoziierten Steatosis hepatis (MASLD).",
-    result:"MASLD bei 51,2% (43/84). Kathepsin D (log-transformiert): positive lineare Assoziation (Tertil 3 vs. 1: OR 12,63, 95%-CI 2,57–84,62). GDF-15 positiv assoziiert (T3 vs. T1: OR 4,86, 95%-CI 1,14–23,57). Leptin zeigte inverse U-Form (T2 vs. T1: OR 6,70, p für Nichtlinearität=0,004). Kathepsin D verbesserte Reklassifikation (continuous NRI 1,147, p=0,032; IDI 0,142, p=0,008). Marginale AUC-Verbesserung durch Einzelbiomarker, aber Kombinationen zeigten klinischen Nutzen.",
-    transfer:"China – Pädiatrische Versorgungsdaten; MASLD-Früherkennung bei Kindern in Deutschland untererforscht"
+    title:"Schulisches Multiprogramm (ProudMe) verbesserte Schulkafeterien-Scores, aber nicht Schülergewicht",
+    sum:"Zweiphasige Implementierungsstudie in 12 Schulen mit 266 Schülern, ProudMe umfasste Kantinen-, PE-, KI-Counseling- und Personalschulung; gemessen wurden Kantinen-Scores, Gesundheitsverhalten und BMI-z-Werte.",
+    result:"Phase 2 (n=165 Schüler) zeigte bessere Implementierung als Phase 1 (n=33). Kantinen-Scores stiegen stärker in Phase 2 (Mdiff=+8,3, p=0,10, d=1,53) versus Phase 1 (Mdiff=+4,67, p=0,06, d=1,14) und sanken in Kontrollen (Mdiff=-2,36). Keine signifikanten Unterschiede in Schülergesundheitsverhalten oder BMI-z-Scores. Phase-2-Nachhaltigkeitsscore 8,4/10; Barrieren: Zeitdruck, Tests, Technikausfälle, geringe Zustimmungsrate.",
+    transfer:"USA (Louisiana), strukturelle Ressourcenunterschiede, Adaptierbarkeit auf deutsche Schulen offen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
 // === RADAR-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const RADAR_STAND = "21.12.2026";
+const RADAR_STAND = "22.12.2026";
 const RADAR_URL = "https://wissen.m-vf.de/ausschreibungen.html#adipositas";
 const RADAR_EIGENES = 9;
 const RADAR_ZUHAUSE = false;
-const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], [], ["2026-12-31", "2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-11", "2027-01-07"], ["2027-01-14", "2027-03-10", "2027-02-03", "2027-02-03"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-03-05", "2027-02-10"]];
+const RADAR_FRISTEN = [["2026-12-31"], ["2027-01-20"], ["2027-01-07", "2027-02-11"], [], [], [], [], ["2027-01-14"], ["2027-01-08"], [], ["2026-12-31"], ["2027-01-07", "2027-01-26", "2027-01-26"], ["2027-01-07", "2027-01-07", "2027-01-07", "2027-01-11", "2027-01-25", "2027-01-25", "2027-01-29", "2027-01-07"], ["2027-01-14", "2027-03-10"], ["2027-01-27", "2027-03-10"], [], [], ["2027-01-11", "2027-01-08", "2027-01-08", "2027-01-08", "2027-01-07"], ["2027-02-19"], ["2027-01-20", "2027-01-11", "2027-01-08", "2027-01-08", "2027-02-09", "2027-03-05", "2027-02-10", "2027-02-26"], [], []];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
@@ -2509,7 +2499,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "22.12.2026";
+const NEWS_STAND = "23.12.2026";
 const NEWS = [
   {titel:"vfa legt IGES-Studie vor: Adipositas-Prävention könnte GKV entlasten", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/vfa-legt-iges-studie-vor-adipositas-praevention-koennte-gkv-entlasten/"},
   {titel:"Adipositas: Leitlinientherapie könnte netto 1,46 Mrd. Euro sparen", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/adipositas-leitlinientherapie-koennte-netto-146-mrd-euro-sparen/"},
