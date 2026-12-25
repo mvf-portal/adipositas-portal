@@ -1,5 +1,118 @@
 [
  {
+  "pmid": "43236463",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Geiger N et al.",
+  "pubdate": "09.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3389/fendo.2026.2044664",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, vergleichbare Umweltbelastung; grundlagenwissenschaftliche Erkenntnisse für Prävention relevant.",
+  "title": "Bisphenole fördern Übergewicht durch mehrere Organsysteme gleichzeitig",
+  "sum": "Narrative Übersicht über den Stand der Forschung zu Bisphenol A, S und F als endokrin wirksame Chemikalien und ihre Rolle bei Adipositas und metabolischer Dysfunktion.",
+  "result": "Epidemiologische Studien unterstützen eine Assoziation zwischen BPA-Exposition und Adipositas-Phänotypen. BPA beeinflusst gleichzeitig Fettgewebe (Adipogenese, Thermogenese), Leber (Lipidsynthese, Steatose), Pankreas (β-Zell-Funktion), Hypothalamus (Energiehomöostase) und Darmflora. Verschiedene Studien zeigen dosisabhängige Unterschiede zwischen experimentellen und menschlichen Expositionen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235988",
+  "journal": "Clin Obes",
+  "year": "2027",
+  "author": "Axer S et al.",
+  "pubdate": "Feb. 2027",
+  "added": "24.12.2026",
+  "doi": "10.1111/cob.70139",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Schweden; Erstattung von GLP-1-RAs unterscheidet sich weltweit grundlegend; Beobachtungsdaten können Kausalität nicht klären.",
+  "title": "GLP-1-Agonisten vor Adipositaschirurgie: Weniger Gewichtsverlust nach OP, aber ähnlich kumulativ",
+  "sum": "115 Personen mit Typ-2-Diabetes, die sich einer Sleeve-Gastrektomie oder Roux-en-Y-Bypass unterzogen, wurden danach verglichen, ob sie vorher GLP-1-Rezeptoragonisten erhalten hatten (41 ja, 74 nein).",
+  "result": "Patienten mit präoperativer GLP-1-RA-Exposition verloren im ersten Jahr 12,0 kg vor OP und danach 14,44% des Gesamtgewichts, Kontrollgruppe nach OP 19,87% (p=0,014). Kombiniert war der kumulative Gewichtsverlust jedoch ähnlich (20,33% vs. 20,79%; p=0,880). Diabetes-Remission trat in 31,7% vs. 57,7% auf, war aber nicht unabhängig mit Präexposition verbunden (OR 0,54, 95%KI 0,15–1,94; p=0,346). Präoperative GLP-1-RA-Exposition war nicht unabhängig mit langfristigen Outcomes assoziiert.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235653",
+  "journal": "Zhonghua Liu Xing Bing Xue Za Zhi",
+  "year": "2026",
+  "author": "Xu ZH et al.",
+  "pubdate": "10.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112338-20260428-00307",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Kohortendaten zeigen Epidemiemechanismen, aber Gesundheitssystem und Prävention unterscheiden sich grundlegend.",
+  "title": "BMI und Taillenumfang in China seit 1991 kontinuierlich gestiegen – Frauen seit Mitte 50, Männer seit Mitte 51",
+  "sum": "Analyse von 11 Erhebungswellen der China Health and Nutrition Cohort Study (1991–2024) mit 117.863 Beobachtungen von 38.008 Erwachsenen. Lineare Mixed-Effects-Modelle untersuchten Assoziationen von Alter, Erhebungsjahr und Geburtskohorte mit BMI und Taillenumfang getrennt nach Geschlecht.",
+  "result": "Nach Adjustierung zeigten BMI und Taillenumfang inverted-U-förmige Assoziationen mit Alter. Spitzenwert BMI bei 51 Jahren (Männer) und 56 Jahren (Frauen); Taillenumfang bei 59 Jahren (Männer) und 69 Jahren (Frauen). Pro 10-Jahres-Anstieg des Erhebungsjahrs: BMI +0,81 kg/m² (Männer) und +0,55 kg/m² (Frauen), Taillenumfang +2,83 cm (Männer) und +1,76 cm (Frauen) – alle p<0,001. Pro 10-Jahre später geborene Kohorte ähnliche Zunahmen. Höhere Bildung bei Männern mit höherem BMI assoziiert, bei Frauen umgekehrt.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235645",
+  "journal": "Zhonghua Yu Fang Yi Xue Za Zhi",
+  "year": "2026",
+  "author": "Gu F et al.",
+  "pubdate": "06.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112150-20260326-00254",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Stigma und psychosoziale Belastung sind universelle Versorgungsfragen, aber kulturelle Kontexte unterscheiden sich.",
+  "title": "Adipositas erhöht Bullying-Risiko bei Kindern um ein Drittel in China",
+  "sum": "Querschnittstudie mit 76.143 Schülern in der chinesischen Provinz Zhejiang; Zusammenhang zwischen Adipositas nach BMI-für-Alter Z-Score und berichtetem Schulbullying wurde mittels eingeschränkter kubischer Splines und multinomialer Logistik analysiert.",
+  "result": "Adipositasprävalenz 12,3% (9.390/76.143). 15,7% (11.951/76.143) berichteten Bullying manchmal oder oft in den letzten 30 Tagen. Adipositas war mit erhöhtem Bullying-Risiko verbunden (OR 1,233, 95%KI 1,164–1,305; p<0,001). Nichtlineare Assoziation zwischen BMI-Z-Score und Bullying in beiden Geschlechtern (p<0,001). Signifikante Geschlechtsinteraktion (p=0,025), besonders beim Verhaltens-Bullying (p<0,001).",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43235219",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Frances L et al.",
+  "pubdate": "05.10.2026",
+  "added": "23.12.2026",
+  "doi": "10.1186/s12933-026-03401-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Frankreich (Toulouse); Mechanismus für unterschiedliche individuelle Behandlungsergebnisse ist systemübergreifend relevant.",
+  "title": "Fettgewebsveränderungen erklären unterschiedliche Herzrisiken trotz gleicher Gewichtsabnahme",
+  "sum": "Bei 66 Personen mit Adipositas nach 8 Wochen Diät und 6 Monaten Intervention wurden Genexpression und microRNA im Fettgewebe analysiert im Hinblick auf verbleibendes kardiovaskuläres Risiko (SCORE2-Schätzung).",
+  "result": "Gewichtsabnahme verbesserte Körperzusammensetzung, Insulinempfindlichkeit und Entzündung signifikant. Trotzdem zeigten sich unterschiedliche SCORE2-Verläufe, besonders bei Männern stärker ansteigend. Höheres residuales Risiko war mit Fettgewebemustern verbunden, die Immunantworten, Apoptose, mTOR-Signalisierung und Glukosestoffwechsel aktivieren. Dies deutet auf koordinierte Veränderungen in Immun- und Stoffwechselgenen hin.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
+  "pmid": "43206892",
+  "journal": "BMC Endocr Disord",
+  "year": "2026",
+  "author": "Zhou X et al.",
+  "pubdate": "28.09.2026",
+  "added": "17.12.2026",
+  "doi": "10.1186/s12902-026-02595-2",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "USA und Großbritannien; Aussagekraft des Biomarkers ist systemübergreifend, Übertragung auf Deutschland möglich.",
+  "title": "Blutbild und Albumin vorhersagen metabolisches Syndrom besser als BMI allein",
+  "sum": "In 142.191 Personen aus zwei großen Kohorten wurde untersucht, ob das Verhältnis von Erythrozyten-Verteilungsbreite zu Albuminkonzentration (RAR) mit dem Kardiovaskulär-Nieren-Metabolischen Syndrom verbunden ist.",
+  "result": "Jede Standardabweichung höheres RAR war mit 47% erhöhtem Risiko für fortgeschrittene CKM-Stadien in NHANES und 23% in der UK Biobank verbunden (beide p<0,001). Erhöhtes RAR sagte auch Herzinfarkt, Vorhofflimmern, Schlaganfall und periphere arterielle Verschlusskrankheit voraus (alle p<0,001). RAR könnte als robuster, stadienabhängiger Biomarker für CKM-Schweregrad dienen.",
+  "aufgenommen": "2026-12-25"
+ },
+ {
   "pmid": "43231343",
   "journal": "Langenbecks Arch Surg",
   "year": "2026",
