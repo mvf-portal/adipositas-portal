@@ -2431,68 +2431,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "25. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "26. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Obes", year:"2027", pmid:"43235988",
-    author:"Axer S et al.", pubdate:"Feb. 2027",
-    added:"24.12.2026", doi:"10.1111/cob.70139",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"GLP-1-Agonisten vor Adipositaschirurgie: Weniger Gewichtsverlust nach OP, aber ähnlich kumulativ",
-    sum:"115 Personen mit Typ-2-Diabetes, die sich einer Sleeve-Gastrektomie oder Roux-en-Y-Bypass unterzogen, wurden danach verglichen, ob sie vorher GLP-1-Rezeptoragonisten erhalten hatten (41 ja, 74 nein).",
-    result:"Patienten mit präoperativer GLP-1-RA-Exposition verloren im ersten Jahr 12,0 kg vor OP und danach 14,44% des Gesamtgewichts, Kontrollgruppe nach OP 19,87% (p=0,014). Kombiniert war der kumulative Gewichtsverlust jedoch ähnlich (20,33% vs. 20,79%; p=0,880). Diabetes-Remission trat in 31,7% vs. 57,7% auf, war aber nicht unabhängig mit Präexposition verbunden (OR 0,54, 95%KI 0,15–1,94; p=0,346). Präoperative GLP-1-RA-Exposition war nicht unabhängig mit langfristigen Outcomes assoziiert.",
-    transfer:"Schweden; Erstattung von GLP-1-RAs unterscheidet sich weltweit grundlegend; Beobachtungsdaten können Kausalität nicht klären."
+    journal:"BMJ Open Diabetes Res Care", year:"2026", pmid:"43240989",
+    author:"Liu X et al.", pubdate:"24.12.2026",
+    added:"24.12.2026", doi:"10.1136/bmjdrc-2026-006091",
+    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis"], errata:[],
+    title:"Insulinresistenzmarker METS-IR erhöht kardiovaskuläres Sterblichkeitsrisiko um 56 Prozent",
+    sum:"Pooled-Analyse von 34 Kohortenstudien mit 617.430 Teilnehmern untersuchte die Assoziation des metabolischen Insulinresistenzscores (METS-IR) mit kardiovaskulären Erkrankungen und Mortalität.",
+    result:"METS-IR in der höchsten vs. niedrigsten Kategorie war mit erhöhten relativen Risiken assoziiert: kardiovaskuläre Erkrankungen RR 1,75 (95%-KI 1,42–2,16), Herzinfarkt RR 2,12 (1,13–3,97), Schlaganfall RR 1,71 (1,37–2,13), kardiovaskuläre Mortalität RR 1,56 (1,08–2,26), Gesamtmortalität RR 1,31 (1,01–1,69). Die Evidenzsicherheit variierte von sehr niedrig bis niedrig.",
+    transfer:"Gepoolte Daten, aber Evidenzsicherheit niedrig; Metaanalyse-Studie ohne spezifische Versorgungsempfehlungen für Deutschland"
   },
   {
-    journal:"Zhonghua Liu Xing Bing Xue Za Zhi", year:"2026", pmid:"43235653",
-    author:"Xu ZH et al.", pubdate:"10.12.2026",
-    added:"24.12.2026", doi:"10.3760/cma.j.cn112338-20260428-00307",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"BMI und Taillenumfang in China seit 1991 kontinuierlich gestiegen – Frauen seit Mitte 50, Männer seit Mitte 51",
-    sum:"Analyse von 11 Erhebungswellen der China Health and Nutrition Cohort Study (1991–2024) mit 117.863 Beobachtungen von 38.008 Erwachsenen. Lineare Mixed-Effects-Modelle untersuchten Assoziationen von Alter, Erhebungsjahr und Geburtskohorte mit BMI und Taillenumfang getrennt nach Geschlecht.",
-    result:"Nach Adjustierung zeigten BMI und Taillenumfang inverted-U-förmige Assoziationen mit Alter. Spitzenwert BMI bei 51 Jahren (Männer) und 56 Jahren (Frauen); Taillenumfang bei 59 Jahren (Männer) und 69 Jahren (Frauen). Pro 10-Jahres-Anstieg des Erhebungsjahrs: BMI +0,81 kg/m² (Männer) und +0,55 kg/m² (Frauen), Taillenumfang +2,83 cm (Männer) und +1,76 cm (Frauen) – alle p&lt;0,001. Pro 10-Jahre später geborene Kohorte ähnliche Zunahmen. Höhere Bildung bei Männern mit höherem BMI assoziiert, bei Frauen umgekehrt.",
-    transfer:"China; Kohortendaten zeigen Epidemiemechanismen, aber Gesundheitssystem und Prävention unterscheiden sich grundlegend."
-  },
-  {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43236463",
-    author:"Geiger N et al.", pubdate:"09.12.2026",
-    added:"24.12.2026", doi:"10.3389/fendo.2026.2044664",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Bisphenole fördern Übergewicht durch mehrere Organsysteme gleichzeitig",
-    sum:"Narrative Übersicht über den Stand der Forschung zu Bisphenol A, S und F als endokrin wirksame Chemikalien und ihre Rolle bei Adipositas und metabolischer Dysfunktion.",
-    result:"Epidemiologische Studien unterstützen eine Assoziation zwischen BPA-Exposition und Adipositas-Phänotypen. BPA beeinflusst gleichzeitig Fettgewebe (Adipogenese, Thermogenese), Leber (Lipidsynthese, Steatose), Pankreas (β-Zell-Funktion), Hypothalamus (Energiehomöostase) und Darmflora. Verschiedene Studien zeigen dosisabhängige Unterschiede zwischen experimentellen und menschlichen Expositionen.",
-    transfer:"Deutschland, vergleichbare Umweltbelastung; grundlagenwissenschaftliche Erkenntnisse für Prävention relevant."
-  },
-  {
-    journal:"Zhonghua Yu Fang Yi Xue Za Zhi", year:"2026", pmid:"43235645",
-    author:"Gu F et al.", pubdate:"06.12.2026",
-    added:"24.12.2026", doi:"10.3760/cma.j.cn112150-20260326-00254",
-    pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Adipositas erhöht Bullying-Risiko bei Kindern um ein Drittel in China",
-    sum:"Querschnittstudie mit 76.143 Schülern in der chinesischen Provinz Zhejiang; Zusammenhang zwischen Adipositas nach BMI-für-Alter Z-Score und berichtetem Schulbullying wurde mittels eingeschränkter kubischer Splines und multinomialer Logistik analysiert.",
-    result:"Adipositasprävalenz 12,3% (9.390/76.143). 15,7% (11.951/76.143) berichteten Bullying manchmal oder oft in den letzten 30 Tagen. Adipositas war mit erhöhtem Bullying-Risiko verbunden (OR 1,233, 95%KI 1,164–1,305; p&lt;0,001). Nichtlineare Assoziation zwischen BMI-Z-Score und Bullying in beiden Geschlechtern (p&lt;0,001). Signifikante Geschlechtsinteraktion (p=0,025), besonders beim Verhaltens-Bullying (p&lt;0,001).",
-    transfer:"China; Stigma und psychosoziale Belastung sind universelle Versorgungsfragen, aber kulturelle Kontexte unterscheiden sich."
-  },
-  {
-    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43235219",
-    author:"Frances L et al.", pubdate:"05.10.2026",
-    added:"23.12.2026", doi:"10.1186/s12933-026-03401-y",
+    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43235217",
+    author:"Yapıcı E et al.", pubdate:"21.12.2026",
+    added:"23.12.2026", doi:"10.1186/s12933-026-03474-9",
     pubtype:["Journal Article"], errata:[],
-    title:"Fettgewebsveränderungen erklären unterschiedliche Herzrisiken trotz gleicher Gewichtsabnahme",
-    sum:"Bei 66 Personen mit Adipositas nach 8 Wochen Diät und 6 Monaten Intervention wurden Genexpression und microRNA im Fettgewebe analysiert im Hinblick auf verbleibendes kardiovaskuläres Risiko (SCORE2-Schätzung).",
-    result:"Gewichtsabnahme verbesserte Körperzusammensetzung, Insulinempfindlichkeit und Entzündung signifikant. Trotzdem zeigten sich unterschiedliche SCORE2-Verläufe, besonders bei Männern stärker ansteigend. Höheres residuales Risiko war mit Fettgewebemustern verbunden, die Immunantworten, Apoptose, mTOR-Signalisierung und Glukosestoffwechsel aktivieren. Dies deutet auf koordinierte Veränderungen in Immun- und Stoffwechselgenen hin.",
-    transfer:"Frankreich (Toulouse); Mechanismus für unterschiedliche individuelle Behandlungsergebnisse ist systemübergreifend relevant."
+    title:"BMI-abhängige DNA-Methylierungsmuster bei Herzinsuffizienz deuten auf metabolische und entzündliche Mechanismen",
+    sum:"Deutsche Kohortenstudie (MyoVasc und Gutenberg Health Study) untersuchte BMI-assoziierte Methylierungsmuster und deren Verbindung mit Herzinsuffizienzphänotypen sowie metabolischen Folgeerkrankungen.",
+    result:"Von 1.254 BMI-assoziierten CpG-Stellen waren 253 mit Herzinsuffizienz assoziiert (37,5% mit HFpEF, 48,2% mit HFrEF). BMI-Methylierungsscores waren mit Herzinsuffizienz-Inzidenz assoziiert (HR HFpEF = 1,34, p = 0,007; HR HFrEF = 1,25, p = 0,034) und mit Gesamtmortalität (nur HFpEF: HR 1,20, p = 0,008). Beide Scores korrelierten mit erhöhtem CRP und Steatosis-Index, niedrigerem HDL-Cholesterol.",
+    transfer:"Deutsche Klinikdaten (Mainz), vergleichbare Versicherungssysteme und Dokumentationspflichten"
   },
   {
-    journal:"BMC Endocr Disord", year:"2026", pmid:"43206892",
-    author:"Zhou X et al.", pubdate:"28.09.2026",
-    added:"17.12.2026", doi:"10.1186/s12902-026-02595-2",
+    journal:"Depress Anxiety", year:"2026", pmid:"43178319",
+    author:"Lan L et al.", pubdate:"10.12.2026",
+    added:"12.12.2026", doi:"10.1155/da/3523674",
+    pubtype:["Journal Article"], errata:[],
+    title:"Metabolisches Syndrom erhöht Depressionsrisiko um 60–70 Prozent; 93 assoziierte Proteine identifiziert",
+    sum:"UK-Biobank-Kohortenstudie (n=368.223) untersuchte Assoziationen von metabolischem Syndrom mit Depressionsinzidenz sowie damit verknüpfte Proteinveränderungen und Hirnstrukturveränderungen.",
+    result:"Während einer mittleren Nachbeobachtung von 16,3 Jahren traten 13.238 Depressionsfälle auf. Metabolisches Syndrom war mit erhöhtem Depressionsrisiko assoziiert. LASSO-Regression identifizierte 93 MetS-assoziierte Proteine (u.a. LDLR, FABP4, IGFBP1, CA14). Diese waren mit Hirnregionen assoziiert, die mit Depression verknüpft sind (Hippocampus, mitterer Temporallappen). Pathway-Analyse zeigte Beteiligung von Zell-Adhäsion, Signalrezeptor-Bindung und Cholesterin-Metabolismus.",
+    transfer:"UK-Biobank, Großbritannien, vergleichbares System; aber bevölkerungsepidemiologisch, keine Versorgungsintervention"
+  },
+  {
+    journal:"Nutrients", year:"2026", pmid:"43175067",
+    author:"Pui R et al.", pubdate:"06.12.2026",
+    added:"12.12.2026", doi:"10.3390/nu18234102",
     pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"Blutbild und Albumin vorhersagen metabolisches Syndrom besser als BMI allein",
-    sum:"In 142.191 Personen aus zwei großen Kohorten wurde untersucht, ob das Verhältnis von Erythrozyten-Verteilungsbreite zu Albuminkonzentration (RAR) mit dem Kardiovaskulär-Nieren-Metabolischen Syndrom verbunden ist.",
-    result:"Jede Standardabweichung höheres RAR war mit 47% erhöhtem Risiko für fortgeschrittene CKM-Stadien in NHANES und 23% in der UK Biobank verbunden (beide p&lt;0,001). Erhöhtes RAR sagte auch Herzinfarkt, Vorhofflimmern, Schlaganfall und periphere arterielle Verschlusskrankheit voraus (alle p&lt;0,001). RAR könnte als robuster, stadienabhängiger Biomarker für CKM-Schweregrad dienen.",
-    transfer:"USA und Großbritannien; Aussagekraft des Biomarkers ist systemübergreifend, Übertragung auf Deutschland möglich."
+    title:"Phase-Angle-Bioimpedanz-Messung zeigt Insulinresistenz unabhängig von BMI oder viszeralem Fett an",
+    sum:"Rumänische Querschnittsstudie (n=122) untersuchte, ob Phasenwinkel aus bioelektrischer Impedanzanalyse unabhängig von Adipositas-Maßen mit Insulinresistenz und kardio-metabolischem Risiko assoziiert ist.",
+    result:"Median Phase-Angle war höchst bei Teilnehmern ohne Diabetes (5,80°), gefolgt von Prädiabetes (5,70°) und Typ-2-Diabetes (5,10°). Phase-Angle korrelierte invers mit HOMA-IR (ρ = -0,34, p &lt; 0,001) und QRISK3 (ρ = -0,31, p &lt; 0,001), aber nicht signifikant mit BMI oder viszeralem Fett. Nach Adjustierung für demografische Faktoren, Adipositas und Muskelmasse blieb Phase-Angle mit HOMA-IR unabhängig assoziiert (β = -0,69; 95%-KI -1,04 bis -0,34; p &lt; 0,001) und mit niedrigerem Insulinresistenz-Risiko (OR 0,30; 95%-KI 0,14–0,62; p = 0,0017).",
+    transfer:"Rumänien, aber kleine Stichprobe (n=122); biomarkerbasiert, keine Versorgungsergebnisse"
+  },
+  {
+    journal:"J Cachexia Sarcopenia Muscle", year:"2026", pmid:"43230737",
+    author:"Anker MS et al.", pubdate:"Dez. 2026",
+    added:"23.12.2026", doi:"10.1002/jcsm.70465",
+    pubtype:["Systematic Review", "Journal Article"], errata:[],
+    title:"Krebskachexie erfüllt in einzelnen Tumortypen Kriterien seltener Erkrankungen—Versorgungslücken erkannt",
+    sum:"Systematische Literaturübersicht zur Prävalenz von Krebskachexie in EU und USA mit Prüfung der Erfüllung von Kriterien für Orphan-Disease-Status je Tumorentität.",
+    result:"2022 waren 939.200 Patienten in der EU und 596.100 in den USA von Krebskachexie betroffen. Pro Tumorentität lag die Prävalenz unter dem Schwellenwert für Orphan-Disease-Status: in der EU von 0,4 pro 10.000 (Melanom) bis 4,1 pro 10.000 (Kolorektalkrebs), in den USA von 0,6 bis 2,5 pro 10.000. Jede einzelne Tumorentität könnte daher Orphan-Disease-Status erhalten, obwohl die Gesamtlast erheblich ist.",
+    transfer:"EU-relevante Regulierung, aber Versorgungsimplikationen für Deutschland nicht explizit"
+  },
+  {
+    journal:"Respiration", year:"2026", pmid:"43194617",
+    author:"Lim CJM et al.", pubdate:"05.11.2026",
+    added:"16.12.2026", doi:"10.1159/000551192",
+    pubtype:["Journal Article"], errata:[],
+    title:"Adiposität zeigt keinen unabhängigen Effekt auf FeNO-Lungenentzündungsmarker nach Altersbereinigung",
+    sum:"Österreichische Kohortenstudie (LEAD-Studie, n=1.205, davon 230 mit Adipositas) untersuchte die Assoziation von BMI, Körperfettverteilung und Lungenvolumina mit dem Atemwegs-Entzündungsmarker FeNO.",
+    result:"Median FeNO 16,0 ppb (IQR 12,0–23,0) in der Gesamtpopulation, 17,5 ppb in adipöser Subgruppe. Im unadjustierten Modell waren BMI, Fettmasse-Index und viszerales Fettdepot-Index mit höherem FeNO assoziiert. Nach Adjustierung für Alter, Geschlecht und Raucherstatus verloren alle Parameter ihre Signifikanz außer Residualvolumen und Totalkapazität Z-Score (kleine Effektgrößen). Adiposität hatte keinen unabhängigen Effekt auf FeNO.",
+    transfer:"Österreich, vergleichbares Gesundheitssystem und Datenqualität wie Deutschland"
+  },
+  {
+    journal:"J Bodyw Mov Ther", year:"2026", pmid:"43200249",
+    author:"DeAsís-Fernández F et al.", pubdate:"13.08.2026",
+    added:"17.12.2026", doi:"10.1016/j.jbmt.2026.08.006",
+    pubtype:["Journal Article"], errata:[],
+    title:"13,6 Prozent spanischer Erstsemester verfehlen WHO-Bewegungsziele; Adipositas-Prävalenz aber niedrig (1,9–4,2 Prozent)",
+    sum:"Spanische Querschnittsstudie an 821 Erstsemestern untersuchte Bewegungsverhalten, Sitzdauer und Adipositas-Prävalenz sowie deren Assoziationen mit akademischen Feldern.",
+    result:"13,6% (95%-KI für Unterschreitung der WHO-Mindestempfehlung &lt;600 MET-min/Woche; nur geringe akademische Feldunterschiede. BMI-definierte Adipositas-Prävalenz niedrig (1,9–4,2%). Männliche Studierende zeigten höhere BMI-Werte (B = -0,74, p = 0,004). Körperliche Aktivität war invers mit Sitzdauer assoziiert (B = -0,105, p &lt; 0,001).",
+    transfer:"Spanische Universität, aber primär epidemiologisch; Versorgungsbezug gering"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2517,7 +2527,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "25.12.2026";
+const NEWS_STAND = "26.12.2026";
 const NEWS = [
   {titel:"vfa legt IGES-Studie vor: Adipositas-Prävention könnte GKV entlasten", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/vfa-legt-iges-studie-vor-adipositas-praevention-koennte-gkv-entlasten/"},
   {titel:"Adipositas: Leitlinientherapie könnte netto 1,46 Mrd. Euro sparen", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/adipositas-leitlinientherapie-koennte-netto-146-mrd-euro-sparen/"},
