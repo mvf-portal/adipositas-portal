@@ -1,5 +1,119 @@
 [
  {
+  "pmid": "43241051",
+  "journal": "Best Pract Res Clin Gastroenterol",
+  "year": "2026",
+  "author": "Juárez-Hernández E et al.",
+  "pubdate": "08.10.2026",
+  "added": "24.12.2026",
+  "doi": "10.1016/j.bpg.2026.102153",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Mexiko, Versorgungsfrage zur Integration in MASH-Therapiealgorithmus relevant",
+  "title": "Endoskopische Adipositastherapien bei Fettlebererkrankung: Effekte auf Leberhistologie und Fibrose",
+  "sum": "Systematische Übersicht zu endoskopischen bariatrischen Verfahren bei metabolischer Dysfunktion-assoziierter Steatohepatitis, untersucht ob sie Leberfibroseregression bewirken.",
+  "result": "Endoskopische bariatrische und metabolische Therapien zeigen vielversprechende Effekte auf Insulinresistenz, Entzündung und Lebersteatose; histologische Veränderungen und Fibroseregression sind jedoch nicht etabliert. Die meisten Studien hatten kurze Nachverfolgung und heterogenes Design.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43235643",
+  "journal": "Zhonghua Yu Fang Yi Xue Za Zhi",
+  "year": "2026",
+  "author": "Jin YC et al.",
+  "pubdate": "06.12.2026",
+  "added": "24.12.2026",
+  "doi": "10.3760/cma.j.cn112150-20260427-00379",
+  "pubtype": [
+   "English Abstract",
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China; Familienstruktur und Rauchen als Risikofaktoren auch in Deutschland relevant",
+  "title": "Psychosoziale Faktoren und persistente Adipositas bei Kindern: Kohortenstudie in China",
+  "sum": "Chinesische prospektive Kohortenstudie in 1.012 Schülern der Klassen 1–3 zu psychosozialen Umgebungsfaktoren und BMI-Entwicklungstrajektorien über 2–3 Jahre.",
+  "result": "Gruppe-basierte Trajektorienmodellierung identifizierte drei BMI-Muster (normal, übergewichtig, adipös). Väterliches Rauchen, väterliche Adipositas und mütterliche Adipositas waren mit persistenter Adipositas assoziiert (OR 1,58–3,83). Emotionale Vernachlässigung und körperliche Misshandlung nicht signifikant nach Anpassung.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43234792",
+  "journal": "J Obstet Gynaecol Res",
+  "year": "2027",
+  "author": "Li H et al.",
+  "pubdate": "Jan. 2027",
+  "added": "23.12.2026",
+  "doi": "10.1111/jog.70635",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA; Fettmasse als Prädiktor spezifischer als BMI, aber Kostenübernahmestrukturen unterscheiden sich",
+  "title": "Fettmasse und weibliche Infertilität: Nichtlineare Dosis-Wirkungs-Beziehung ab 12,8 kg/m²",
+  "sum": "US-Querschnittstudie in 2.823 Frauen reproduktiven Alters mit DXA-Körperzusammensetzung zur Assoziation zwischen Fettmassenindex und Infertilität.",
+  "result": "Höherer Fettmassenindex war unabhängig mit erhöhtem Infertilitätsrisiko assoziiert (je 1 Einheit: OR 1,06, 95%-CI 1,02–1,11). Nichtlinearer Schwellenwert bei 12,8 kg/m² identifiziert. Altersabhängige Modifikation: stärkster Effekt bei Frauen 18–26 Jahre, kein signifikanter Effekt ab 36 Jahren.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43231421",
+  "journal": "Endocrine",
+  "year": "2026",
+  "author": "Wang J et al.",
+  "pubdate": "23.12.2026",
+  "added": "23.12.2026",
+  "doi": "10.1007/s12020-026-04877-0",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "Unterschiedliche Systeme; GLP-1-RAs in Deutschland nicht kassenfinanziert für Adipositas",
+  "title": "GLP-1-Rezeptoragonisten bei Polyzystischem Ovarialsyndrom: Gewicht, Glukose und Schwangerschaftschancen",
+  "sum": "Systematische Übersicht und Metaanalyse von 20 randomisierten Studien (1.190 Teilnehmerinnen) zu Effekten von GLP-1-RAs auf reproduktive, metabolische und Androgen-Outcomes bei PCOS.",
+  "result": "GLP-1-RAs erhöhten die Chancen auf Spontanschwangerschaft (OR 2,62, 95%-CI 1,36–5,02) und Menstruationsregelmäßigkeit (OR 3,08, 1,33–7,12), reduzierten Gewicht um 3,21 kg, BMI um 1,13 kg/m², Nüchternglukose um 0,22 mmol/L und HOMA-IR um 0,62. Übelkeit stieg (RR 2,16). Evidenzqualität niedrig bis sehr niedrig.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43229785",
+  "journal": "Clin Obes",
+  "year": "2027",
+  "author": "Vallis M",
+  "pubdate": "Feb. 2027",
+  "added": "23.12.2026",
+  "doi": "10.1111/cob.70140",
+  "pubtype": [
+   "Journal Article",
+   "Letter"
+  ],
+  "errata": [],
+  "transfer": "Kanada, Versorgungsqualität und Patientenorientierung auch im deutschsprachigen Raum zentral",
+  "title": "Vertrauenswiederherstellung in der Adipositasversorgung: Beziehungsorientierte Chronisch-Kranken-Versorgung",
+  "sum": "Konzeptionelle Arbeit zur Überwindung von Stigma und Vertrauensverlust zwischen Patienten mit Adipositas und Gesundheitsanbietern durch Validierung, Perspektivenwechsel und kollaborative Versorgung.",
+  "result": "Rahmenwerk schlägt vor, dass Anerkennung historischer Vorurteile, Validierung von Patientenerfahrungen und Einführung aktualisierter wissenschaftlicher Perspektiven die Therapiebindung und Ergebnisse verbessern. Strukturelle Praxis noch nicht evaluiert.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
+  "pmid": "43229222",
+  "journal": "Cardiovasc Diabetol",
+  "year": "2026",
+  "author": "Lu AM et al.",
+  "pubdate": "01.10.2026",
+  "added": "22.12.2026",
+  "doi": "10.1186/s12933-026-03390-y",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, strukturelle Prävention relevant; Übertragung auf deutsches Screening begrenzt",
+  "title": "Nicht-traditionelle Lipidindizes zur Vorhersage von Herzerkrankungen bei metabolischem Syndrom",
+  "sum": "Chinesische Kohortenstudie in 4.420 Personen ohne kardiovaskuläre Erkrankung zum prädiktiven Wert von Lipidindizes und Entzündungsmarkern für Herzerkrankungen innerhalb 3–4 Jahren.",
+  "result": "Erhöhte C-Reaktives-Protein-Triglyzerid-Glukose-Index und ungünstigere Lipidprofile identifizierten höheres kardiovaskuläres Risiko; Castelli-Risikoindex II zeigte unabhängigen Zusatzwert (HR 1,13 pro SD, 95%-CI 1,05–1,21). Interne Validierung zeigte kleine Vorhersageverbesserungen.",
+  "aufgenommen": "2026-12-27"
+ },
+ {
   "pmid": "43240989",
   "journal": "BMJ Open Diabetes Res Care",
   "year": "2026",
