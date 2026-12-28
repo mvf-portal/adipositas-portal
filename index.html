@@ -2431,68 +2431,78 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dez. 2026, 05:01 Uhr";
+const SNAP_DATE = "28. Dez. 2026, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Obes", year:"2027", pmid:"43229785",
-    author:"Vallis M", pubdate:"Feb. 2027",
-    added:"23.12.2026", doi:"10.1111/cob.70140",
-    pubtype:["Journal Article", "Letter"], errata:[],
-    title:"Vertrauenswiederherstellung in der Adipositasversorgung: Beziehungsorientierte Chronisch-Kranken-Versorgung",
-    sum:"Konzeptionelle Arbeit zur Überwindung von Stigma und Vertrauensverlust zwischen Patienten mit Adipositas und Gesundheitsanbietern durch Validierung, Perspektivenwechsel und kollaborative Versorgung.",
-    result:"Rahmenwerk schlägt vor, dass Anerkennung historischer Vorurteile, Validierung von Patientenerfahrungen und Einführung aktualisierter wissenschaftlicher Perspektiven die Therapiebindung und Ergebnisse verbessern. Strukturelle Praxis noch nicht evaluiert.",
-    transfer:"Kanada, Versorgungsqualität und Patientenorientierung auch im deutschsprachigen Raum zentral"
+    journal:"BMJ Open", year:"2026", pmid:"43243313",
+    author:"Canfell OJ et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-126753",
+    pubtype:["Journal Article", "Pragmatic Clinical Trial"], errata:[],
+    title:"Digitales Gewichtsmanagement in der Praxis: Effekt auf Gewichtsverlust und -haltung",
+    sum:"Pragmatische Studie zur klinischen und Kosteneffektivität eines digitalen Gewichtsmanagementsystems (Roczen) im NHS-Regelbetrieb in Südostlondon, mit Vergleich zu konventioneller Spezialversorgung und Nachsorge über 12 Monate.",
+    result:"Geplant sind 290 Teilnehmende pro Studienkomponente (n=967 rekrutiert); Primärausgang: Körpergewichtsveränderung und gesundheitsbezogene Lebensqualität nach 12 Monaten. Sekundärausgang: Machbarkeit (Akzeptanz, Aufnahme, Verbleib) und Prädiktoren für Erfolg. Qualitative Interviews erfassen Patienten- und Klinikererfahrung.",
+    transfer:"Großbritannien; NHS-Versorgung mit vergleichbarem Strukturen zu deutschen Krankenkassen-Versorgungsprogrammen."
   },
   {
-    journal:"J Obstet Gynaecol Res", year:"2027", pmid:"43234792",
-    author:"Li H et al.", pubdate:"Jan. 2027",
-    added:"23.12.2026", doi:"10.1111/jog.70635",
+    journal:"BMJ Open", year:"2026", pmid:"43243332",
+    author:"Nguyen GT et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-122039",
     pubtype:["Journal Article"], errata:[],
-    title:"Fettmasse und weibliche Infertilität: Nichtlineare Dosis-Wirkungs-Beziehung ab 12,8 kg/m²",
-    sum:"US-Querschnittstudie in 2.823 Frauen reproduktiven Alters mit DXA-Körperzusammensetzung zur Assoziation zwischen Fettmassenindex und Infertilität.",
-    result:"Höherer Fettmassenindex war unabhängig mit erhöhtem Infertilitätsrisiko assoziiert (je 1 Einheit: OR 1,06, 95%-CI 1,02–1,11). Nichtlinearer Schwellenwert bei 12,8 kg/m² identifiziert. Altersabhängige Modifikation: stärkster Effekt bei Frauen 18–26 Jahre, kein signifikanter Effekt ab 36 Jahren.",
-    transfer:"USA; Fettmasse als Prädiktor spezifischer als BMI, aber Kostenübernahmestrukturen unterscheiden sich"
+    title:"Frühe Adipositas-Messung in der Schwangerschaft verbessert Risikoprognose",
+    sum:"Prospektive englische Kohortenstudie mit 1.425 schwangeren Frauen (Ersttrimesteruntersuchung): Vergleich innovativer Adipositas-Maße (Taillenumfang, Ultrasound viszerales Fett) mit Standard-BMI für Vorhersage von Gestationsdiabetes, Präeklampsie und anderen Schwangerschaftskomplikationen.",
+    result:"Mittleres Alter 30,1 Jahre, 54% aus sozioökonomisch benachteiligten Gebieten; GDM 16,7%, Präeklampsie 3,3%, Kaiserschnitt 37,9%. Zukunftsplan: Validierung durch Individual-Participant-Data-Metaanalyse und Kosteneffektivitätsanalyse für NHS-Implementierung. Langzeit-Follow-up über Routinendaten mit 1.206 Mutter-Kind-Paaren (84,6% Zustimmung zu Datenlinkage).",
+    transfer:"Großbritannien; vergleichbare NHS-Strukturen und Schwangerschaftsdokumentation zu deutschen Versorgungssystemen."
   },
   {
-    journal:"Endocrine", year:"2026", pmid:"43231421",
-    author:"Wang J et al.", pubdate:"23.12.2026",
-    added:"23.12.2026", doi:"10.1007/s12020-026-04877-0",
-    pubtype:["Journal Article", "Systematic Review", "Meta-Analysis", "Review"], errata:[],
-    title:"GLP-1-Rezeptoragonisten bei Polyzystischem Ovarialsyndrom: Gewicht, Glukose und Schwangerschaftschancen",
-    sum:"Systematische Übersicht und Metaanalyse von 20 randomisierten Studien (1.190 Teilnehmerinnen) zu Effekten von GLP-1-RAs auf reproduktive, metabolische und Androgen-Outcomes bei PCOS.",
-    result:"GLP-1-RAs erhöhten die Chancen auf Spontanschwangerschaft (OR 2,62, 95%-CI 1,36–5,02) und Menstruationsregelmäßigkeit (OR 3,08, 1,33–7,12), reduzierten Gewicht um 3,21 kg, BMI um 1,13 kg/m², Nüchternglukose um 0,22 mmol/L und HOMA-IR um 0,62. Übelkeit stieg (RR 2,16). Evidenzqualität niedrig bis sehr niedrig.",
-    transfer:"Unterschiedliche Systeme; GLP-1-RAs in Deutschland nicht kassenfinanziert für Adipositas"
-  },
-  {
-    journal:"Zhonghua Yu Fang Yi Xue Za Zhi", year:"2026", pmid:"43235643",
-    author:"Jin YC et al.", pubdate:"06.12.2026",
-    added:"24.12.2026", doi:"10.3760/cma.j.cn112150-20260427-00379",
+    journal:"Zhonghua Zhong Liu Za Zhi", year:"2026", pmid:"43235690",
+    author:"Xun LN et al.", pubdate:"23.12.2026",
+    added:"24.12.2026", doi:"10.3760/cma.j.cn112152-20260529-00253",
     pubtype:["English Abstract", "Journal Article"], errata:[],
-    title:"Psychosoziale Faktoren und persistente Adipositas bei Kindern: Kohortenstudie in China",
-    sum:"Chinesische prospektive Kohortenstudie in 1.012 Schülern der Klassen 1–3 zu psychosozialen Umgebungsfaktoren und BMI-Entwicklungstrajektorien über 2–3 Jahre.",
-    result:"Gruppe-basierte Trajektorienmodellierung identifizierte drei BMI-Muster (normal, übergewichtig, adipös). Väterliches Rauchen, väterliche Adipositas und mütterliche Adipositas waren mit persistenter Adipositas assoziiert (OR 1,58–3,83). Emotionale Vernachlässigung und körperliche Misshandlung nicht signifikant nach Anpassung.",
-    transfer:"China; Familienstruktur und Rauchen als Risikofaktoren auch in Deutschland relevant"
+    title:"Adipositas-attribuierbare Krebssterblichkeit in Tianjin verdoppelte sich; Prognose für 2030",
+    sum:"Chinesische Langzeitstudie Tianjin 2013–2023: Bevölkerungs-attribuierte Sterblichkeit von 11 BMI-assoziierten Krebsarten anhand Sterbefall-Überwachungssystem und Adipositas-Daten; PAF-Berechnung, Trendbeschreibung und Szenarien-Projektion bis 2030 (Naturtrend vs. BMI-Haltung).",
+    result:"2013–2023: Adipositas-Rate in Tianjin 21,11% → 28,18%; BMI-Niveau von 25,19 → 26,02 kg/m². Adipositas-attribuierte Todesfälle aus 11 Krebsarten stiegen 60,88% (818 → 1.316), Gesamtkrebs-Todesfälle nur 29,07%. PAF gesamt: 12,60% → 15,70%. Männer 2,02× höhere attributierte Todesfälle als Frauen. 2030-Prognose: 10.248 Gesamttodesfälle (Naturtrend), BMI-Erhaltung würde 514 Todesfälle (5,02%) verhindern. Höchste PAF bei Männern: Leber- (24%) und Nierenkarzinom (24%); bei Frauen: Corpus-uteri- (20%) und Brustkrebs.",
+    transfer:"China; unterschiedliches Gesundheitssystem, aber Muster der Adipositas-Krebslast und Effekt präventiver BMI-Kontrolle (5% Mortalitätsreduktion) auf deutsche Prioritätsplanung anwendbar."
   },
   {
-    journal:"Best Pract Res Clin Gastroenterol", year:"2026", pmid:"43241051",
-    author:"Juárez-Hernández E et al.", pubdate:"08.10.2026",
-    added:"24.12.2026", doi:"10.1016/j.bpg.2026.102153",
-    pubtype:["Journal Article", "Review"], errata:[],
-    title:"Endoskopische Adipositastherapien bei Fettlebererkrankung: Effekte auf Leberhistologie und Fibrose",
-    sum:"Systematische Übersicht zu endoskopischen bariatrischen Verfahren bei metabolischer Dysfunktion-assoziierter Steatohepatitis, untersucht ob sie Leberfibroseregression bewirken.",
-    result:"Endoskopische bariatrische und metabolische Therapien zeigen vielversprechende Effekte auf Insulinresistenz, Entzündung und Lebersteatose; histologische Veränderungen und Fibroseregression sind jedoch nicht etabliert. Die meisten Studien hatten kurze Nachverfolgung und heterogenes Design.",
-    transfer:"Mexiko, Versorgungsfrage zur Integration in MASH-Therapiealgorithmus relevant"
+    journal:"Zhonghua Liu Xing Bing Xue Za Zhi", year:"2026", pmid:"43235661",
+    author:"Gu F et al.", pubdate:"10.12.2026",
+    added:"24.12.2026", doi:"10.3760/cma.j.cn112338-20260430-00316",
+    pubtype:["English Abstract", "Journal Article"], errata:[],
+    title:"Viszerale Adipositas, nicht allgemeine, trieb Diabeteslast bei Landleben in China",
+    sum:"Wiederholte Querschnittsstudie in Yunnan (2013 vs. 2023, n=7.747 vs. n=7.536, Alter ≥35 Jahre): Vergleich der Krankheitslast (DALY, YLL, YLD) von Diabetes attribuiert zu allgemeiner vs. viszeraler Adipositas, Trend-Analyse und stratifizierte Risiken.",
+    result:"2023 gegenüber 2013: allgemeine Adipositas stieg auf 9,8% (von 6,3%), viszerale auf 48,6% (von 35,8%); Diabetesprävalenz sank paradox auf 7,6% (von 8,2%). Odds für Diabetes: viszerale Adipositas OR=2,41 (95%-KI 2,04–2,84) in 2023 vs. OR=2,28 in 2013. Populationsattribuiertes Risiko (PAR) für viszerale Adipositas stieg auf 49,63% bei Frauen (von 28,78%), während PAR für allgemeine Adipositas fiel. DALY durch viszerale Adipositas stieg, durch allgemeine fiel.",
+    transfer:"China, ländliche Population; zeigt Viszeralität als Prädiktor relevanter als allgemeines BMI – Befund für Präventionsstrategien auch in Deutschland relevant."
   },
   {
-    journal:"Cardiovasc Diabetol", year:"2026", pmid:"43229222",
-    author:"Lu AM et al.", pubdate:"01.10.2026",
-    added:"22.12.2026", doi:"10.1186/s12933-026-03390-y",
+    journal:"Cancer Med", year:"2026", pmid:"43053637",
+    author:"Zhou Z et al.", pubdate:"Nov. 2026",
+    added:"19.11.2026", doi:"10.1002/cam4.72515",
     pubtype:["Journal Article"], errata:[],
-    title:"Nicht-traditionelle Lipidindizes zur Vorhersage von Herzerkrankungen bei metabolischem Syndrom",
-    sum:"Chinesische Kohortenstudie in 4.420 Personen ohne kardiovaskuläre Erkrankung zum prädiktiven Wert von Lipidindizes und Entzündungsmarkern für Herzerkrankungen innerhalb 3–4 Jahren.",
-    result:"Erhöhte C-Reaktives-Protein-Triglyzerid-Glukose-Index und ungünstigere Lipidprofile identifizierten höheres kardiovaskuläres Risiko; Castelli-Risikoindex II zeigte unabhängigen Zusatzwert (HR 1,13 pro SD, 95%-CI 1,05–1,21). Interne Validierung zeigte kleine Vorhersageverbesserungen.",
-    transfer:"China, strukturelle Prävention relevant; Übertragung auf deutsches Screening begrenzt"
+    title:"Adipositas-attribuierbare Myelom-Last in BRICS-Ländern steigt bis 2040 deutlich",
+    sum:"Global-Burden-of-Disease-Analyse (GBD 2023) zur Inzidenz, Mortalität, Prävalenz und DALY des Multiplen Myeloms attribuiert zu erhöhtem BMI in Brasilien, Russland, Indien, China und Südafrika (1990–2023) mit Joinpoint-Regression, Age-Period-Cohort-Modellierung und Bayesian-Prognose bis 2040.",
+    result:"Global: Todesfälle und DALY durch hohes BMI stiegen 1990–2023 substanziell, altersstandarisierte Raten modest. Regional: Indien schnellster Langzeitanstieg, China größte absolute Last 2023, Südafrika höchste altersstandarisierte Raten, Russland zuletzt sinkend. Bevölkerungswachstum Haupttreiber global, epidemiologischer Wandel in China und Indien. Männer konsistent höhere Last als Frauen. Prognose: Fortsetzung der Steigerung bis 2040 in den meisten BRICS-Ländern, außer Russland.",
+    transfer:"BRICS-Länder; Muster viszeraler Metabolit-Dynamik auf Länder mit rasantem epidemiologischem Übergang anwendbar, inkl. Deutschland als Vergleich für Präventionseffektivität."
+  },
+  {
+    journal:"Nutrients", year:"2026", pmid:"42942891",
+    author:"Peña-Fernández A et al.", pubdate:"10.10.2026",
+    added:"27.10.2026", doi:"10.3390/nu18203320",
+    pubtype:["Journal Article"], errata:[],
+    title:"Ernährungsmuster und Körperfettverteilung bei Studierenden: keine unabhängige Assoziation",
+    sum:"Querschnitststudie mit 111 britischen Studierenden (18–22 Jahre): Prüfung von drei empirisch abgeleiteten Ernährungsmustern (pflanzlich-reich, tierische Quellen, energiedicht/diskretionär) und deren Assoziation mit BMI, Körperfettanteil und viszeralem Fettindex.",
+    result:"Mittleres Alter 20,4 Jahre, 70,3% weiblich, 33,3% BMI ≥25 kg/m². Nach Adjustierung auf Gesamtenergiezufuhr zeigte kein Ernährungsmuster statistisch signifikante unabhängige Assoziation mit Adipositätsmaßen. Stärkster Befund: inverse Assoziation zwischen tierischen Quellen und viszeralem Fettindex (standardisiertes β=–0,172, p=0,069), nach FDR-Korrektur nicht signifikant.",
+    transfer:"Großbritannien; begrenzte Übertragbarkeit wegen selektiver Studienpopulation und kurzer Zeitfenster, zeigt aber Schwierigkeit der Ernährungsmuster-Adipositas-Isolierung."
+  },
+  {
+    journal:"Lipids Health Dis", year:"2026", pmid:"43235407",
+    author:"Guo W et al.", pubdate:"03.10.2026",
+    added:"23.12.2026", doi:"10.1186/s12944-026-03072-4",
+    pubtype:["Journal Article"], errata:[],
+    title:"Kumulative metabolische Belastung sagte Entstehung und Fortschritt kardiometabolischer Multimorbidität voraus",
+    sum:"Longitudinale Kohortenstudie aus China (CHARLS, n=5.355) und England (ELSA, n=2.096): Prüfung von acht kumulativen CHG-Index-Varianten (Cholesterin-HDL-Glukose kombiniert mit Adipositas-Maßen wie WHtR, Taillenumfang, CVAI) für Vorhersage von Entstehung und Progression kardiometabolischer Multimorbidität über 5–6 Jahre.",
+    result:"CHARLS: 433 neue Fälle kardiometabolischer Multimorbidität (8,09%), ELSA: 85 Fälle (4,06%). Kumulative CHG-WHtR zeigte stärkste Assoziation mit Inzidenz (HR=1,68, 95%-KI 1,52–1,85); kumulative CHG-CVAI stärkste für Progression (32–39% erhöhtes Übergangrisiko). Random-Survival-Forest-Modell mit CHG-WHtR: 5-Jahres-AUC 0,811 (95%-KI 0,806–0,816) zur Risikoprädiktion.",
+    transfer:"China und Großbritannien; unterschiedliche Gesundheitssysteme, aber Studienmuster (Prävention, Risikoschichtung) auf deutsches Screening übertragbar."
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2517,7 +2527,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "27.12.2026";
+const NEWS_STAND = "28.12.2026";
 const NEWS = [
   {titel:"vfa legt IGES-Studie vor: Adipositas-Prävention könnte GKV entlasten", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/vfa-legt-iges-studie-vor-adipositas-praevention-koennte-gkv-entlasten/"},
   {titel:"Adipositas: Leitlinientherapie könnte netto 1,46 Mrd. Euro sparen", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/adipositas-leitlinientherapie-koennte-netto-146-mrd-euro-sparen/"},
