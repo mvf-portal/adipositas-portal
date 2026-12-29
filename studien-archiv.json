@@ -11,10 +11,10 @@
    "Journal Article"
   ],
   "errata": [],
-  "transfer": "China (Makao), ähnliche Verstädterung wie Deutschland, Daten vergleichbar.",
-  "title": "Adipositas bei Kindern in Makao stieg von 11,1 % (2005) auf 16,9 % (2015), dann 14,4 % (2020)",
-  "sum": "Vier Erhebungswellen (2005, 2010, 2015, 2020) mit 8.544 Kindern der Altersgruppe 7–12 Jahre zur Adipositasentwicklung und assoziierten Faktoren.",
-  "result": "Übergewicht stabil 12,6–13,7 %, Adipositas 2005–2020 deutlich variabel: 11,1 % → 13,4 % (2010) → 16,9 % (2015) → 14,4 % (2020). Jungen durchgehend höhere Prävalenz als Mädchen. Assoziiert: Bewegungsmangel, Bildschirmzeit, Schlafdauer, Nachbarschaftssicherheit, Elternadipositas. Multilevel-Prävention in hochurbanisierten Settings empfohlen.",
+  "transfer": "China, Macau; strukturelle Prävention möglich, aber Vergleichbarkeit mit deutschem Schulsystem begrenzt.",
+  "title": "Adipositas bei Kindern in Macau: Prävalenz stieg 2005–2020 von 11,1 % auf 14,4 %",
+  "sum": "Wiederholte Querschnittssurveillance von 8.544 Kindern (7–12 Jahre) in Macau aus 4 Erhebungsjahren (2005, 2010, 2015, 2020) mit Trendanalyse und Bestimmung assoziierter Faktoren.",
+  "result": "Übergewicht-Prävalenz stabil bei 12,6–13,7 %; Adipositas stieg von 11,1 % (2005) auf 16,9 % (2015), dann auf 14,4 % (2020). Jungen durchgehend höhere Prävalenzen. Signifikante Assoziationen: Outdoor-Aktivität (protektiv), Bildschirmzeit, Schlafmangel, Nachbarschaftssicherheit, Zusatztraining, Schulnoten und elterliche Adipositas (alle p<0,05).",
   "aufgenommen": "2026-12-29"
  },
  {
@@ -29,10 +29,10 @@
    "Journal Article"
   ],
   "errata": [],
-  "transfer": "China, eigene Daten; internationale Relevanz bei ähnlichen Altersstrukturen.",
-  "title": "Body Roundness Index und eGFR bestimmen Progressionsgeschwindigkeit des kardiovaskulären Metabolischen Syndroms über 7 Jahre",
-  "sum": "Chinesische Kohortenstudie mit 51.813 älteren Erwachsenen (≥60 Jahre), 310.878 jährliche Nachbeobachtungsintervalle 2017–2023, Assoziation von Biomarkern mit stufenweiser und beschleunigter kardiometabolischer Progression.",
-  "result": "33,6 % (17.409) progredierten zu höherer CKM-Stufe. Body Roundness Index assoziiert mit früher stufenweiser Progression (ORs 1,06–1,32) und allen beschleunigten Übergängen (ORs 1,08–1,17). eGFR inverse Assoziation mit meisten stufenweisen (ORs 0,80–0,92) und allen beschleunigten Übergängen (ORs 0,63–0,85). HDL-C und TyG frühe-mittlere, NLR mittlere-späte Übergänge. Stufenspezifische Monitore empfohlen.",
+  "transfer": "China, 7-Jahres-Nachfolge mit kompletter Datenerfassung; Stage-spezifische Überwachungsstrategien auch in Deutschland übertragbar.",
+  "title": "Kardiovaskulär-renal-metabolisches Syndrom bei älteren Chinesen: Stage-spezifische Progressionsmuster 2017–2023",
+  "sum": "Longitudinale Kohortenstudie mit 51.813 Erwachsenen ≥60 Jahren aus chinesischen Routineuntersuchungen (2017–2023, sieben jährliche Durchuntersuchungen) zur Assoziation von Biomarkern mit gradueller und beschleunigter CKM-Progression nach AHA-Klassifikation.",
+  "result": "33,6 % (17.409) progredient, davon 32.810 graduell und 5.100 beschleunigt. Body-Roundness-Index (BRI) assoziiert mit frühen graduellen Übergängen (OR 1,06–1,32) und allen beschleunigten (OR 1,08–1,17). eGFR invers assoziiert mit graduellen (OR 0,80–0,92) und beschleunigten (OR 0,63–0,85) Übergängen. TyG und HDL-C vor allem früh-mittel, NLR mittel-spät. Muster konsistent in Sensitivitäts- und Subgruppen-Analysen.",
   "aufgenommen": "2026-12-29"
  },
  {
@@ -47,10 +47,10 @@
    "Journal Article"
   ],
   "errata": [],
-  "transfer": "Irland, vergleichbares EU-Versicherungssystem, aber Selbstzahlung statt Kassenleistung.",
-  "title": "GLP-1-Rezeptoragonisten in Irland: Verschreibung, Kosten und Zufriedenheit bei Selbstzahlung",
-  "sum": "1.858 irische Erwachsene, die GLP-1-Rezeptoragonisten zur Gewichtsabnahme nutzten, wurden zu Versorgungswegen, Kosten und Ergebnissen befragt.",
-  "result": "Mediane Gewichtsabnahme 11 kg (IQR 7–17), über 80 % berichteten Behandlungszufriedenheit. Zwei Drittel erhielten Nachsorge, damit assoziiert: bessere Gesundheitsangaben und höhere Zufriedenheit. Monatliche Kosten €100–300 (ca. 10 % über €300), geprägt durch private Finanzierung und Variabilität der Nachsorgeangebote.",
+  "transfer": "Irland, vergleichbares EU-Versicherungssystem, aber Privatfinanzierung dominant; Erstattungsmodelle unterscheiden sich von Deutschland.",
+  "title": "GLP-1-Rezeptoragonisten in Irland: Verschreibungswege, Kosten und Zufriedenheit",
+  "sum": "Querschnittstudie zu Verschreibung, Kosten und Ergebnissen von GLP-1-basierten Therapien zur Gewichtsabnahme in Irland, durchgeführt online zwischen Mai und Juli 2025 mit 1.858 Teilnehmenden, überwiegend weiblich und mit Hochschulbildung.",
+  "result": "Mediane Gewichtsabnahme 11 kg (IQR 7–17), über 80 % berichteten Zufriedenheit mit Behandlung. Zwei Drittel erhielten Nachsorge-Unterstützung; mit Nachsorge verbunden mit besserer berichteter Gesundheit und höherer Behandlungszufriedenheit. Monatliche Kosten €100–300 für Mehrheit, etwa 10 % über €300, Therapie überwiegend Privatfinanzierung.",
   "aufgenommen": "2026-12-29"
  },
  {
@@ -66,10 +66,10 @@
    "Systematic Review"
   ],
   "errata": [],
-  "transfer": "Deutschland und andere Länder, vergleichbare Fitnessprobleme; Übertragung der Methode unabhängig vom Versicherungssystem.",
-  "title": "Exzentrisches Training bei Adipositas: hohe Therapietreue, niedrige Abbruchquoten",
-  "sum": "Systematische Übersicht von 15 Studien mit 656 Teilnehmenden zur Adhärenz und Verträglichkeit von exzentrischem Training bei Übergewicht und Adipositas.",
-  "result": "Besuchsquoten unter Absolventen typischerweise 90–100 %, Abbruchquoten in neun Studien null %, in fünf weiteren ≤18,2 %, nur eine >36 %. Herzfrequenz und wahrgenommene Anstrengung niedriger beim exzentrischen als beim konzentrischen Training. DOMS schwach oder transient, keine ernsten Nebenereignisse. Moderate Evidenzsicherheit für Adhärenz in betreuten Settings.",
+  "transfer": "Deutschland, Liechtenstein; randomisierte Studien in kontrollierten Settings, Übertragbarkeit auf Routine-Versorgung unsicher.",
+  "title": "Exzentrisches Training bei Adipositas: hohe Therapietreue, gute Verträglichkeit",
+  "sum": "Systematischer Review von 15 klinischen Studien (N=656) zur Therapietreue und Verträglichkeit von exzentrischem Training (Muskelbelastung mit Längung) bei Erwachsenen mit Übergewicht oder Adipositas, Registrierung in PROSPERO.",
+  "result": "Bei Einschluss von Studienabsolventen durchschnittlich 90–100 % Anwesenheit; Dropout am Studienende in 9 von 15 Studien 0 %, in 5 weiteren ≤18,2 %, nur 1 Studie mit 36–45 % (kein Unterschied zu konzentrischem Training). Herzfrequenz und wahrgenommene Anstrengung (RPE) bei exzentrischem Training konsistent niedriger als bei konzentrischem. DOMS fehlend, mild oder vorübergehend, keine schwerwiegenden Nebenwirkungen. PEDro-Scores 5–7/10, GRADE-Sicherheit für Therapietreue moderat in überwachten Einstellungen.",
   "aufgenommen": "2026-12-29"
  },
  {
@@ -84,10 +84,10 @@
    "Journal Article"
   ],
   "errata": [],
-  "transfer": "Schweden, vergleichbarer Sozialstaat und Gesundheitssystem wie Deutschland.",
-  "title": "Adipositas im Kindesalter reduziert Chancen auf dem Arbeitsmarkt mit 25 Jahren um 6,5 %",
-  "sum": "Schwedische Kohortenstudie mit 3.514 Kindern mit Adipositasbehandlung und 16.809 Vergleichspersonen, Nachverfolgung bis zum 25. Lebensjahr; Arbeitsmarktteilnahme als Hauptergebnis.",
-  "result": "Mit Adipositasgeschichte 6,5 Prozentpunkte weniger wahrscheinlich erwerbstätig (95%-KI −8,3 bis −4,6), 5,8 Prozentpunkte häufiger in medizinischer Dauerleistung. Unterschiede deutlich bei niedriger Schulbildung; bei höchstem Abschluss nicht signifikant (−2,7 Prozentpunkte, 95%-KI −6,2 bis 1,0). Bildung mildert sozioökonomischen Nachteil.",
+  "transfer": "Schweden, vergleichbare Sozialversicherung und Arbeitsmarktregistrierung, Bildungseffekt universal relevant.",
+  "title": "Kinderadipositas reduziert Beschäftigungschancen mit 25 Jahren deutlich",
+  "sum": "Schwedische Kohortenstudie mit 3.514 Kindern mit Adipositas (ab 1994 in Behandlung) und 16.809 bevölkerungsrepräsentativen Vergleichspersonen, Nachfolge bis Alter 25 Jahre (Median 11,0 Jahre), Verknüpfung mit Registern.",
+  "result": "Mit 25 Jahren 6,5 Prozentpunkte weniger Erwerbstätigkeit bei Adipositasgeschichte (95%-KI –8,3 bis –4,6 pp), dafür 5,8 pp mehr auf Langzeit-Krankenstand (95%-KI 4,9–6,8 pp). Effekt deutlich bei niedriger Schulbildung (–6,5 pp Erwerbstätigkeit), fehlte bei hoher Bildung (–2,7 pp; 95%-KI –6,2–1,0 pp). Langzeit-Krankenstand blieb auch bei hoher Bildung erhöht (3,3 pp; 95%-KI 2,1–4,7 pp).",
   "aufgenommen": "2026-12-29"
  },
  {
@@ -103,10 +103,10 @@
    "Review"
   ],
   "errata": [],
-  "transfer": "Deutschland, internationale Erfahrung; Sicherheitsbefund unabhängig von Erstattung.",
-  "title": "GLP-1-Rezeptoragonisten im Alter: Magermasseverlust und seltene Myotoxizität",
-  "sum": "Narratives Review zur Muskelmasse, Muskelkraft, Sarcopenie und Rhabdomyolyse unter GLP-1-Rezeptoragonisten und Tirzepatid bei älteren Patienten, basierend auf Beobachtungsdaten und Fallberichten.",
-  "result": "GLP-1-basierte Gewichtsabnahme führt zu Magermasseverlust, aber kein disproportionaler Sarcopenie-Mechanismus etabliert. Seltene Rhabdomyolysefälle unter Semaglutid oder Tirzepatid berichtet, Kausalität nicht nachgewiesen, alternative Risikofaktoren häufig vorhanden. Besondere Relevanz für Patienten mit Altersfrailty und Multimorbidität.",
+  "transfer": "Deutschland, aber kritische Einschränkung der Kausalität; Frage zur Magermasse-Erhaltung und kardiovaskulären Komplikationen offen.",
+  "title": "GLP-1-Rezeptoragonisten in älteren Patienten: Muskelabbau und seltene Rhabdomyolyse-Fälle",
+  "sum": "Narrativer Review der Evidenz zu Muskelmasse, -kraft, Sarcopenie, Gebrechlichkeit und Rhabdomyolyse unter GLP-1-Rezeptoragonisten und Tirzepatid bei älteren und vulnerablen Patienten, mit geriatrischem Fallbeispiel.",
+  "result": "Gewichtsabnahme mit GLP-1 korreliert mit messbarem Magermasse-Verlust, aber kein disproportionaler Muskelabbau nachgewiesen. Seltene Rhabdomyolyse-Fälle unter Semaglutid und Tirzepatid berichtet, kausale Beziehung nicht etabliert, alternative Risikofaktoren häufig vorhanden. Observationale Studien zu beschleunigter Sarcopenie bei älteren Patienten, aber keine Kausalität nachgewiesen. Dekompensation durch Multimorbidität und Begleitmedikamente nicht auszuschließen.",
   "aufgenommen": "2026-12-29"
  },
  {
