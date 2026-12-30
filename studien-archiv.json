@@ -1,5 +1,116 @@
 [
  {
+  "pmid": "43253167",
+  "journal": "JAMA Netw Open",
+  "year": "2026",
+  "author": "Bhandari A et al.",
+  "pubdate": "01.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1001/jamanetworkopen.2026.50838",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Ergebnis zur Trennbarkeit von Gewichtsverlust und Aktivität systemunabhängig.",
+  "title": "GLP-1-Rezeptoragonisten senken Gewicht, nicht die Alltagsaktivität",
+  "sum": "Matched-Kohortenstudie mit wearable-Geräten und elektronischen Gesundheitsakten: 539 Patienten mit Adipositas, die Semaglutid oder Tirzepatid begannen, versus 950 Kontrollen ohne GLP-1-RA, 12 Monate Nachverfolgung.",
+  "result": "Tägliche Schrittanzahl unterschied sich nicht signifikant (Differenz-in-Differenzen –48,1 Schritte/Tag, 95%-KI –208,7 bis 112,6). Moderate bis intensive körperliche Aktivität nahm nicht zu (–1,53 min/Tag, 95%-KI –3,13 bis 0,08). Gewicht sank in der GLP-1-Gruppe um –5,19 kg (95%-KI –6,24 bis –4,14 kg) mehr als in Kontrollen. Schrittzahlen sanken in beiden Gruppen.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43251139",
+  "journal": "J Am Board Fam Med",
+  "year": "2026",
+  "author": "Wang Y",
+  "pubdate": "Dez. 2026",
+  "added": "28.12.2026",
+  "doi": "10.3122/jabfm.2025.250466R1",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA, aber Beratungseffekt systemunabhängig.",
+  "title": "Ärztliche Adipositas-Beratung verdoppelt Gewichtskontrolle bei US-Erwachsenen",
+  "sum": "Analyse von 28.994 US-Erwachsenen zu Häufigkeit und Effekt von Beratung zur Gewichtskontrolle in der ärztlichen Praxis (NHANES 2005–2020).",
+  "result": "19,2 Prozentpunkte mehr Patienten berichteten aktive Gewichtskontrolle nach Beratung (RR 1,34, 95%-KI 1,33–1,34). Bevölkerungsattributabler Anteil 8,5 %, entsprechend etwa 10 Millionen Erwachsene; Number needed to advise = 5,2. Größter Effekt bei Adipositas-Patienten (10,1 % bevölkerungsattributable Fraktion) und Niedrigeinkommen (25,6 Prozentpunkte absolut).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43248085",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Wang J et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.1945630",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Screening-Schwellenwert für adipöse Kinder übertragbar, aber prospektive Validierung erforderlich.",
+  "title": "Früherkennung von Prädiabetes bei adipösen Kindern: 1-Stunden-Glukose > 8,1 mmol/l zeigt hohes Risiko an",
+  "sum": "Querschnittstudie bei 1.912 adipösen chinesischen Kindern und Jugendlichen: Validierung eines 1-Stunden-Glukose-Schwellwerts zur Vorhersage von WHO-definiertem Prädiabetes mittels Receiver Operating Characteristic Analyse.",
+  "result": "Prädiabetes-Prävalenz 9,99 %. Bei 8,1 mmol/l: Sensitivität 69,6 %, Spezifität 81,3 %; ROC-AUC 0,83 (versus 0,64 für Nüchternglukose, 0,66 für HbA1c). Odds Ratio 2,54 pro mmol/l Anstieg (95%-KI 2,22–2,94). Bootstrap-Validierung ergab optimalen Schwellwert 8,14 mmol/l (95%-Perzentil-Intervall 7,59–8,38).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246739",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Matlock K et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.2022847",
+  "pubtype": [
+   "Journal Article",
+   "Review"
+  ],
+  "errata": [],
+  "transfer": "International konsentiert; Effekt auf deutsche Versorgungspraxis und Patientenergebnisse noch unklar.",
+  "title": "Polyzystische Ovarien neu benannt: PMOS heißt jetzt Polyendokrine Metabolische Ovarielle Störung",
+  "sum": "Narrative Review zur Umbenennung von PCOS in Polyendocrine Metabolic Ovarian Syndrome (PMOS) durch Konsens von über 50 internationalen Fachverbänden im Mai 2026; Analyse der biologischen und klinischen Begründung.",
+  "result": "Der Begriff \"polyzystisch\" ist anatomisch irreführend (Strukturen sind Follikel, keine Zysten) und notwendig für Diagnose. Die Umbenennung betont Insulin-Resistenz, Hyperinsulinämie und metabolische Störungen als zentrale Komponenten neben Ovarial-Dysfunktion. Interaktionen zwischen Steroidogenese, hypothalamisch-hypophysärer Regulation, Insulinsignaling und Adipositas-Funktion erklären klinische Heterogenität; bestehende Diagnosekriterien bleiben gültig.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246662",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Fang Y et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.1885642",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, widerspricht etabliertem Adipositas-Schutz-Paradigma; methodisch solid, Übertragbarkeit auf Mittelmeer-Populationen fraglich.",
+  "title": "Höherer BMI erhöht Osteoporose-Risiko entgegen Schutzparadigma",
+  "sum": "Querschnittstudie bei 1.441 Erwachsenen aus Zentralchina (35–75 Jahre): Assoziation von BMI und Adipositas mit Osteoporose und Tibia-Knochenmineraldichte mittels multivariater logistischer und robuster linearer Regressionen.",
+  "result": "Jeder +1 kg/m² BMI war mit höherem Osteoporose-Odds assoziiert (OR 1,043, 95%-KI 1,008–1,080, p=0,016 im voll adjustierten Modell). Adipositas (BMI ≥28) zeigte signifikante Assoziation im alterssex-adjustierten Modell, wurde aber nach vollständiger Adjustment nicht-signifikant (OR 1,289, 95%-KI 0,987–1,684, p=0,063). BMI war robust und invers mit kontinuierlichen Knochendichte-Parametern assoziiert (T-Score β=–0,050, p<0,001).",
+  "aufgenommen": "2026-12-30"
+ },
+ {
+  "pmid": "43246387",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Chen Z et al.",
+  "pubdate": "11.12.2026",
+  "added": "28.12.2026",
+  "doi": "10.3389/fendo.2026.2016926",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review",
+   "Meta-Analysis"
+  ],
+  "errata": [],
+  "transfer": "GLP-1-Effekt systemunabhängig, aber Datenqualität schwach; Kraft-Training neben Pharmakaindikation unklar.",
+  "title": "GLP-1-Therapie mit Magermasse-Verlust: Systematischer Review von 12 randomisierten Studien",
+  "sum": "Metaanalyse von 12 randomisierten Studien zu Effekten von GLP-1-basierten Therapien auf Magermasse (DXA) bei Typ-2-Diabetes; Vergleich mit Placebo und Lifestyle-Intervention sowie aktiven Kontrollen.",
+  "result": "Versus Placebo/Lifestyle: Magermasse-Reduktion –1,32 kg (95%-KI –3,74 bis 1,10; I²=77 %). Gewichtsreduktion –2,31 kg (95%-KI –9,90 bis 5,27; I²=92 %). Versus aktive Kontrollen: Magermasse –0,51 kg (95%-KI –1,30 bis 0,29), Gewicht –3,06 kg (95%-KI –12,05 bis 5,93). Evidenzqualität sehr niedrig (primäre Vergleiche) bis niedrig. Klinische Bedeutung unklar; Intervall-Konfidenzintervalle schlossen Null ein.",
+  "aufgenommen": "2026-12-30"
+ },
+ {
   "pmid": "43249753",
   "journal": "Front Public Health",
   "year": "2026",
