@@ -1,5 +1,121 @@
 [
  {
+  "pmid": "43257477",
+  "journal": "JMIR Form Res",
+  "year": "2026",
+  "author": "Ryhtä I et al.",
+  "pubdate": "30.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.2196/89517",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbares System; Schwangerenversorgung ähnlich wie in DACH-Ländern",
+  "title": "SLIM-Intervention bei adipösen Schwangeren: Verbesserung physischer Lebensqualität, aber Rückgang sozialer Bereiche",
+  "sum": "Quasi-experimentelle Studie mit 50 schwangeren Frauen mit Adipositas (ab Gestationswoche ≤20 bis 12 Wochen postpartal) zur wearable-gestützten Lebensstiländerung (Motivational Interviewing, Feedback, Zielsetzen).",
+  "result": "Physische Gesundheit der Lebensqualität (WHOQOL-BREF): +8,5 Punkte zw. Woche 34 und 12 Wochen postpartal (95%-KI 3,3–13,7; p=0,002); soziale und Umwelt-Lebensqualität sank; psychische Gesundheit stabil. Körperliche Aktivität (MET-Minuten/Tag moderate Intensität) sank in der Schwangerschaft (von 108,0 auf 65,9), erholte sich postpartal (118,9).",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255763",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "author": "Fu C et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fpubh.2026.2008284",
+  "pubtype": [
+   "Journal Article",
+   "Systematic Review"
+  ],
+  "errata": [],
+  "transfer": "Internationale Evidenz; Unsicherheit bei Muskelerhalt aktuell auch deutsche Versorgungsfrage",
+  "title": "Ernährungs- und Lebensstilinterventionen senken Gewicht und Fettmasse älterer Adipöser, aber Effekte auf Muskelmasse bleiben unklar",
+  "sum": "Systematische Übersicht mit Metaanalyse von 10 randomisierten Studien zu Ernährungs- und Lebensstilinterventionen bei älteren Erwachsenen mit Adipositas; Fokus auf Körperzusammensetzung und körperliche Funktion.",
+  "result": "Diät plus Bewegung vs. Kontrolle: Gewichtsverlust −8,02 kg (95%-KI −9,65 bis −6,40, 4 Studien, N=156); Fettmasse −7,55 kg (95%-KI −8,93 bis −6,17, 3 Studien); Muskelmasse-Ergebnis war unsicher (1,08 kg mit breitem Konfidenzintervall einschließlich Null); Gehfähigkeit war aufgabenspezifisch und unsicher.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43255552",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Unnikrishnan AG et al.",
+  "pubdate": "15.12.2026",
+  "added": "30.12.2026",
+  "doi": "10.3389/fendo.2026.2017233",
+  "pubtype": [
+   "Journal Article",
+   "Randomized Controlled Trial",
+   "Multicenter Study",
+   "Clinical Trial, Phase III",
+   "Equivalence Trial",
+   "Clinical Trial"
+  ],
+  "errata": [],
+  "transfer": "Indien – Kostenübernahme durch Versicherung grundlegend anders als Deutschland; nur Sicherheitsdaten übertragbar",
+  "title": "Orale Semaglutid-Generika in Indien nicht unterlegen: HbA1c-Reduktion von 1,9% unter Vergleichspräparat",
+  "sum": "Phase-3-Nicht-Unterlegenheitsstudie mit 314 indischen Typ-2-Diabetes-Patienten unter unzureichend kontrolliertem Diabetes trotz Metformin, 24 Wochen Behandlung mit Test-Semaglutid (Sun Pharma) vs. Vergleichssemaglutid (3–14 mg täglich).",
+  "result": "Beide Gruppen erreichten HbA1c-Reduktion von −1,9% (p<0,0001) von Baseline 8,5%; zwischen den Gruppen Differenz −0,07% (95%-KI −0,21 bis 0,08), obere Grenze unter Nicht-Unterlegenheitsmarke; 72,5% (Test) vs. 68,9% (Vergleich) erreichten HbA1c <7,0%; Sicherheit domiert durch leichte bis mäßige gastrointestinale Ereignisse, keine schwerwiegenden Ereignisse, keine Anti-Drug-Antikörper.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43254037",
+  "journal": "Scand J Prim Health Care",
+  "year": "2026",
+  "author": "Eriksson J et al.",
+  "pubdate": "29.12.2026",
+  "added": "29.12.2026",
+  "doi": "10.1080/02813432.2026.2780629",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Schweden, vergleichbares Versicherungssystem; Befunde zu privaten Versorgungswegen auch in Deutschland relevant",
+  "title": "Digitale Adipositasbehandlung in Schweden: Kommerzielle Rahmung statt Krankheitsaufklärung",
+  "sum": "Qualitative Diskursanalyse schwedischer privater digitaler Gesundheitsanbieter, die GLP-1-Medikamente zur Gewichtsreduktion bewerben.",
+  "result": "Vier Diskurse identifiziert: Adipositas wurde primär durch kommerzielle Linse statt als chronische Krankheit dargestellt; begrenzte Betonung von Nebenwirkungen und Langzeitrisiken; Kommunikation emphasierte Autonomie und Diskretion, verschwommene Grenzen zwischen Gesundheitsinformation und Marketing.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43182220",
+  "journal": "Twin Res Hum Genet",
+  "year": "2026",
+  "author": "Whipp A et al.",
+  "pubdate": "14.12.2026",
+  "added": "14.12.2026",
+  "doi": "10.1017/thg.2026.10117",
+  "pubtype": [
+   "Journal Article",
+   "Twin Study"
+  ],
+  "errata": [],
+  "transfer": "Finnland, vergleichbares System; Langzeitstabilität des BMI grundlegend für Prävention im Erwachsenenalter",
+  "title": "Chronische Erkrankungen und Adipositas im Alter 47: Finnische Kohortenstudie mit stabilen BMI-Mustern",
+  "sum": "Längsstudienauswertung der FinnTwin16-Kohorte mit Daten von 2.529 Personen im Alter von 47 Jahren zu Prävalenz chronischer Erkrankungen, Adipositas und Lebensstilfaktoren.",
+  "result": "Viele Teilnehmer berichteten chronische Erkrankungen, Adipositas oder metabolische Probleme; BMI war innerhalb von Lebensphasen stabil, aber schwächer stabil über Jahrzehnte hinweg; Eltern-Kind-Ähnlichkeit in Adipositas war moderat (Korrelationskoeffizienten 0,19–0,27) mit geschlechtsspezifischen Trends.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
+  "pmid": "43175017",
+  "journal": "Nutrients",
+  "year": "2026",
+  "author": "Schmid A et al.",
+  "pubdate": "02.12.2026",
+  "added": "12.12.2026",
+  "doi": "10.3390/nu18234052",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland, Deutsche Klinikdaten zu Chirurgie und diätetischer Adipositasbehandlung vergleichbar",
+  "title": "Adipozytenstoffwechsel unter Gewichtsverlust: Chirurgie und Diät zeigen unterschiedliche Muster",
+  "sum": "Observatorische Studie mit 108 stark adipösen Patienten, die entweder bariatrische Chirurgie (n=68, BMI 52,4±5,6) oder kalorienarme Diät (n=40, BMI 44,7±6,0) erhielten; Serum-Fettsäurebindungsproteine (FABP) und Gallensäuren wurden über 12 Monate gemessen.",
+  "result": "FABP4 war initial in der Chirurgie-Gruppe höher (entsprechend höherem BMI). Bei Gewichtsverlust: FABP1 sank vorübergehend, FABP4 stieg anhaltend in beiden Gruppen; FABP2 sank unter Diät, stieg aber nach Chirurgie und korrelierte mit Gallensäuren (rs=0,66, p<0,001). Rolle als therapeutisches Ziel bleibt unklar; FABP2-Gallensäure-Dysregulation nach Chirurgie neu beschrieben.",
+  "aufgenommen": "2026-12-31"
+ },
+ {
   "pmid": "43253167",
   "journal": "JAMA Netw Open",
   "year": "2026",
