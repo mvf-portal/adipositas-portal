@@ -1,5 +1,114 @@
 [
  {
+  "pmid": "43260234",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Lazzer S et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fendo.2026.2019375",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Italien, europäisches Sozialversicherungssystem, vergleichbare Reha-Standards",
+  "title": "Langzeitgewichtskontrolle bei Prader-Willi-Syndrom: 57 % erreichten Gewichtsstabilität über 12 Jahre",
+  "sum": "Italienische Longitudinalstudie über 12 Jahre an 60 Erwachsenen mit genetisch bestätigtem Prader-Willi-Syndrom, die an strukturierter multidisziplinärer stationärer Reha-Behandlung (3-wöchig, alle 3 Jahre) mit Ernährungsrestriktion, Bewegung und Verhaltensunterstützung teilnahmen.",
+  "result": "Bei 44 mit Zwölf-Jahres-Daten: 40,9 % waren Responder (>5 % Gewichtsverlust; −15,7 kg), 15,9 % gewichtsstabil (±5 %; −3,0 kg), 43,2 % Non-Responder (>5 % Gewichtszunahme; +16,7 kg). Fettmasse sank bei Respondern/Stabilen um 13,4 kg, stieg bei Non-Respondern um 13,5 kg. Höhere Baseline-Adipositas war mit niedrigerem Nichtsprecher-Risiko assoziiert (OR 0,95 pro kg; p=0,049).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43260210",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Aránega-Martín L et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fendo.2026.2027682",
+  "pubtype": [
+   "Journal Article",
+   "Observational Study"
+  ],
+  "errata": [],
+  "transfer": "Deutschland und Spanien, europäische Tumorbank-Standards und Dokumentation",
+  "title": "BMI moduliert Tumormikrobiom und Immuntranskriptom beim Endometriumkarzinom",
+  "sum": "Europäische Querschnittsstudie (n=53 postmenopausale Frauen mit Endometriumkarzinom, Deutschland und Spanien) zur Assoziation zwischen BMI, intratumoralem Mikrobiom und Tumor-Transkriptomik.",
+  "result": "Übergewichtige/adipöse Tumore (BMI >25) zeigten distinkte Mikrobiomzusammensetzung mit Anreicherung von Cutibacterium acnes und Depletion von Ruminococcus bromii (PERMANOVA p=0,0001). 987 BMI-assoziierte Gene identifiziert: Hochreguliert waren Immun-Pathways, herunterreguliert waren Mitochondrial- und Zellzyklus-Pathways. Gepaarte Analysen verlinkten mikrobielle Abundanz mit BMI-adjusted Genexpression.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259898",
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": "2026",
+  "author": "Cai Q et al.",
+  "pubdate": "16.12.2026",
+  "added": "31.12.2026",
+  "doi": "10.3389/fendo.2026.2027137",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "China, Längsschnitt-Design mit Validierung in amerikanischer Querschnittskohorte",
+  "title": "Sarkopene Adipositas: Metabolischer Index CHG prognostiziert Entstehung über 9 Jahre",
+  "sum": "Multi-Kohorten-Studie (CHARLS Längsschnitt n=4.408, NHANES Querschnitt n=4.913, TCH-GA n=514) zur Assoziation zwischen Cholesterol-HDL-Glucose-Index (CHG) und sarcopener Adipositas über unterschiedliche CHG-Trajektorien.",
+  "result": "In CHARLS: 164 Neuerkrankungen sarkopene Adipositas. Höherer Baseline-CHG assoziiert mit Adipositas-Risiko (OR 2,99; 95%-KI 1,44–6,20; p=0,003). Kumulativer CHG-Anstieg: OR 1,61 (1,19–2,19; p=0,002). Drei CHG-Trajektorien identifiziert: Moderate Reduktion, stabil niedrig, persistierend hoch. Persistierend hoher CHG vs. stabil niedrig: OR 4,36 (1,45–13,09; p=0,01). Validierung in NHANES und TCH-GA bestätigte Assoziation (OR 2,15 und 1,38).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43259559",
+  "journal": "Clin Obes",
+  "year": "2027",
+  "author": "Krishna S et al.",
+  "pubdate": "Feb. 2027",
+  "added": "31.12.2026",
+  "doi": "10.1111/cob.70145",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA-Daten; Kostenübernahme und Therapiezugang dort völlig anders als in Deutschland (§34 SGB V)",
+  "title": "GLP-1-Absetzen: Kardiovaskuläre Events nehmen nach Therapieende zu",
+  "sum": "US-amerikanische Kohortenstudie (All of Us Program) mit Propensity-Score-Matching (n=890 GLP-1-Nutzer, 890 Non-Nutzer, BMI ≥27) zur kardiovaskulären Rebound-Gefahr nach GLP-1-Agonisten-Absetzen.",
+  "result": "Vor Behandlung: GLP-1-Nutzer niedrigere kardiovaskuläre Event-Rate (13,9 % vs. 20,3 %). Nach Absetzen: Raten ähnlich (13,6 % vs. 15,8 %). Difference-in-Differences: Nach Absetzen signifikant stärkerer Anstieg in GLP-1-Gruppe (IRR 1,435; 95%-KI 1,109–1,857). Herzinsuffizienz nach Absetzen: 10,6 % (GLP-1) vs. 12,7 % (Kontrolle). Schlussfolgerung: Absetzen erfordert strukturierte Planung und kardiovaskuläres Monitoring.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43192584",
+  "journal": "Lancet Oncol",
+  "year": "2026",
+  "author": "Tang HH et al.",
+  "pubdate": "15.12.2026",
+  "added": "15.12.2026",
+  "doi": "10.1016/S1470-2045(26)00441-9",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Große europäische Beteiligung (Schweden, Niederlande, Frankreich, Deutschland), internationale Datenqualität",
+  "title": "Adipositas erhöht Magenkrebsrisiko – pooled Analyse von 2 Millionen Erwachsenen",
+  "sum": "Internationale Pooled-Analyse (21 Kohortenstudien, 2 Millionen Teilnehmer aus Asien, Australien, Europa und Nordamerika) zur Assoziation zwischen Adipositas und Magenkrebsrisiko nach Subtypen.",
+  "result": "Über 9 Jahre Nachbeobachtung: 8.450 Fälle invasiver Magenadenokarzinome (3.000 Frauen, 5.450 Männer). BMI-Erhöhung um 5 kg/m² war mit erhöhtem Gesamtmagenkrebsrisiko assoziiert (HR 1,07; 95%-KI 1,03–1,12). Waist Circumference um 10 cm: HR 1,08 (1,04–1,13). Assoziationen waren stärker bei Nichtrauchern und Weißen Teilnehmern, bei Cardia- und Intestinal-Typ-Karzinomen, nicht aber bei diffusem Typ.",
+  "aufgenommen": "2027-01-01"
+ },
+ {
+  "pmid": "43160417",
+  "journal": "Metabolism",
+  "year": "2026",
+  "author": "Pugliese N et al.",
+  "pubdate": "09.12.2026",
+  "added": "09.12.2026",
+  "doi": "10.1016/j.metabol.2026.156882",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Europäische Daten (UK, Korea), vergleichbare Gesundheitssysteme und Dokumentation",
+  "title": "Klinische Adipositas: Erhöhtes Risiko für kardiovaskuläre Ereignisse, Lebererkrankungen und Malignome",
+  "sum": "Europäische Kohortenstudie (UK Biobank, Korea) zur Prognostik: Patienten mit klinischer Adipositas (nach Lancet-Klassifikation) zeigten deutlich höhere Risiken für kardiovaskuläre Ereignisse, leberbedingte Ereignisse, Malignome und Mortalität als Personen ohne Adipositas.",
+  "result": "In der UK Biobank (n=282.719): Klinische Adipositas war mit erhöhtem Risiko für kardiovaskuläre Ereignisse (aHR 2,05; 95%-KI 1,99–2,10), leberbedingte Ereignisse (aHR 1,98; 1,83–2,15), Malignome (aHR 1,22; 1,18–1,25) und Mortalität (aHR 1,63; 1,58–1,68) assoziiert. Präklinische Adipositas zeigte Zwischenrisiken. Bei 37,0 % der Patienten mit präklinischer Adipositas trat Progression zur klinischen Adipositas auf (Median 8,0 Jahre).",
+  "aufgenommen": "2027-01-01"
+ },
+ {
   "pmid": "43257477",
   "journal": "JMIR Form Res",
   "year": "2026",
