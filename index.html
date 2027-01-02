@@ -2436,19 +2436,9 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:24 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
-  {
-    journal:"Geriatr Nurs", year:"2026", pmid:"43125932",
-    author:"Li H et al.", pubdate:"02.12.2026",
-    added:"02.12.2026", doi:"10.1016/j.gerinurse.2026.104473",
-    pubtype:["Journal Article"], errata:[],
-    title:"Gesunder Lebensstil senkte Demenzrisiko trotz metabolischem Syndrom um über 50 Prozent",
-    sum:"Prospektive Kohortenstudie mit 116.220 älteren Erwachsenen (≥60 Jahre) zu den Auswirkungen eines integrierten gesunden Lebensstils auf das Demenzrisiko bei kardiovaskulär-renal-metabolischem Syndrom.",
-    result:"Über 12,92 Jahre entwickelten 3.068 Personen Demenz. Kardiovaskulär-renal-metabolisches Syndrom Stadium 4 war mit erhöhtem Risiko assoziiert (HR 1,621, 95%-KI 1,196–2,197), doch ein gesunder Lebensstil hob dieses Risiko vollständig auf: Stadium-4-Personen mit gesundem Lebensstil zeigten kein signifikant erhöhtes Demenzrisiko versus Stadium-0/1-Personen mit gesundem Lebensstil (p=0,049). Pro Lebensstil-Punkt sank das Demenzrisiko um 12 % (HR 0,88, 95%-KI 0,86–0,91).",
-    transfer:"UK-Biobank, vergleichbar mit deutschem Versicherungssystem bezüglich Prävention"
-  },
   {
     journal:"J Am Board Fam Med", year:"2026", pmid:"43263642",
     author:"Summers Holtrop J et al.", pubdate:"Dez. 2026",
@@ -2458,6 +2448,16 @@ const STUDIES = [
     sum:"Qualitative Studie mit Concept-Mapping-Interviews von 17 Hausärzten zur Identifikation mentaler Modelle zum Gewichtsmanagement.",
     result:"Drei unterschiedliche ärztliche Konzeptualisierungen: (1) Physiologisch (n=4): Adipositas als Stoffwechselproblem, Fokus auf Diät/Bewegung, warten auf Patienteninitiative. (2) Biopsychosozial (n=8): Multifaktorielle Ursachen, Ärzt und Patient als Entscheidungspartner, maßgeschneiderte Therapie. (3) Systemisch (n=5): Gesellschafts-/Systemprobleme, Arzt als Ressourcen-Navigator, begrenzt durch Barrieren. Diese unterschiedlichen Modelle beeinflussen Patientenergebnis und Behandlungsqualität.",
     transfer:"USA Hausarztpraxis, mentale Modelle ärztlichen Handelns übertragbar auf deutsche Allgemeinmedizin"
+  },
+  {
+    journal:"Matern Child Nutr", year:"2026", pmid:"43262590",
+    author:"Silva HBMD et al.", pubdate:"Okt. 2026",
+    added:"31.12.2026", doi:"10.1111/mcn.70279",
+    pubtype:["Journal Article"], errata:[],
+    title:"Übergewichtszunahme in Schwangerschaft erhöhte Frühgeburts- und Makrosomie-Risiko um 40–60 %",
+    sum:"Bevölkerungsstudie mit 139.934 Schwangeren zur Prävalenz angemessener Gewichtszunahme nach brasilianischen Richtlinien und Assoziation mit neonatalen Ergebnissen.",
+    result:"Nur 19,8 % erreichten die empfohlene Gewichtszunahme, 53,2 % lagen darüber. Frauen mit GWG über Empfehlungen hatten erhöhte Odds für Large-for-gestational-age (signifikant über alle BMI-Kategorien) und Frühgeburten. Großer Wohn-/Bildungs-Gradient: Nordosten/ländlich/≤3 Jahre Schulung 27 % GWG darunter versus Südosten/Urban/&gt;8 Jahre 53,2 % darüber.",
+    transfer:"Brasilien mit ähnlicher Belastungsverteilung wie LMIC-Regionen, Schwangerschaftsbetreuung übertragbar auf Prävention in Gesundheitssystemen"
   },
   {
     journal:"Nutrients", year:"2026", pmid:"43174964",
@@ -2470,6 +2470,16 @@ const STUDIES = [
     transfer:"Spanien, ähnliche Lebensmittelkontamination wie deutschsprachiger Raum, explorative Assoziation"
   },
   {
+    journal:"Geriatr Nurs", year:"2026", pmid:"43125932",
+    author:"Li H et al.", pubdate:"02.12.2026",
+    added:"02.12.2026", doi:"10.1016/j.gerinurse.2026.104473",
+    pubtype:["Journal Article"], errata:[],
+    title:"Gesunder Lebensstil senkte Demenzrisiko trotz metabolischem Syndrom um über 50 Prozent",
+    sum:"Prospektive Kohortenstudie mit 116.220 älteren Erwachsenen (≥60 Jahre) zu den Auswirkungen eines integrierten gesunden Lebensstils auf das Demenzrisiko bei kardiovaskulär-renal-metabolischem Syndrom.",
+    result:"Über 12,92 Jahre entwickelten 3.068 Personen Demenz. Kardiovaskulär-renal-metabolisches Syndrom Stadium 4 war mit erhöhtem Risiko assoziiert (HR 1,621, 95%-KI 1,196–2,197), doch ein gesunder Lebensstil hob dieses Risiko vollständig auf: Stadium-4-Personen mit gesundem Lebensstil zeigten kein signifikant erhöhtes Demenzrisiko versus Stadium-0/1-Personen mit gesundem Lebensstil (p=0,049). Pro Lebensstil-Punkt sank das Demenzrisiko um 12 % (HR 0,88, 95%-KI 0,86–0,91).",
+    transfer:"UK-Biobank, vergleichbar mit deutschem Versicherungssystem bezüglich Prävention"
+  },
+  {
     journal:"Geriatr Nurs", year:"2026", pmid:"43085045",
     author:"Balasch-Bernat M et al.", pubdate:"25.11.2026",
     added:"25.11.2026", doi:"10.1016/j.gerinurse.2026.104387",
@@ -2480,14 +2490,14 @@ const STUDIES = [
     transfer:"Spanien, europäisches Langzeitcare-System, vergleichbarer Pflegealltag wie Deutschland"
   },
   {
-    journal:"Matern Child Nutr", year:"2026", pmid:"43262590",
-    author:"Silva HBMD et al.", pubdate:"Okt. 2026",
-    added:"31.12.2026", doi:"10.1111/mcn.70279",
-    pubtype:["Journal Article"], errata:[],
-    title:"Übergewichtszunahme in Schwangerschaft erhöhte Frühgeburts- und Makrosomie-Risiko um 40–60 %",
-    sum:"Bevölkerungsstudie mit 139.934 Schwangeren zur Prävalenz angemessener Gewichtszunahme nach brasilianischen Richtlinien und Assoziation mit neonatalen Ergebnissen.",
-    result:"Nur 19,8 % erreichten die empfohlene Gewichtszunahme, 53,2 % lagen darüber. Frauen mit GWG über Empfehlungen hatten erhöhte Odds für Large-for-gestational-age (signifikant über alle BMI-Kategorien) und Frühgeburten. Großer Wohn-/Bildungs-Gradient: Nordosten/ländlich/≤3 Jahre Schulung 27 % GWG darunter versus Südosten/Urban/&gt;8 Jahre 53,2 % darüber.",
-    transfer:"Brasilien mit ähnlicher Belastungsverteilung wie LMIC-Regionen, Schwangerschaftsbetreuung übertragbar auf Prävention in Gesundheitssystemen"
+    journal:"BMJ Open", year:"2026", pmid:"43243300",
+    author:"Kugathasan L et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-119565",
+    pubtype:["Journal Article", "Meta-Analysis", "Systematic Review"], errata:[],
+    title:"GLP-1-Rezeptor­agonisten und Nierenfunktion: Systematischer Review zur Klärung divergenter Effekte",
+    sum:"Systematischer Review zur Identifizierung von 16 mechanistischen Studien (n=743) mit Messung der glomerulären Filtrationsrate unter GLP-1-Rezeptor­agonisten oder DPP-4-Inhibitoren; Protokoll für participant-level Meta-Analyse unter bayesianischem Rahmen.",
+    result:"16 publizierte mechanistische Studien (n=743) erfüllten Einschlusskriterien. GLP-1-Rezeptor­agonisten zeigten kardiorenale Schutzeffekte in großen Ergebnisstudien, während DPP-4-Inhibitoren Sicherheit ohne konsistente Risikoreduktion demonstrierten. Physiologische Mechanismen bleiben untercharakterisiert und erfordern harmonisierte Datenintegration.",
+    transfer:"Dänemark, Niederlande, Deutschland beteiligt; europäische Studiendaten und Versorgungssysteme"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2502,7 +2512,7 @@ const RADAR_FRISTEN = [["2026-12-31"], [], ["2027-01-07", "2027-02-11"], [], [],
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "01.01.2027";
+const ZUL_STAND = "02.01.2027";
 const ZUL_EIGENE = 3;
 const ZUL_GUTACHTEN = 1;
 const ZUL_ZULASSUNG = 1;
