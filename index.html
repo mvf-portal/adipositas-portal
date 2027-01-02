@@ -2436,68 +2436,58 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "1. Jan. 2027, 05:01 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
 const STUDIES = [
   {
-    journal:"Clin Obes", year:"2027", pmid:"43259559",
-    author:"Krishna S et al.", pubdate:"Feb. 2027",
-    added:"31.12.2026", doi:"10.1111/cob.70145",
+    journal:"Geriatr Nurs", year:"2026", pmid:"43125932",
+    author:"Li H et al.", pubdate:"02.12.2026",
+    added:"02.12.2026", doi:"10.1016/j.gerinurse.2026.104473",
     pubtype:["Journal Article"], errata:[],
-    title:"GLP-1-Absetzen: Kardiovaskuläre Events nehmen nach Therapieende zu",
-    sum:"US-amerikanische Kohortenstudie (All of Us Program) mit Propensity-Score-Matching (n=890 GLP-1-Nutzer, 890 Non-Nutzer, BMI ≥27) zur kardiovaskulären Rebound-Gefahr nach GLP-1-Agonisten-Absetzen.",
-    result:"Vor Behandlung: GLP-1-Nutzer niedrigere kardiovaskuläre Event-Rate (13,9 % vs. 20,3 %). Nach Absetzen: Raten ähnlich (13,6 % vs. 15,8 %). Difference-in-Differences: Nach Absetzen signifikant stärkerer Anstieg in GLP-1-Gruppe (IRR 1,435; 95%-KI 1,109–1,857). Herzinsuffizienz nach Absetzen: 10,6 % (GLP-1) vs. 12,7 % (Kontrolle). Schlussfolgerung: Absetzen erfordert strukturierte Planung und kardiovaskuläres Monitoring.",
-    transfer:"USA-Daten; Kostenübernahme und Therapiezugang dort völlig anders als in Deutschland (§34 SGB V)"
+    title:"Gesunder Lebensstil senkte Demenzrisiko trotz metabolischem Syndrom um über 50 Prozent",
+    sum:"Prospektive Kohortenstudie mit 116.220 älteren Erwachsenen (≥60 Jahre) zu den Auswirkungen eines integrierten gesunden Lebensstils auf das Demenzrisiko bei kardiovaskulär-renal-metabolischem Syndrom.",
+    result:"Über 12,92 Jahre entwickelten 3.068 Personen Demenz. Kardiovaskulär-renal-metabolisches Syndrom Stadium 4 war mit erhöhtem Risiko assoziiert (HR 1,621, 95%-KI 1,196–2,197), doch ein gesunder Lebensstil hob dieses Risiko vollständig auf: Stadium-4-Personen mit gesundem Lebensstil zeigten kein signifikant erhöhtes Demenzrisiko versus Stadium-0/1-Personen mit gesundem Lebensstil (p=0,049). Pro Lebensstil-Punkt sank das Demenzrisiko um 12 % (HR 0,88, 95%-KI 0,86–0,91).",
+    transfer:"UK-Biobank, vergleichbar mit deutschem Versicherungssystem bezüglich Prävention"
   },
   {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43260234",
-    author:"Lazzer S et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fendo.2026.2019375",
+    journal:"J Am Board Fam Med", year:"2026", pmid:"43263642",
+    author:"Summers Holtrop J et al.", pubdate:"Dez. 2026",
+    added:"31.12.2026", doi:"10.3122/jabfm.2025.250439R2",
     pubtype:["Journal Article"], errata:[],
-    title:"Langzeitgewichtskontrolle bei Prader-Willi-Syndrom: 57 % erreichten Gewichtsstabilität über 12 Jahre",
-    sum:"Italienische Longitudinalstudie über 12 Jahre an 60 Erwachsenen mit genetisch bestätigtem Prader-Willi-Syndrom, die an strukturierter multidisziplinärer stationärer Reha-Behandlung (3-wöchig, alle 3 Jahre) mit Ernährungsrestriktion, Bewegung und Verhaltensunterstützung teilnahmen.",
-    result:"Bei 44 mit Zwölf-Jahres-Daten: 40,9 % waren Responder (&gt;5 % Gewichtsverlust; −15,7 kg), 15,9 % gewichtsstabil (±5 %; −3,0 kg), 43,2 % Non-Responder (&gt;5 % Gewichtszunahme; +16,7 kg). Fettmasse sank bei Respondern/Stabilen um 13,4 kg, stieg bei Non-Respondern um 13,5 kg. Höhere Baseline-Adipositas war mit niedrigerem Nichtsprecher-Risiko assoziiert (OR 0,95 pro kg; p=0,049).",
-    transfer:"Italien, europäisches Sozialversicherungssystem, vergleichbare Reha-Standards"
+    title:"Ärztliche Gewichtsmanagement-Konzepte: Physiologisch, biopsychosozial oder systemisch – unterschiedliche Behandlungsansätze",
+    sum:"Qualitative Studie mit Concept-Mapping-Interviews von 17 Hausärzten zur Identifikation mentaler Modelle zum Gewichtsmanagement.",
+    result:"Drei unterschiedliche ärztliche Konzeptualisierungen: (1) Physiologisch (n=4): Adipositas als Stoffwechselproblem, Fokus auf Diät/Bewegung, warten auf Patienteninitiative. (2) Biopsychosozial (n=8): Multifaktorielle Ursachen, Ärzt und Patient als Entscheidungspartner, maßgeschneiderte Therapie. (3) Systemisch (n=5): Gesellschafts-/Systemprobleme, Arzt als Ressourcen-Navigator, begrenzt durch Barrieren. Diese unterschiedlichen Modelle beeinflussen Patientenergebnis und Behandlungsqualität.",
+    transfer:"USA Hausarztpraxis, mentale Modelle ärztlichen Handelns übertragbar auf deutsche Allgemeinmedizin"
   },
   {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43260210",
-    author:"Aránega-Martín L et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fendo.2026.2027682",
-    pubtype:["Journal Article", "Observational Study"], errata:[],
-    title:"BMI moduliert Tumormikrobiom und Immuntranskriptom beim Endometriumkarzinom",
-    sum:"Europäische Querschnittsstudie (n=53 postmenopausale Frauen mit Endometriumkarzinom, Deutschland und Spanien) zur Assoziation zwischen BMI, intratumoralem Mikrobiom und Tumor-Transkriptomik.",
-    result:"Übergewichtige/adipöse Tumore (BMI &gt;25) zeigten distinkte Mikrobiomzusammensetzung mit Anreicherung von Cutibacterium acnes und Depletion von Ruminococcus bromii (PERMANOVA p=0,0001). 987 BMI-assoziierte Gene identifiziert: Hochreguliert waren Immun-Pathways, herunterreguliert waren Mitochondrial- und Zellzyklus-Pathways. Gepaarte Analysen verlinkten mikrobielle Abundanz mit BMI-adjusted Genexpression.",
-    transfer:"Deutschland und Spanien, europäische Tumorbank-Standards und Dokumentation"
+    journal:"Nutrients", year:"2026", pmid:"43174964",
+    author:"González-Palacios P et al.", pubdate:"28.11.2026",
+    added:"12.12.2026", doi:"10.3390/nu18233998",
+    pubtype:["Journal Article"], errata:[],
+    title:"Parabenbelastung aus Fleisch/Eiern erhöhte Übergewichtrisiko bei spanischen Kindern um über 200 %",
+    sum:"Fall-Kontroll-Studie mit 124 Fällen und 179 Kontrollen (Alter 3–12 Jahre) zur Assoziation diätetischer Parabenexposition mit Übergewicht/Adipositas.",
+    result:"Hohe Methylparaben-Exposition aus Fleisch/Eiern assoziiert mit höheren Odds für Übergewicht/Adipositas bei Jungen (OR 3,26, 95%-KI 1,17–9,12). Hohe Ethylparaben-Exposition aus Fleisch/Eiern (OR 3,30, 95%-KI 1,25–8,68) und Cerealien (OR 2,82, 95%-KI 1,13–7,04) bei Mädchen. Nach Korrektur für multiples Testen nicht signifikant, keine Kausalität etablierbar.",
+    transfer:"Spanien, ähnliche Lebensmittelkontamination wie deutschsprachiger Raum, explorative Assoziation"
   },
   {
-    journal:"Front Endocrinol (Lausanne)", year:"2026", pmid:"43259898",
-    author:"Cai Q et al.", pubdate:"16.12.2026",
-    added:"31.12.2026", doi:"10.3389/fendo.2026.2027137",
+    journal:"Geriatr Nurs", year:"2026", pmid:"43085045",
+    author:"Balasch-Bernat M et al.", pubdate:"25.11.2026",
+    added:"25.11.2026", doi:"10.1016/j.gerinurse.2026.104387",
     pubtype:["Journal Article"], errata:[],
-    title:"Sarkopene Adipositas: Metabolischer Index CHG prognostiziert Entstehung über 9 Jahre",
-    sum:"Multi-Kohorten-Studie (CHARLS Längsschnitt n=4.408, NHANES Querschnitt n=4.913, TCH-GA n=514) zur Assoziation zwischen Cholesterol-HDL-Glucose-Index (CHG) und sarcopener Adipositas über unterschiedliche CHG-Trajektorien.",
-    result:"In CHARLS: 164 Neuerkrankungen sarkopene Adipositas. Höherer Baseline-CHG assoziiert mit Adipositas-Risiko (OR 2,99; 95%-KI 1,44–6,20; p=0,003). Kumulativer CHG-Anstieg: OR 1,61 (1,19–2,19; p=0,002). Drei CHG-Trajektorien identifiziert: Moderate Reduktion, stabil niedrig, persistierend hoch. Persistierend hoher CHG vs. stabil niedrig: OR 4,36 (1,45–13,09; p=0,01). Validierung in NHANES und TCH-GA bestätigte Assoziation (OR 2,15 und 1,38).",
-    transfer:"China, Längsschnitt-Design mit Validierung in amerikanischer Querschnittskohorte"
+    title:"22,3 % spanischer Hochbetagter hatten Sarkopenische Adipositas mit verschlechterter Mobilität",
+    sum:"Querschnittstudie mit 300 älteren Spaniern (Community und Pflegeheime) zur Prävalenz und Charakterisierung sarkopenischer Adipositas nach ESPEN-EASO-Kriterien.",
+    result:"73,6 % screenten positiv, 22,3 % erfüllten Diagnosekriterien für sarkopenische Adipositas. Höchstes Vorkommen in ≥85-Jährigen (48,4 %), Frauen (28 %) und Pflegeheim-Bewohnern (40,9 %). Nur sarkopenische Adipositas (vs. nur Adipositas): niedrigere Gehgeschwindigkeit und kognitiver Status (p&lt;0,001 beide). 16 % hatten alle drei Bedingungen gleichzeitig.",
+    transfer:"Spanien, europäisches Langzeitcare-System, vergleichbarer Pflegealltag wie Deutschland"
   },
   {
-    journal:"Lancet Oncol", year:"2026", pmid:"43192584",
-    author:"Tang HH et al.", pubdate:"15.12.2026",
-    added:"15.12.2026", doi:"10.1016/S1470-2045(26)00441-9",
+    journal:"Matern Child Nutr", year:"2026", pmid:"43262590",
+    author:"Silva HBMD et al.", pubdate:"Okt. 2026",
+    added:"31.12.2026", doi:"10.1111/mcn.70279",
     pubtype:["Journal Article"], errata:[],
-    title:"Adipositas erhöht Magenkrebsrisiko – pooled Analyse von 2 Millionen Erwachsenen",
-    sum:"Internationale Pooled-Analyse (21 Kohortenstudien, 2 Millionen Teilnehmer aus Asien, Australien, Europa und Nordamerika) zur Assoziation zwischen Adipositas und Magenkrebsrisiko nach Subtypen.",
-    result:"Über 9 Jahre Nachbeobachtung: 8.450 Fälle invasiver Magenadenokarzinome (3.000 Frauen, 5.450 Männer). BMI-Erhöhung um 5 kg/m² war mit erhöhtem Gesamtmagenkrebsrisiko assoziiert (HR 1,07; 95%-KI 1,03–1,12). Waist Circumference um 10 cm: HR 1,08 (1,04–1,13). Assoziationen waren stärker bei Nichtrauchern und Weißen Teilnehmern, bei Cardia- und Intestinal-Typ-Karzinomen, nicht aber bei diffusem Typ.",
-    transfer:"Große europäische Beteiligung (Schweden, Niederlande, Frankreich, Deutschland), internationale Datenqualität"
-  },
-  {
-    journal:"Metabolism", year:"2026", pmid:"43160417",
-    author:"Pugliese N et al.", pubdate:"09.12.2026",
-    added:"09.12.2026", doi:"10.1016/j.metabol.2026.156882",
-    pubtype:["Journal Article"], errata:[],
-    title:"Klinische Adipositas: Erhöhtes Risiko für kardiovaskuläre Ereignisse, Lebererkrankungen und Malignome",
-    sum:"Europäische Kohortenstudie (UK Biobank, Korea) zur Prognostik: Patienten mit klinischer Adipositas (nach Lancet-Klassifikation) zeigten deutlich höhere Risiken für kardiovaskuläre Ereignisse, leberbedingte Ereignisse, Malignome und Mortalität als Personen ohne Adipositas.",
-    result:"In der UK Biobank (n=282.719): Klinische Adipositas war mit erhöhtem Risiko für kardiovaskuläre Ereignisse (aHR 2,05; 95%-KI 1,99–2,10), leberbedingte Ereignisse (aHR 1,98; 1,83–2,15), Malignome (aHR 1,22; 1,18–1,25) und Mortalität (aHR 1,63; 1,58–1,68) assoziiert. Präklinische Adipositas zeigte Zwischenrisiken. Bei 37,0 % der Patienten mit präklinischer Adipositas trat Progression zur klinischen Adipositas auf (Median 8,0 Jahre).",
-    transfer:"Europäische Daten (UK, Korea), vergleichbare Gesundheitssysteme und Dokumentation"
+    title:"Übergewichtszunahme in Schwangerschaft erhöhte Frühgeburts- und Makrosomie-Risiko um 40–60 %",
+    sum:"Bevölkerungsstudie mit 139.934 Schwangeren zur Prävalenz angemessener Gewichtszunahme nach brasilianischen Richtlinien und Assoziation mit neonatalen Ergebnissen.",
+    result:"Nur 19,8 % erreichten die empfohlene Gewichtszunahme, 53,2 % lagen darüber. Frauen mit GWG über Empfehlungen hatten erhöhte Odds für Large-for-gestational-age (signifikant über alle BMI-Kategorien) und Frühgeburten. Großer Wohn-/Bildungs-Gradient: Nordosten/ländlich/≤3 Jahre Schulung 27 % GWG darunter versus Südosten/Urban/&gt;8 Jahre 53,2 % darüber.",
+    transfer:"Brasilien mit ähnlicher Belastungsverteilung wie LMIC-Regionen, Schwangerschaftsbetreuung übertragbar auf Prävention in Gesundheitssystemen"
   },
 ];
 // === STUDIES-BLOCK-ENDE ===
@@ -2522,7 +2512,7 @@ const ZUL_DIGA = 0;
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
 // === NEWS-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const NEWS_STAND = "01.01.2027";
+const NEWS_STAND = "02.01.2027";
 const NEWS = [
   {titel:"vfa legt IGES-Studie vor: Adipositas-Prävention könnte GKV entlasten", datum:"2026-12-10", url:"https://www.monitor-versorgungsforschung.de/news/vfa-legt-iges-studie-vor-adipositas-praevention-koennte-gkv-entlasten/"},
   {titel:"Adipositas: Leitlinientherapie könnte netto 1,46 Mrd. Euro sparen", datum:"2026-12-07", url:"https://www.monitor-versorgungsforschung.de/news/adipositas-leitlinientherapie-koennte-netto-146-mrd-euro-sparen/"},

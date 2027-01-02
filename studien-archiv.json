@@ -1,5 +1,95 @@
 [
  {
+  "pmid": "43263642",
+  "journal": "J Am Board Fam Med",
+  "year": "2026",
+  "author": "Summers Holtrop J et al.",
+  "pubdate": "Dez. 2026",
+  "added": "31.12.2026",
+  "doi": "10.3122/jabfm.2025.250439R2",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "USA Hausarztpraxis, mentale Modelle ärztlichen Handelns übertragbar auf deutsche Allgemeinmedizin",
+  "title": "Ärztliche Gewichtsmanagement-Konzepte: Physiologisch, biopsychosozial oder systemisch – unterschiedliche Behandlungsansätze",
+  "sum": "Qualitative Studie mit Concept-Mapping-Interviews von 17 Hausärzten zur Identifikation mentaler Modelle zum Gewichtsmanagement.",
+  "result": "Drei unterschiedliche ärztliche Konzeptualisierungen: (1) Physiologisch (n=4): Adipositas als Stoffwechselproblem, Fokus auf Diät/Bewegung, warten auf Patienteninitiative. (2) Biopsychosozial (n=8): Multifaktorielle Ursachen, Ärzt und Patient als Entscheidungspartner, maßgeschneiderte Therapie. (3) Systemisch (n=5): Gesellschafts-/Systemprobleme, Arzt als Ressourcen-Navigator, begrenzt durch Barrieren. Diese unterschiedlichen Modelle beeinflussen Patientenergebnis und Behandlungsqualität.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43262590",
+  "journal": "Matern Child Nutr",
+  "year": "2026",
+  "author": "Silva HBMD et al.",
+  "pubdate": "Okt. 2026",
+  "added": "31.12.2026",
+  "doi": "10.1111/mcn.70279",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Brasilien mit ähnlicher Belastungsverteilung wie LMIC-Regionen, Schwangerschaftsbetreuung übertragbar auf Prävention in Gesundheitssystemen",
+  "title": "Übergewichtszunahme in Schwangerschaft erhöhte Frühgeburts- und Makrosomie-Risiko um 40–60 %",
+  "sum": "Bevölkerungsstudie mit 139.934 Schwangeren zur Prävalenz angemessener Gewichtszunahme nach brasilianischen Richtlinien und Assoziation mit neonatalen Ergebnissen.",
+  "result": "Nur 19,8 % erreichten die empfohlene Gewichtszunahme, 53,2 % lagen darüber. Frauen mit GWG über Empfehlungen hatten erhöhte Odds für Large-for-gestational-age (signifikant über alle BMI-Kategorien) und Frühgeburten. Großer Wohn-/Bildungs-Gradient: Nordosten/ländlich/≤3 Jahre Schulung 27 % GWG darunter versus Südosten/Urban/>8 Jahre 53,2 % darüber.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43174964",
+  "journal": "Nutrients",
+  "year": "2026",
+  "author": "González-Palacios P et al.",
+  "pubdate": "28.11.2026",
+  "added": "12.12.2026",
+  "doi": "10.3390/nu18233998",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, ähnliche Lebensmittelkontamination wie deutschsprachiger Raum, explorative Assoziation",
+  "title": "Parabenbelastung aus Fleisch/Eiern erhöhte Übergewichtrisiko bei spanischen Kindern um über 200 %",
+  "sum": "Fall-Kontroll-Studie mit 124 Fällen und 179 Kontrollen (Alter 3–12 Jahre) zur Assoziation diätetischer Parabenexposition mit Übergewicht/Adipositas.",
+  "result": "Hohe Methylparaben-Exposition aus Fleisch/Eiern assoziiert mit höheren Odds für Übergewicht/Adipositas bei Jungen (OR 3,26, 95%-KI 1,17–9,12). Hohe Ethylparaben-Exposition aus Fleisch/Eiern (OR 3,30, 95%-KI 1,25–8,68) und Cerealien (OR 2,82, 95%-KI 1,13–7,04) bei Mädchen. Nach Korrektur für multiples Testen nicht signifikant, keine Kausalität etablierbar.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43125932",
+  "journal": "Geriatr Nurs",
+  "year": "2026",
+  "author": "Li H et al.",
+  "pubdate": "02.12.2026",
+  "added": "02.12.2026",
+  "doi": "10.1016/j.gerinurse.2026.104473",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "UK-Biobank, vergleichbar mit deutschem Versicherungssystem bezüglich Prävention",
+  "title": "Gesunder Lebensstil senkte Demenzrisiko trotz metabolischem Syndrom um über 50 Prozent",
+  "sum": "Prospektive Kohortenstudie mit 116.220 älteren Erwachsenen (≥60 Jahre) zu den Auswirkungen eines integrierten gesunden Lebensstils auf das Demenzrisiko bei kardiovaskulär-renal-metabolischem Syndrom.",
+  "result": "Über 12,92 Jahre entwickelten 3.068 Personen Demenz. Kardiovaskulär-renal-metabolisches Syndrom Stadium 4 war mit erhöhtem Risiko assoziiert (HR 1,621, 95%-KI 1,196–2,197), doch ein gesunder Lebensstil hob dieses Risiko vollständig auf: Stadium-4-Personen mit gesundem Lebensstil zeigten kein signifikant erhöhtes Demenzrisiko versus Stadium-0/1-Personen mit gesundem Lebensstil (p=0,049). Pro Lebensstil-Punkt sank das Demenzrisiko um 12 % (HR 0,88, 95%-KI 0,86–0,91).",
+  "aufgenommen": "2027-01-02"
+ },
+ {
+  "pmid": "43085045",
+  "journal": "Geriatr Nurs",
+  "year": "2026",
+  "author": "Balasch-Bernat M et al.",
+  "pubdate": "25.11.2026",
+  "added": "25.11.2026",
+  "doi": "10.1016/j.gerinurse.2026.104387",
+  "pubtype": [
+   "Journal Article"
+  ],
+  "errata": [],
+  "transfer": "Spanien, europäisches Langzeitcare-System, vergleichbarer Pflegealltag wie Deutschland",
+  "title": "22,3 % spanischer Hochbetagter hatten Sarkopenische Adipositas mit verschlechterter Mobilität",
+  "sum": "Querschnittstudie mit 300 älteren Spaniern (Community und Pflegeheime) zur Prävalenz und Charakterisierung sarkopenischer Adipositas nach ESPEN-EASO-Kriterien.",
+  "result": "73,6 % screenten positiv, 22,3 % erfüllten Diagnosekriterien für sarkopenische Adipositas. Höchstes Vorkommen in ≥85-Jährigen (48,4 %), Frauen (28 %) und Pflegeheim-Bewohnern (40,9 %). Nur sarkopenische Adipositas (vs. nur Adipositas): niedrigere Gehgeschwindigkeit und kognitiver Status (p<0,001 beide). 16 % hatten alle drei Bedingungen gleichzeitig.",
+  "aufgenommen": "2027-01-02"
+ },
+ {
   "pmid": "43260234",
   "journal": "Front Endocrinol (Lausanne)",
   "year": "2026",
